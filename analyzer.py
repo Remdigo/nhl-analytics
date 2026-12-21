@@ -1,4 +1,4 @@
-import requests, json, math
+import requests, json, math, os
 from datetime import datetime, timedelta, timezone
 from bs4 import BeautifulSoup
 
@@ -97,29 +97,52 @@ def get_injuries():
         pass
     return inj
 
+def load_old_archive():
+    arch_map = {}
+    if os.path.exists("data.json"):
+        try:
+            with open("data.json", "r", encoding="utf-8") as f:
+                old = json.load(f)
+                for item in old.get("archive", []):
+                    arch_map[str(item["id"])] = item
+                for item in old.get("matches", []):
+                    gid = str(item["id"])
+                    if gid not in arch_map:
+                        item["status"] = "pending"
+                        arch_map[gid] = item
+        except Exception:
+            pass
+    return arch_map
+
 def build():
     teams, inj = get_teams(), get_injuries()
+    arch_map = load_old_archive()
     now = datetime.now(timezone.utc)
     d_yest = (now - timedelta(days=1)).strftime("%Y-%m-%d")
     d_today = now.strftime("%Y-%m-%d")
     s_yest = requests.get(f"{API}/schedule/{d_yest}", timeout=12).json()
     s_week = requests.get(f"{API}/schedule/{d_today}", timeout=12).json()
+
     by_date = {w["date"]: w.get("games", []) for w in s_yest.get("gameWeek", []) + s_week.get("gameWeek", [])}
     active = sorted([d for d in by_date if d >= d_today and by_date[d]])[:3]
-    matches, finished = [], []
+    matches = []
+
     for d in sorted(by_date.keys()):
         prev_d = (datetime.strptime(d, "%Y-%m-%d") - timedelta(days=1)).strftime("%Y-%m-%d")
         prev_g = by_date.get(prev_d, [])
         for g in by_date[d]:
+            gid = str(g["id"])
             ha, aa = g["homeTeam"]["abbrev"], g["awayTeam"]["abbrev"]
             h = teams.get(ha, {"abbr": ha, "name": ha, "logo": "", "points": 0, "pt_pct": 50, "l10_w": 5, "gf_pg": 3.0, "ga_pg": 3.0, "pp": 20, "pk": 80, "xg": 50, "corsi": 50, "streak": ""})
             a = teams.get(aa, {"abbr": aa, "name": aa, "logo": "", "points": 0, "pt_pct": 50, "l10_w": 5, "gf_pg": 3.0, "ga_pg": 3.0, "pp": 20, "pk": 80, "xg": 50, "corsi": 50, "streak": ""})
             venue = g.get("venue", {}).get("default") or (ARENAS[ha][3] if ha in ARENAS else "Домашняя арена")
+
             hp = next((x for x in prev_g if ha in (x["homeTeam"]["abbrev"], x["awayTeam"]["abbrev"])), None)
             ap = next((x for x in prev_g if aa in (x["homeTeam"]["abbrev"], x["awayTeam"]["abbrev"])), None)
             hb, ab = bool(hp), bool(ap)
             hf_km, _ = dist_km(hp["homeTeam"]["abbrev"], ha) if hb else (0, 0)
             af_km, af_tz = dist_km(ap["homeTeam"]["abbrev"], ha) if ab else dist_km(aa, ha)
+
             h_fat = 24 - (9 if hb else 0) - (3 if hf_km > 1200 else 0)
             a_fat = 21 - (9 if ab else 0) - (3 if af_km > 1500 else (1 if af_km > 700 else 0)) - (2 if af_tz >= 2 else 0)
             hi = next((v for k, v in inj.items() if h["name"].split(" ")[-1] in k or h["name"] in k), [])
@@ -130,12 +153,14 @@ def build():
             a_adv = max(5, min(20, round(10 + (a["xg"] - 45) * 0.8 + (a["pp"] + a["pk"] - 100) * 0.35)))
             h_frm = max(4, min(15, round(h["l10_w"] * 1.3 + 2)))
             a_frm = max(4, min(15, round(a["l10_w"] * 1.3 + 1)))
+
             eh = round((h["gf_pg"] + a["ga_pg"]) / 2 * (h["xg"] / 50) * 1.03, 2)
             ea = round((a["gf_pg"] + h["ga_pg"]) / 2 * (a["xg"] / 50) * 0.97, 2)
             et = round(eh + ea, 2)
             htot = h_fat + h_ros + h_adv + h_frm + max(5, min(15, round(eh * 3.8)))
             atot = a_fat + a_ros + a_adv + a_frm + max(5, min(15, round(ea * 3.8)))
             diff = htot - atot
+
             msk_dt = datetime.strptime(g["startTimeUTC"], "%Y-%m-%dT%H:%M:%SZ") + timedelta(hours=3)
             item = {
                 "id": g["id"], "start_ts": int(msk_dt.timestamp()),
@@ -145,12 +170,3 @@ def build():
                 "verdict": f"ЯВНЫЙ ФАВОРИТ: {h['name']} (+{diff} б.)" if diff >= 9 else (f"ЯВНЫЙ ФАВОРИТ: {a['name']} (+{abs(diff)} б.)" if diff <= -9 else f"Равный матч (перевес {abs(diff)} б.)"),
                 "tot_text": f"Верховой темп (Прогноз голов: {et} → результативный хоккей)" if et >= 6.2 else (f"Низовой темп (Прогноз голов: {et} → закрытая игра)" if et <= 5.4 else f"Средний темп (Прогноз голов: {et})"),
                 "exp_score": f"{eh} : {ea}",
-                "log_text": f"Дом ({h_fat}/25): {'B2B (играли вчера)' if hb else 'отдых'} | Гости ({a_fat}/25): {'B2B + перелет ' + str(af_km) + ' км' if ab else 'отдых, перелет ' + str(af_km) + ' км (смена поясов: ' + str(af_tz) + 'ч)'}"
-            }
-            if g.get("gameState") in ("FINAL", "OFF"):
-                hs, as_ = g.get("homeTeam", {}).get("score", 0), g.get("awayTeam", {}).get("score", 0)
-                item["real_score"] = f"{hs} : {as_}"
-                win = "home" if hs > as_ else "away"
-                fav = "home" if diff >= 9 else ("away" if diff <= -9 else "none")
-                item["status"] = "neutral" if fav == "none" else ("win" if fav == win else "loss")
-                finished.append(item)
