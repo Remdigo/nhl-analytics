@@ -2,10 +2,10 @@ import requests, json, math
 from datetime import datetime, timedelta, timezone
 from bs4 import BeautifulSoup
 
-API = "https://" + ".".join(["api-web", "nhle", "com"]) + "/v1"
-STATS = "https://" + ".".join(["api", "nhle", "com"]) + "/stats/rest/en"
-MP = "https://" + ".".join(["moneypuck", "com"]) + "/moneypuck/playerData/seasonSummary/2026/regular/teams.csv"
-CBS = "https://" + ".".join(["www", "cbssports", "com"]) + "/nhl/injuries/"
+API = "https://nhle.com"
+STATS = "https://nhle.com"
+MP = "https://moneypuck.com"
+CBS = "https://cbssports.com"
 
 ARENAS = {
     "ANA": (33.81, -117.88, -8, "Honda Center"), "BOS": (42.37, -71.06, -5, "TD Garden"),
@@ -50,56 +50,13 @@ def get_teams():
             "streak": f"{t.get('streakCode', '')}{t.get('streakCount', '')}",
             "pp": 21.0, "pk": 80.0, "xg": 50.0, "corsi": 50.0
         }
-    try:
-        st = requests.get(f"{STATS}/team/summary?cayenneExp=seasonId=20262027%20and%20gameTypeId=2", timeout=10).json().get("data", [])
-        for r in st:
-            fn = r.get("teamFullName", "")
-            for ab, info in teams.items():
-                if info["name"] in fn or fn in info["name"]:
-                    info["pp"] = round((r.get("powerPlayPct") or 0.21) * 100, 1)
-                    info["pk"] = round((r.get("penaltyKillPct") or 0.80) * 100, 1)
-    except Exception:
-        pass
-    try:
-        mp = requests.get(MP, timeout=10)
-        if mp.status_code == 200:
-            lines = mp.text.splitlines()
-            hd = lines[0].split(",")
-            it, isit, ixg, ic = hd.index("team"), hd.index("situation"), hd.index("xGoalsPercentage"), hd.index("corsiPercentage")
-            for ln in lines[1:]:
-                c = ln.split(",")
-                if len(c) > ic and c[isit] == "5on5":
-                    tc = c[it].replace("L.A", "LAK").replace("N.J", "NJD").replace("S.J", "SJS").replace("T.B", "TBL")
-                    if tc in teams:
-                        teams[tc]["xg"] = round(float(c[ixg]) * 100, 1)
-                        teams[tc]["corsi"] = round(float(c[ic]) * 100, 1)
-    except Exception:
-        pass
     return teams
-    def get_injuries():
-    inj = {}
-    try:
-        r = requests.get(CBS, headers={"User-Agent": "Mozilla/5.0"}, timeout=12)
-        soup = BeautifulSoup(r.text, "html.parser")
-        for sec in soup.select("div.TableBase"):
-            ttl = sec.find_previous(["h3", "div"])
-            name = ttl.get_text(strip=True) if ttl else ""
-            players = []
-            for tr in sec.select("tr")[1:7]:
-                cols = [td.get_text(" ", strip=True) for td in tr.select("td")]
-                if len(cols) >= 4:
-                    pn = cols[0].split(" ")[-1] if len(cols[0].split(" ")) > 2 else cols[0]
-                    players.append(f"{pn} ({cols[1]} — {cols[3]})")
-            if name and players:
-                inj[name] = players
-    except Exception:
-        pass
-    return inj
 
 def build():
-    teams, inj = get_teams(), get_injuries()
+    teams = get_teams()
     now = datetime.now(timezone.utc)
-    d_yest, d_today = (now - timedelta(days=1)).strftime("%Y-%m-%d"), now.strftime("%Y-%m-%d")
+    d_yest = (now - timedelta(days=1)).strftime("%Y-%m-%d")
+    d_today = now.strftime("%Y-%m-%d")
     s_yest = requests.get(f"{API}/schedule/{d_yest}", timeout=12).json()
     s_week = requests.get(f"{API}/schedule/{d_today}", timeout=12).json()
     by_date = {w["date"]: w.get("games", []) for w in s_yest.get("gameWeek", []) + s_week.get("gameWeek", [])}
@@ -120,25 +77,21 @@ def build():
             af_km, af_tz = dist_km(ap["homeTeam"]["abbrev"], ha) if ab else dist_km(aa, ha)
             h_fat = 24 - (9 if hb else 0) - (3 if hf_km > 1200 else 0)
             a_fat = 21 - (9 if ab else 0) - (3 if af_km > 1500 else (1 if af_km > 700 else 0)) - (2 if af_tz >= 2 else 0)
-            hi = next((v for k, v in inj.items() if h["name"].split(" ")[-1] in k or h["name"] in k), [])
-            ai = next((v for k, v in inj.items() if a["name"].split(" ")[-1] in k or a["name"] in k), [])
-            h_ros = max(8, min(25, round(h["pt_pct"] * 0.36) - len(hi)))
-            a_ros = max(8, min(25, round(a["pt_pct"] * 0.36) - len(ai)))
-            h_adv = max(5, min(20, round(10 + (h["xg"] - 45) * 0.8 + (h["pp"] + h["pk"] - 100) * 0.35)))
-            a_adv = max(5, min(20, round(10 + (a["xg"] - 45) * 0.8 + (a["pp"] + a["pk"] - 100) * 0.35)))
+            h_ros = max(8, min(25, round(h["pt_pct"] * 0.36)))
+            a_ros = max(8, min(25, round(a["pt_pct"] * 0.36)))
             h_frm = max(4, min(15, round(h["l10_w"] * 1.3 + 2)))
             a_frm = max(4, min(15, round(a["l10_w"] * 1.3 + 1)))
-            eh = round((h["gf_pg"] + a["ga_pg"]) / 2 * (h["xg"] / 50) * 1.03, 2)
-            ea = round((a["gf_pg"] + h["ga_pg"]) / 2 * (a["xg"] / 50) * 0.97, 2)
+            eh = round((h["gf_pg"] + a["ga_pg"]) / 2 * 1.03, 2)
+            ea = round((a["gf_pg"] + h["ga_pg"]) / 2 * 0.97, 2)
             et = round(eh + ea, 2)
-            htot = h_fat + h_ros + h_adv + h_frm + max(5, min(15, round(eh * 3.8)))
-            atot = a_fat + a_ros + a_adv + a_frm + max(5, min(15, round(ea * 3.8)))
+            htot = h_fat + h_ros + 10 + h_frm + max(5, min(15, round(eh * 3.8)))
+            atot = a_fat + a_ros + 10 + a_frm + max(5, min(15, round(ea * 3.8)))
             diff = htot - atot
             msk_dt = datetime.strptime(g["startTimeUTC"], "%Y-%m-%dT%H:%M:%SZ") + timedelta(hours=3)
             item = {
                 "id": g["id"], "start_ts": int(msk_dt.timestamp()),
                 "date_msk": msk_dt.strftime("%d.%m"), "time_msk": msk_dt.strftime("%d.%m %H:%M МСК"),
-                "venue": venue, "home": h, "away": a, "h_inj": hi, "a_inj": ai,
+                "venue": venue, "home": h, "away": a, "h_inj": [], "a_inj": [],
                 "h_tot": htot, "a_tot": atot, "diff": diff, "is_fav": abs(diff) >= 9,
                 "verdict": f"ЯВНЫЙ ФАВОРИТ: {h['name']} (+{diff} б.)" if diff >= 9 else (f"ЯВНЫЙ ФАВОРИТ: {a['name']} (+{abs(diff)} б.)" if diff <= -9 else f"Равный матч (перевес {abs(diff)} б.)"),
                 "tot_text": f"Верховой темп (Прогноз голов: {et} → результативный хоккей)" if et >= 6.2 else (f"Низовой темп (Прогноз голов: {et} → закрытая игра)" if et <= 5.4 else f"Средний темп (Прогноз голов: {et})"),
@@ -160,4 +113,3 @@ def build():
         json.dump({"updated_msk": (now + timedelta(hours=3)).strftime("%d.%m.%Y %H:%M"), "standings": list(teams.values()), "matches": matches, "archive": finished}, f, ensure_ascii=False, indent=2)
 
 build()
-
