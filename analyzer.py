@@ -76,8 +76,7 @@ def get_teams():
     except Exception:
         pass
     return teams
-
-def get_injuries():
+    def get_injuries():
     inj = {}
     try:
         r = requests.get(CBS, headers={"User-Agent": "Mozilla/5.0"}, timeout=12)
@@ -153,3 +152,12 @@ def build():
                 fav = "home" if diff >= 9 else ("away" if diff <= -9 else "none")
                 item["status"] = "neutral" if fav == "none" else ("win" if fav == win else "loss")
                 finished.append(item)
+            elif d in active:
+                matches.append(item)
+    matches.sort(key=lambda x: x["start_ts"])
+    finished.sort(key=lambda x: x["start_ts"], reverse=True)
+    with open("data.json", "w", encoding="utf-8") as f:
+        json.dump({"updated_msk": (now + timedelta(hours=3)).strftime("%d.%m.%Y %H:%M"), "standings": list(teams.values()), "matches": matches, "archive": finished}, f, ensure_ascii=False, indent=2)
+
+build()
+
