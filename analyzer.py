@@ -1,14 +1,11 @@
-import requests
-import json
-import math
-import os
+import requests, json, math, os
 from datetime import datetime, timedelta, timezone
 from bs4 import BeautifulSoup
 
-NHL_API = "https://" + ".".join(["api-web", "nhle", "com"]) + "/v1"
-NHL_STATS = "https://" + ".".join(["api", "nhle", "com"]) + "/stats/rest/en"
-MP_URL = "https://" + ".".join(["moneypuck", "com"]) + "/moneypuck/playerData/seasonSummary/2026/regular/teams.csv"
-CBS_URL = "https://" + ".".join(["www", "cbssports", "com"]) + "/nhl/injuries/"
+API = "https://" + ".".join(["api-web", "nhle", "com"]) + "/v1"
+STATS = "https://" + ".".join(["api", "nhle", "com"]) + "/stats/rest/en"
+MP = "https://" + ".".join(["moneypuck", "com"]) + "/moneypuck/playerData/seasonSummary/2026/regular/teams.csv"
+CBS = "https://" + ".".join(["www", "cbssports", "com"]) + "/nhl/injuries/"
 
 ARENAS = {
     "ANA": (33.81, -117.88, -8, "Honda Center"), "BOS": (42.37, -71.06, -5, "TD Garden"),
@@ -36,11 +33,11 @@ def dist_km(t1, t2):
     la2, lo2, z2, _ = ARENAS[t2]
     p1, p2 = math.radians(la1), math.radians(la2)
     dp, dl = math.radians(la2 - la1), math.radians(lo2 - lo1)
-    a = math.sin(dp/2)**2 + math.cos(p1)*math.cos(p2)*math.sin(dl/2)**2
+    a = math.sin(dp / 2) ** 2 + math.cos(p1) * math.cos(p2) * math.sin(dl / 2) ** 2
     return round(12742 * math.atan2(math.sqrt(a), math.sqrt(1 - a))), abs(z1 - z2)
 
 def get_teams():
-    res = requests.get(f"{NHL_API}/standings/now", timeout=12).json()
+    res = requests.get(f"{API}/standings/now", timeout=12).json()
     teams = {}
     for t in res.get("standings", []):
         ab = t["teamAbbrev"]["default"]
@@ -54,7 +51,7 @@ def get_teams():
             "pp": 21.0, "pk": 80.0, "xg": 50.0, "corsi": 50.0
         }
     try:
-        st = requests.get(f"{NHL_STATS}/team/summary?cayenneExp=seasonId=20262027%20and%20gameTypeId=2", timeout=10).json().get("data", [])
+        st = requests.get(f"{STATS}/team/summary?cayenneExp=seasonId=20262027%20and%20gameTypeId=2", timeout=10).json().get("data", [])
         for r in st:
             fn = r.get("teamFullName", "")
             for ab, info in teams.items():
@@ -64,7 +61,7 @@ def get_teams():
     except Exception:
         pass
     try:
-        mp = requests.get(MP_URL, timeout=10)
+        mp = requests.get(MP, timeout=10)
         if mp.status_code == 200:
             lines = mp.text.splitlines()
             hd = lines[0].split(",")
@@ -83,7 +80,7 @@ def get_teams():
 def get_injuries():
     inj = {}
     try:
-        r = requests.get(CBS_URL, headers={"User-Agent": "Mozilla/5.0"}, timeout=12)
+        r = requests.get(CBS, headers={"User-Agent": "Mozilla/5.0"}, timeout=12)
         soup = BeautifulSoup(r.text, "html.parser")
         for sec in soup.select("div.TableBase"):
             ttl = sec.find_previous(["h3", "div"])
@@ -92,26 +89,24 @@ def get_injuries():
             for tr in sec.select("tr")[1:7]:
                 cols = [td.get_text(" ", strip=True) for td in tr.select("td")]
                 if len(cols) >= 4:
-                    p_name = cols[0].split(" ")[-1] if len(cols[0].split(" ")) > 2 else cols[0]
-                    players.append(f"{p_name} ({cols[1]} — {cols[3]})")
+                    pn = cols[0].split(" ")[-1] if len(cols[0].split(" ")) > 2 else cols[0]
+                    players.append(f"{pn} ({cols[1]} — {cols[3]})")
             if name and players:
                 inj[name] = players
     except Exception:
         pass
     return inj
 
-def update_archive(by_date, current_matches):
+def save_archive(by_date, matches):
     arch = {}
     if os.path.exists("archive.json"):
         try:
             with open("archive.json", "r", encoding="utf-8") as f:
-                for item in json.load(f).get("history", []):
-                    arch[str(item["id"])] = item
+                for it in json.load(f).get("history", []):
+                    arch[str(it["id"])] = it
         except Exception:
             pass
-
-    # Сохраняем текущие прогнозы в архив до старта игр
-    for m in current_matches:
+    for m in matches:
         gid = str(m["id"])
         if gid not in arch:
             arch[gid] = {
@@ -123,71 +118,54 @@ def update_archive(by_date, current_matches):
                 "verdict": m["verdict"], "exp_score": m["exp_score"],
                 "real_score": None, "status": "pending"
             }
-
-    # Проверяем завершенные игры за последние дни и проставляем результат
-    for d, games in by_date.items():
+    for games in by_date.values():
         for g in games:
             gid = str(g["id"])
-            state = g.get("gameState", "")
-            if state in ("FINAL", "OFF") and gid in arch:
+            if g.get("gameState") in ("FINAL", "OFF") and gid in arch:
                 hs = g.get("homeTeam", {}).get("score", 0)
                 as_ = g.get("awayTeam", {}).get("score", 0)
                 arch[gid]["real_score"] = f"{hs} : {as_}"
-                winner = "home" if hs > as_ else "away"
+                win = "home" if hs > as_ else "away"
                 fav = arch[gid]["fav_side"]
-                if fav == "none":
-                    arch[gid]["status"] = "neutral"
-                elif fav == winner:
-                    arch[gid]["status"] = "win"
-                else:
-                    arch[gid]["status"] = "loss"
-
-    history_list = sorted(arch.values(), key=lambda x: x["time_msk"], reverse=True)[:120]
-    finished_favs = [x for x in history_list if x["status"] in ("win", "loss")]
-    wins = sum(1 for x in finished_favs if x["status"] == "win")
-    acc = round((wins / len(finished_favs)) * 100, 1) if finished_favs else 0
-
+                arch[gid]["status"] = "neutral" if fav == "none" else ("win" if fav == win else "loss")
+    hist = sorted(arch.values(), key=lambda x: x["time_msk"], reverse=True)[:120]
+    fin = [x for x in hist if x["status"] in ("win", "loss")]
+    wins = sum(1 for x in fin if x["status"] == "win")
+    acc = round((wins / len(fin)) * 100, 1) if fin else 0
     with open("archive.json", "w", encoding="utf-8") as f:
-        json.dump({
-            "stats": {"total_fav": len(finished_favs), "wins": wins, "accuracy": acc},
-            "history": history_list
-        }, f, ensure_ascii=False, indent=2)
+        json.dump({"stats": {"total_fav": len(fin), "wins": wins, "accuracy": acc}, "history": hist}, f, ensure_ascii=False, indent=2)
 
 def build():
-    teams = get_teams()
-    inj = get_injuries()
+    teams, inj = get_teams(), get_injuries()
     now = datetime.now(timezone.utc)
-    d_yest = (now - timedelta(days=1)).strftime("%Y-%m-%d")
-    d_today = now.strftime("%Y-%m-%d")
-
-    s_yest = requests.get(f"{NHL_API}/schedule/{d_yest}", timeout=12).json()
-    s_week = requests.get(f"{NHL_API}/schedule/{d_today}", timeout=12).json()
-
-    by_date = {}
-    for w in s_yest.get("gameWeek", []) + s_week.get("gameWeek", []):
-        by_date[w["date"]] = w.get("games", [])
-
-    active_dates = sorted([d for d in by_date if d >= d_today and len(by_date[d]) > 0])[:3]
+    d_yest, d_today = (now - timedelta(days=1)).strftime("%Y-%m-%d"), now.strftime("%Y-%m-%d")
+    s_yest = requests.get(f"{API}/schedule/{d_yest}", timeout=12).json()
+    s_week = requests.get(f"{API}/schedule/{d_today}", timeout=12).json()
+    by_date = {w["date"]: w.get("games", []) for w in s_yest.get("gameWeek", []) + s_week.get("gameWeek", [])}
+    active = sorted([d for d in by_date if d >= d_today and by_date[d]])[:3]
     matches = []
-
-    for d in active_dates:
+    for d in active:
         prev_d = (datetime.strptime(d, "%Y-%m-%d") - timedelta(days=1)).strftime("%Y-%m-%d")
-        prev_games = by_date.get(prev_d, [])
+        prev_g = by_date.get(prev_d, [])
         for g in by_date[d]:
             if g.get("gameState") in ("FINAL", "OFF"):
                 continue
             ha, aa = g["homeTeam"]["abbrev"], g["awayTeam"]["abbrev"]
             h = teams.get(ha, {"abbr": ha, "name": ha, "logo": "", "points": 0, "pt_pct": 50, "l10_w": 5, "gf_pg": 3.0, "ga_pg": 3.0, "pp": 20, "pk": 80, "xg": 50, "corsi": 50, "streak": ""})
             a = teams.get(aa, {"abbr": aa, "name": aa, "logo": "", "points": 0, "pt_pct": 50, "l10_w": 5, "gf_pg": 3.0, "ga_pg": 3.0, "pp": 20, "pk": 80, "xg": 50, "corsi": 50, "streak": ""})
-
             venue = g.get("venue", {}).get("default") or (ARENAS[ha][3] if ha in ARENAS else "Домашняя арена")
-            hp = next((x for x in prev_games if ha in (x["homeTeam"]["abbrev"], x["awayTeam"]["abbrev"])), None)
-            ap = next((x for x in prev_games if aa in (x["homeTeam"]["abbrev"], x["awayTeam"]["abbrev"])), None)
+            hp = next((x for x in prev_g if ha in (x["homeTeam"]["abbrev"], x["awayTeam"]["abbrev"])), None)
+            ap = next((x for x in prev_g if aa in (x["homeTeam"]["abbrev"], x["awayTeam"]["abbrev"])), None)
             hb, ab = bool(hp), bool(ap)
             hf_km, _ = dist_km(hp["homeTeam"]["abbrev"], ha) if hb else (0, 0)
             af_km, af_tz = dist_km(ap["homeTeam"]["abbrev"], ha) if ab else dist_km(aa, ha)
-
             h_fat = 24 - (9 if hb else 0) - (3 if hf_km > 1200 else 0)
             a_fat = 21 - (9 if ab else 0) - (3 if af_km > 1500 else (1 if af_km > 700 else 0)) - (2 if af_tz >= 2 else 0)
-
-            h_inj_list = next((v for k, v in inj.items() if h["name"].split(" ")[-1] in k or h["name"] in k), [])
+            hi = next((v for k, v in inj.items() if h["name"].split(" ")[-1] in k or h["name"] in k), [])
+            ai = next((v for k, v in inj.items() if a["name"].split(" ")[-1] in k or a["name"] in k), [])
+            h_ros = max(8, min(25, round(h["pt_pct"] * 0.36) - len(hi)))
+            a_ros = max(8, min(25, round(a["pt_pct"] * 0.36) - len(ai)))
+            h_adv = max(5, min(20, round(10 + (h["xg"] - 45) * 0.8 + (h["pp"] + h["pk"] - 100) * 0.35)))
+            a_adv = max(5, min(20, round(10 + (a["xg"] - 45) * 0.8 + (a["pp"] + a["pk"] - 100) * 0.35)))
+            h_frm = max(4, min(15, round(h["l10_w"] * 1.3 + 2)))
+            a_frm = max(4, min(15, round(a["l10_w"] * 1.3 + 1)))
