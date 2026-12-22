@@ -130,3 +130,9 @@ def build():
                 arch[gid] = base
             elif d in active:
                 matches.append(item)
+                if gid not in arch: arch[gid] = item
+    matches.sort(key=lambda x: x["start_ts"])
+    all_fin = sorted(list((v for v in arch.values() if v.get("real_score"))), key=lambda x: x.get("start_ts", 0), reverse=True)
+    json.dump({"updated_msk": upd, "standings": list(teams.values()), "matches": matches, "archive": all_fin[:1500]}, open("data.json", "w", encoding="utf-8"), ensure_ascii=False, indent=2)
+
+build()
