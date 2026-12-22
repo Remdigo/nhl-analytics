@@ -1,5 +1,5 @@
 {
-  "updated_msk": "22.12.2026 15:35",
+  "updated_msk": "22.12.2026 19:35",
   "standings": [
     {
       "abbr": "EDM",
@@ -640,9 +640,9 @@
       },
       "h_inj": [
         "Sorokin (G — Lower Body)",
+        "Pulock (D — Shoulder)",
         "Horvat (C — Lower Body)",
         "Chaffee (RW — Lower Body)",
-        "Pulock (D — Shoulder)",
         "Palmieri (C — Knee)",
         "Duclair (LW — Lower Body)"
       ],
@@ -698,17 +698,18 @@
       },
       "h_inj": [
         "Tolvanen (RW — Lower Body)",
+        "Thompson (C — Undisclosed)",
         "Smits (D — Upper Body)",
         "Bjorkstrand (RW — Upper Body)",
         "Veleno (C — Lower Body)",
         "Shesterkin (G — Knee)"
       ],
       "a_inj": [],
-      "h_tot": 70,
+      "h_tot": 69,
       "a_tot": 89,
-      "diff": -19,
+      "diff": -20,
       "is_fav": true,
-      "verdict": "ЯВНЫЙ ФАВОРИТ: New Jersey Devils (+19 б.)",
+      "verdict": "ЯВНЫЙ ФАВОРИТ: New Jersey Devils (+20 б.)",
       "tot_text": "Верховой темп (Прогноз голов: 6.64 → результативный хоккей)",
       "exp_score": "2.86 : 3.78",
       "log_text": "Дом (24/25): отдых | Гости (21/25): отдых, перелет 15 км (смена поясов: 0ч)"
@@ -1215,9 +1216,9 @@
       "h_inj": [],
       "a_inj": [
         "Sorokin (G — Lower Body)",
+        "Pulock (D — Shoulder)",
         "Horvat (C — Lower Body)",
         "Chaffee (RW — Lower Body)",
-        "Pulock (D — Shoulder)",
         "Palmieri (C — Knee)",
         "Duclair (LW — Lower Body)"
       ],
@@ -1783,16 +1784,17 @@
       "h_inj": [],
       "a_inj": [
         "Tolvanen (RW — Lower Body)",
+        "Thompson (C — Undisclosed)",
         "Smits (D — Upper Body)",
         "Bjorkstrand (RW — Upper Body)",
         "Veleno (C — Lower Body)",
         "Shesterkin (G — Knee)"
       ],
       "h_tot": 82,
-      "a_tot": 65,
-      "diff": 17,
+      "a_tot": 64,
+      "diff": 18,
       "is_fav": true,
-      "verdict": "ЯВНЫЙ ФАВОРИТ: St. Louis Blues (+17 б.)",
+      "verdict": "ЯВНЫЙ ФАВОРИТ: St. Louis Blues (+18 б.)",
       "tot_text": "Верховой темп (Прогноз голов: 6.28 → результативный хоккей)",
       "exp_score": "3.32 : 2.96",
       "log_text": "Дом (24/25): отдых | Гости (20/25): отдых, перелет 1405 км (смена поясов: 1ч)"
@@ -1992,9 +1994,9 @@
       },
       "h_inj": [
         "Sorokin (G — Lower Body)",
+        "Pulock (D — Shoulder)",
         "Horvat (C — Lower Body)",
         "Chaffee (RW — Lower Body)",
-        "Pulock (D — Shoulder)",
         "Palmieri (C — Knee)",
         "Duclair (LW — Lower Body)"
       ],
