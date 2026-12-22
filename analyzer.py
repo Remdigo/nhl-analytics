@@ -2,10 +2,10 @@ import requests, json, math, os
 from datetime import datetime, timedelta, timezone
 from bs4 import BeautifulSoup
 
-API = "https://" + ".".join(["api-web", "nhle", "com"]) + "/v1"
-STATS = "https://" + ".".join(["api", "nhle", "com"]) + "/stats/rest/en"
-MP = "https://" + ".".join(["moneypuck", "com"]) + "/moneypuck/playerData/seasonSummary/2026/regular/teams.csv"
-CBS = "https://" + ".".join(["www", "cbssports", "com"]) + "/nhl/injuries/"
+API = "https://" + ".".join(("api-web", "nhle", "com")) + "/v1"
+STATS = "https://" + ".".join(("api", "nhle", "com")) + "/stats/rest/en"
+MP = "https://" + ".".join(("moneypuck", "com")) + "/moneypuck/playerData/seasonSummary/2026/regular/teams.csv"
+CBS = "https://" + ".".join(("www", "cbssports", "com")) + "/nhl/injuries/"
 
 ARENAS = {
     "ANA": (33.81, -117.88, -8, "Honda Center"), "BOS": (42.37, -71.06, -5, "TD Garden"),
@@ -74,7 +74,7 @@ def get_injuries():
             name = ttl.get_text(strip=True) if ttl else ""
             players = list()
             for tr in sec.select("tr")[1:7]:
-                c = [td.get_text(" ", strip=True) for td in tr.select("td")]
+                c = list((td.get_text(" ", strip=True) for td in tr.select("td")))
                 if len(c) >= 4:
                     p = c[0].split(" ")[-1] if len(c[0].split(" ")) > 2 else c[0]
                     players.append(f"{p} ({c[1]} — {c[3]})")
@@ -95,7 +95,7 @@ def build():
     w1 = requests.get(f"{API}/schedule/{d_yest}", timeout=12).json().get("gameWeek", list())
     w2 = requests.get(f"{API}/schedule/{d_today}", timeout=12).json().get("gameWeek", list())
     by_date = {w["date"]: w.get("games", list()) for w in w1 + w2}
-    active = sorted([d for d in by_date if d >= d_today and by_date[d]])[:3]
+    active = sorted(list((d for d in by_date if d >= d_today and by_date[d])))[:3]
     matches = list()
     for d in sorted(by_date.keys()):
         prev_g = by_date.get((datetime.strptime(d, "%Y-%m-%d") - timedelta(days=1)).strftime("%Y-%m-%d"), list())
