@@ -77,6 +77,27 @@ def get_injuries():
     except Exception: pass
     return inj
 
+def make_news(matches, fin, upd):
+    news = []
+    favs = [m for m in matches if m["is_fav"]][:4]
+    if favs:
+        lines = [f"• {m['home']['name']} — {m['away']['name']} ({m['time_msk']}): {m['verdict']}." for m in favs]
+        news.append({"tag": "🔥 СВОДКА ДНЯ", "date": upd, "title": f"Главные фавориты ближайших матчей НХЛ: математический разбор ({len(favs)} игр)", "text": "Алгоритм IceMetric проанализировал календарь, усталость B2B и продвинутую статистику xG. Наибольший предматчевый перевес зафиксирован в следующих встречах:\n" + "\n".join(lines)})
+    inj_lines = []
+    for m in matches[:8]:
+        if m["h_inj"]: inj_lines.append(f"• {m['home']['name']}: {', '.join(m['h_inj'][:3])}")
+        if m["a_inj"]: inj_lines.append(f"• {m['away']['name']}: {', '.join(m['a_inj'][:3])}")
+    if inj_lines:
+        news.append({"tag": "🚑 ЛАЗАРЕТ НХЛ", "date": upd, "title": "Актуальные потери и травмы игроков НХЛ перед стартом игровой ночи", "text": "Сводка кадровых потерь команд-участниц ближайшего игрового дня по данным медицинских отчётов лиги:\n" + "\n".join(list(dict.fromkeys(inj_lines))[:10])})
+    high = [m for m in matches if "Верховой" in m["tot_text"]][:4]
+    if high:
+        h_lines = [f"• {m['home']['name']} — {m['away']['name']} ({m['time_msk']}): ожидаемый счёт {m['exp_score']}." for m in high]
+        news.append({"tag": "⚡ ОЖИДАЕМЫЕ ГОЛЫ (xG)", "date": upd, "title": "Самые результативные матчи дня НХЛ по модели ожидаемых шайб", "text": "По совокупности бросковой активности (Corsi%) и игры спецбригад большинства наиболее открытый хоккей ожидается в матчах:\n" + "\n".join(h_lines)})
+    if fin:
+        r_lines = [f"• {x['home']['name']} {x['real_score']} {x['away']['name']} ({x['time_msk']}) — {x['verdict']}." for x in fin[:5]]
+        news.append({"tag": "📊 ИТОГИ НОЧИ", "date": upd, "title": "Результаты прошедших матчей НХЛ и проверка предматчевых раскладов", "text": "Сводка завершившихся встреч регулярного чемпионата НХЛ с итоговым счётом и проверкой индекса силы:\n" + "\n".join(r_lines)})
+    return news
+
 def build():
     teams, inj, arch = get_teams(), get_injuries(), {}
     if os.path.exists("data.json"):
@@ -85,6 +106,7 @@ def build():
             for it in old.get("archive", []) + old.get("matches", []): arch[str(it["id"])] = it
         except Exception: pass
     now = datetime.now(timezone.utc)
+    upd = (now + timedelta(hours=3)).strftime("%d.%m.%Y %H:%M")
     d_yest, d_today = (now - timedelta(days=1)).strftime("%Y-%m-%d"), now.strftime("%Y-%m-%d")
     by_date = {w["date"]: w.get("games", []) for w in requests.get(f"{API}/schedule/{d_yest}", timeout=12).json().get("gameWeek", []) + requests.get(f"{API}/schedule/{d_today}", timeout=12).json().get("gameWeek", [])}
     active, matches = sorted([d for d in by_date if d >= d_today and by_date[d]])[:3], []
@@ -107,19 +129,3 @@ def build():
             ea = round((a["gf_pg"] + h["ga_pg"]) / 2 * (a["xg"] / 50) * 0.97, 2)
             et = round(eh + ea, 2)
             htot = h_fat + max(8, min(25, round(h["pt_pct"] * 0.36) - len(hi))) + max(5, min(20, round(10 + (h["xg"] - 45) * 0.8 + (h["pp"] + h["pk"] - 100) * 0.35))) + max(4, min(15, round(h["l10_w"] * 1.3 + 2))) + max(5, min(15, round(eh * 3.8)))
-            atot = a_fat + max(8, min(25, round(a["pt_pct"] * 0.36) - len(ai))) + max(5, min(20, round(10 + (a["xg"] - 45) * 0.8 + (a["pp"] + a["pk"] - 100) * 0.35))) + max(4, min(15, round(a["l10_w"] * 1.3 + 1))) + max(5, min(15, round(ea * 3.8)))
-            diff = htot - atot
-            msk_dt = datetime.strptime(g["startTimeUTC"], "%Y-%m-%dT%H:%M:%SZ") + timedelta(hours=3)
-            item = {"id": g["id"], "start_ts": int(msk_dt.timestamp()), "date_msk": msk_dt.strftime("%d.%m"), "time_msk": msk_dt.strftime("%d.%m %H:%M МСК"), "venue": venue, "home": h, "away": a, "h_inj": hi, "a_inj": ai, "h_tot": htot, "a_tot": atot, "diff": diff, "is_fav": abs(diff) >= 9, "verdict": f"ЯВНЫЙ ФАВОРИТ: {h['name']} (+{diff} б.)" if diff >= 9 else (f"ЯВНЫЙ ФАВОРИТ: {a['name']} (+{abs(diff)} б.)" if diff <= -9 else f"Равный матч (перевес {abs(diff)} б.)"), "tot_text": f"Верховой темп (Прогноз голов: {et} → результативный хоккей)" if et >= 6.2 else (f"Низовой темп (Прогноз голов: {et} → закрытая игра)" if et <= 5.4 else f"Средний темп (Прогноз голов: {et})"), "exp_score": f"{eh} : {ea}", "log_text": f"Дом ({h_fat}/25): {'B2B (играли вчера)' if hb else 'отдых'} | Гости ({a_fat}/25): {'B2B + перелет ' + str(af_km) + ' км' if ab else 'отдых, перелет ' + str(af_km) + ' км (смена поясов: ' + str(af_tz) + 'ч)'}"}
-            if g.get("gameState") in ("FINAL", "OFF"):
-                hs, as_ = g.get("homeTeam", {}).get("score", 0), g.get("awayTeam", {}).get("score", 0)
-                base = arch.get(gid, item)
-                base["real_score"] = f"{hs} : {as_}"
-                fav = "home" if base.get("diff", diff) >= 9 else ("away" if base.get("diff", diff) <= -9 else "none")
-                base["status"] = "neutral" if fav == "none" else ("win" if fav == ("home" if hs > as_ else "away") else "loss")
-                arch[gid] = base
-            elif d in active:
-                matches.append(item)
-                if gid not in arch: arch[gid] = item
-    matches.sort(key=lambda x: x["start_ts"])
-    all_fin = sorted([v for v in arch.values() if v.get("real_score")], key=lambda x: x.get("start_ts", 0), reverse=True)
