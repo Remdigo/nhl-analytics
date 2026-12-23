@@ -8,6 +8,11 @@ on:
     - cron: '15,45 16-23 * * *'
     - cron: '15,45 0-6 * * *'
   workflow_dispatch:
+    inputs:
+      retrain:
+        description: 'Принудительно запустить переобучение весов (true / false)'
+        required: false
+        default: 'false'
 
 permissions:
   contents: write
@@ -27,12 +32,14 @@ jobs:
       - name: Install dependencies
         run: pip install requests beautifulsoup4
 
-      - name: Run NHL analyzer
+      - name: Run NHL analyzer and self-learning
+        env:
+          FORCE_RETRAIN: ${{ github.event.inputs.retrain || 'false' }}
         run: python analyzer.py
 
-      - name: Commit and push updated JSON
+      - name: Commit and push updated JSON and weights
         run: |
           git config --local user.email "bot@icemetricnhl.ru"
           git config --local user.name "github-actions[bot]"
-          git add data.json
-          git diff --quiet && git diff --staged --quiet || (git commit -m "Auto-update NHL stats v3.0" && git push)
+          git add data.json weights.json
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Auto-update NHL stats & self-learning" && git push)
