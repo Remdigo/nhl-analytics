@@ -1,5 +1,5 @@
 {
-  "updated_msk": "23.12.2026 18:38",
+  "updated_msk": "23.12.2026 22:39",
   "model_info": "Базовая калибровка v3.3 Pro (исходы + тоталы + H2H + фаза сезона)",
   "standings": [
     {
@@ -1086,9 +1086,9 @@
       "h_inj": [],
       "a_inj": [
         "Sorokin (G - Lower Body)",
+        "Chaffee (RW - Lower Body)",
         "Pulock (D - Shoulder)",
         "Horvat (C - Lower Body)",
-        "Chaffee (RW - Lower Body)",
         "Palmieri (C - Knee)",
         "Duclair (LW - Lower Body)",
         "Romanov (D - Knee)"
@@ -1963,8 +1963,8 @@
       "h_inj": [],
       "a_inj": [
         "Tolvanen (RW - Lower Body)",
-        "Bjorkstrand (RW - Upper Body)",
         "Smits (D - Upper Body)",
+        "Bjorkstrand (RW - Upper Body)",
         "Veleno (C - Lower Body)",
         "Shesterkin (G - Knee)"
       ],
@@ -2284,9 +2284,9 @@
       },
       "h_inj": [
         "Sorokin (G - Lower Body)",
+        "Chaffee (RW - Lower Body)",
         "Pulock (D - Shoulder)",
         "Horvat (C - Lower Body)",
-        "Chaffee (RW - Lower Body)",
         "Palmieri (C - Knee)",
         "Duclair (LW - Lower Body)",
         "Romanov (D - Knee)"
