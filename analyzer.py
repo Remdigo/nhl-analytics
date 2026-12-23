@@ -49,7 +49,8 @@ def get_teams():
             "streak": f"{t.get('streakCode', '')}{t.get('streakCount', '')}"
         }
     try:
-        for r in requests.get(f"{STATS}/team/summary?cayenneExp=seasonId=20262027%20and%20gameTypeId=2", timeout=10).json().get("data", list()):
+        url = f"{STATS}/team/summary?cayenneExp=seasonId=20262027%20and%20gameTypeId=2"
+        for r in requests.get(url, timeout=10).json().get("data", list()):
             fn = r.get("teamFullName", "")
             for info in teams.values():
                 if info["name"] in fn or fn in info["name"]:
@@ -61,7 +62,8 @@ def get_teams():
         if mp.status_code == 200:
             lines = mp.text.splitlines()
             hd = lines[0].split(",")
-            it, isit, ixg, ic = hd.index("team"), hd.index("situation"), hd.index("xGoalsPercentage"), hd.index("corsiPercentage")
+            it, isit = hd.index("team"), hd.index("situation")
+            ixg, ic = hd.index("xGoalsPercentage"), hd.index("corsiPercentage")
             for ln in lines[1:]:
                 c = ln.split(",")
                 if len(c) > ic and c[isit] == "5on5":
@@ -94,33 +96,37 @@ def build():
     if os.path.exists("data.json"):
         try:
             old = json.load(open("data.json", "r", encoding="utf-8"))
-            for it in old.get("archive", list()) + old.get("matches", list()): arch[str(it["id"])] = it
+            for it in old.get("archive", list()) + old.get("matches", list()):
+                arch[str(it["id"])] = it
         except Exception: pass
     now = datetime.now(timezone.utc)
     upd = (now + timedelta(hours=3)).strftime("%d.%m.%Y %H:%M МСК")
-    d_yest, d_today = (now - timedelta(days=1)).strftime("%Y-%m-%d"), now.strftime("%Y-%m-%d")
+    d_yest = (now - timedelta(days=1)).strftime("%Y-%m-%d")
+    d_today = now.strftime("%Y-%m-%d")
     w1 = requests.get(f"{API}/schedule/{d_yest}", timeout=12).json().get("gameWeek", list())
     w2 = requests.get(f"{API}/schedule/{d_today}", timeout=12).json().get("gameWeek", list())
     by_date = {w["date"]: w.get("games", list()) for w in w1 + w2}
     done_states = ["FINAL", "OFF"]
-
     unfinished = dict()
     for games_list in by_date.values():
         for g in games_list:
             if g.get("gameState") not in done_states:
-                g_ts = int((datetime.strptime(g["startTimeUTC"], "%Y-%m-%dT%H:%M:%SZ") + timedelta(hours=3)).timestamp())
+                dt_u = datetime.strptime(g["startTimeUTC"], "%Y-%m-%dT%H:%M:%SZ") + timedelta(hours=3)
+                g_ts = int(dt_u.timestamp())
                 for side in ("homeTeam", "awayTeam"):
                     ab = g[side]["abbrev"]
                     unfinished.setdefault(ab, list()).append(g_ts)
-
     active = sorted(list((d for d in by_date if d >= d_today and by_date[d])))[:3]
     matches = list()
+    def_t = {"points": 0, "pt_pct": 50, "l10_w": 5, "gf_pg": 3.0, "ga_pg": 3.0, "pp": 20, "pk": 80, "xg": 50, "corsi": 50, "streak": ""}
     for d in sorted(by_date.keys()):
-        prev_g = by_date.get((datetime.strptime(d, "%Y-%m-%d") - timedelta(days=1)).strftime("%Y-%m-%d"), list())
+        prev_d = (datetime.strptime(d, "%Y-%m-%d") - timedelta(days=1)).strftime("%Y-%m-%d")
+        prev_g = by_date.get(prev_d, list())
         for g in by_date[d]:
-            gid, ha, aa = str(g["id"]), g["homeTeam"]["abbrev"], g["awayTeam"]["abbrev"]
-            h = teams.get(ha, {"abbr": ha, "name": ha, "logo": "", "points": 0, "pt_pct": 50, "l10_w": 5, "gf_pg": 3.0, "ga_pg": 3.0, "pp": 20, "pk": 80, "xg": 50, "corsi": 50, "streak": ""})
-            a = teams.get(aa, {"abbr": aa, "name": aa, "logo": "", "points": 0, "pt_pct": 50, "l10_w": 5, "gf_pg": 3.0, "ga_pg": 3.0, "pp": 20, "pk": 80, "xg": 50, "corsi": 50, "streak": ""})
+            gid = str(g["id"])
+            ha, aa = g["homeTeam"]["abbrev"], g["awayTeam"]["abbrev"]
+            h = teams.get(ha, dict(abbr=ha, name=ha, logo="", **def_t))
+            a = teams.get(aa, dict(abbr=aa, name=aa, logo="", **def_t))
             venue = g.get("venue", dict()).get("default") or (ARENAS[ha][3] if ha in ARENAS else "Домашняя арена")
             hp = next((x for x in prev_g if ha in (x["homeTeam"]["abbrev"], x["awayTeam"]["abbrev"])), None)
             ap = next((x for x in prev_g if aa in (x["homeTeam"]["abbrev"], x["awayTeam"]["abbrev"])), None)
@@ -134,8 +140,16 @@ def build():
             eh = round((h["gf_pg"] + a["ga_pg"]) / 2 * (h["xg"] / 50) * 1.03, 2)
             ea = round((a["gf_pg"] + h["ga_pg"]) / 2 * (a["xg"] / 50) * 0.97, 2)
             et = round(eh + ea, 2)
-            htot = h_fat + max(8, min(25, round(h["pt_pct"] * 0.36) - len(hi))) + max(5, min(20, round(10 + (h["xg"] - 45) * 0.8 + (h["pp"] + h["pk"] - 100) * 0.35))) + max(4, min(15, round(h["l10_w"] * 1.3 + 2))) + max(5, min(15, round(8 + (eh - ea) * 3)))
-            atot = a_fat + max(8, min(25, round(a["pt_pct"] * 0.36) - len(ai))) + max(5, min(20, round(10 + (a["xg"] - 45) * 0.8 + (a["pp"] + a["pk"] - 100) * 0.35))) + max(4, min(15, round(a["l10_w"] * 1.3 + 1))) + max(5, min(15, round(7 + (ea - eh) * 3)))
+            h_p2 = max(8, min(25, round(h["pt_pct"] * 0.36) - len(hi)))
+            h_p3 = max(5, min(20, round(10 + (h["xg"] - 45) * 0.8 + (h["pp"] + h["pk"] - 100) * 0.35)))
+            h_p4 = max(4, min(15, round(h["l10_w"] * 1.3 + 2)))
+            h_p5 = max(5, min(15, round(8 + (eh - ea) * 3)))
+            htot = h_fat + h_p2 + h_p3 + h_p4 + h_p5
+            a_p2 = max(8, min(25, round(a["pt_pct"] * 0.36) - len(ai)))
+            a_p3 = max(5, min(20, round(10 + (a["xg"] - 45) * 0.8 + (a["pp"] + a["pk"] - 100) * 0.35)))
+            a_p4 = max(4, min(15, round(a["l10_w"] * 1.3 + 1)))
+            a_p5 = max(5, min(15, round(7 + (ea - eh) * 3)))
+            atot = a_fat + a_p2 + a_p3 + a_p4 + a_p5
             msk_dt = datetime.strptime(g["startTimeUTC"], "%Y-%m-%dT%H:%M:%SZ") + timedelta(hours=3)
             ts = int(msk_dt.timestamp())
             is_prelim = any(t < ts for t in unfinished.get(ha, list()) + unfinished.get(aa, list()))
@@ -150,8 +164,9 @@ def build():
                 "h_fat": h_fat, "a_fat": a_fat, "h_tot": htot, "a_tot": atot, "diff": diff,
                 "raw_diff": raw_diff, "exp_h": eh, "exp_a": ea, "exp_tot": et
             }
-                       if g.get("gameState") in done_states:
-                hs, as_ = g.get("homeTeam", dict()).get("score", 0), g.get("awayTeam", dict()).get("score", 0)
+            if g.get("gameState") in done_states:
+                hs = g.get("homeTeam", dict()).get("score", 0)
+                as_ = g.get("awayTeam", dict()).get("score", 0)
                 base = arch.get(gid, item)
                 base["real_score"] = f"{hs} : {as_}"
                 d_check = base.get("raw_diff", base.get("diff", raw_diff))
@@ -163,6 +178,7 @@ def build():
                 if gid not in arch: arch[gid] = item
     matches.sort(key=lambda x: x["start_ts"])
     all_fin = sorted(list((v for v in arch.values() if v.get("real_score"))), key=lambda x: x.get("start_ts", 0), reverse=True)
-    json.dump({"updated_msk": upd, "standings": list(teams.values()), "matches": matches, "archive": all_fin[:1500]}, open("data.json", "w", encoding="utf-8"), ensure_ascii=False, indent=2)
+    out = {"updated_msk": upd, "standings": list(teams.values()), "matches": matches, "archive": all_fin[:1500]}
+    json.dump(out, open("data.json", "w", encoding="utf-8"), ensure_ascii=False, indent=2)
 
 build()
