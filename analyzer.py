@@ -88,6 +88,26 @@ def get_teams():
     except Exception: pass
     return teams
 
+def get_h2h_edge(ha, aa, cache):
+    pair = tuple(sorted((ha, aa)))
+    if pair in cache:
+        w_map = cache[pair]
+    else:
+        w_map = {ha: 0, aa: 0}
+        try:
+            sc = requests.get(f"{API}/club-schedule-season/{ha}/20262027", headers=HDR, timeout=8).json()
+            for g in sc.get("games", list()):
+                if g.get("gameType") == 2 and g.get("gameState") in ("FINAL", "OFF"):
+                    h_ab = g.get("homeTeam", dict()).get("abbrev")
+                    a_ab = g.get("awayTeam", dict()).get("abbrev")
+                    if set((h_ab, a_ab)) == set((ha, aa)):
+                        hs = g.get("homeTeam", dict()).get("score", 0)
+                        as_ = g.get("awayTeam", dict()).get("score", 0)
+                        win_ab = h_ab if hs > as_ else a_ab
+                        w_map[win_ab] = w_map.get(win_ab, 0) + 1
+        except Exception: pass
+        cache[pair] = w_map
+    return w_map.get(ha, 0) - w_map.get(aa, 0)
 def get_rosters():
     p_impact, goalies, g_by_id = dict(), dict(), dict()
     try:
@@ -133,12 +153,13 @@ def check_gameday_roster(gid, g_by_id):
             return True, h_sv, a_sv
     except Exception: pass
     return False, None, None
+
 def load_weights():
     base = {
-        "fav_threshold": 14, "home_base": 24, "w_xg": 0.75, "w_gk": 2.6, "w_form": 1.3,
+        "fav_threshold": 14, "home_base": 24, "w_xg": 0.75, "w_gk": 2.6, "w_form": 1.3, "w_h2h": 2.0,
         "tot_mult": 1.0, "tot_over_thr": 5.85, "tot_under_thr": 5.35,
         "trained_on": 0, "win_rate": 0.0, "tot_trained_on": 0, "tot_win_rate": 0.0,
-        "last_note": "Базовая калибровка v3.2 (исходы + тоталы)"
+        "last_note": "Базовая калибровка v3.3 Pro (исходы + тоталы + H2H + фаза сезона)"
     }
     if os.path.exists("weights.json"):
         try:
@@ -190,12 +211,12 @@ def calibrate_weights(arch_list, w, force=False):
         if len(t_loss) >= 3:
             if over_err / len(t_loss) > 0.62 and w["tot_mult"] > 0.92:
                 w["tot_mult"] = round(w["tot_mult"] - 0.015, 3)
-                notes.append("снижен множитель голов (меньше ложных ТБ)")
+                notes.append("снижен множитель голов")
             elif under_err / len(t_loss) > 0.62 and w["tot_mult"] < 1.08:
                 w["tot_mult"] = round(w["tot_mult"] + 0.015, 3)
-                notes.append("повышен множитель голов (меньше ложных ТМ)")
+                notes.append("повышен множитель голов")
         w["tot_trained_on"], w["tot_win_rate"] = nt, t_rate
-    w["last_note"] = f"v3.2 • Исходы: {w['win_rate']}% ({n} игр) | Тоталы: {w['tot_win_rate']}% ({nt} игр) • " + (", ".join(notes) if notes else "веса сбалансированы")
+    w["last_note"] = f"v3.3 Pro • Исходы: {w['win_rate']}% ({n} игр) | Тоталы: {w['tot_win_rate']}% ({nt} игр) • " + (", ".join(notes) if notes else "веса сбалансированы")
     return w
 
 def get_injuries():
@@ -232,7 +253,7 @@ def build():
     for t in teams.values():
         sh_pct = (t["gf_pg"] / 30.0) * 100
         t["pdo"] = round(t["sv_pct"] + sh_pct, 1)
-    inj, arch = get_injuries(), dict()
+    inj, arch, h2h_cache = get_injuries(), dict(), dict()
     if os.path.exists("data.json"):
         try:
             old = json.load(open("data.json", "r", encoding="utf-8"))
@@ -266,7 +287,7 @@ def build():
                     unfinished.setdefault(ab, list()).append(g_ts)
     active = sorted(list((d for d in by_date if d >= d_today and by_date[d])))[:3]
     matches = list()
-    def_t = {"points": 0, "pt_pct": 50, "h_pt_pct": 50, "r_pt_pct": 50, "l10_w": 5, "gf_pg": 3.0, "ga_pg": 3.0, "h_gf": 3.0, "h_ga": 3.0, "r_gf": 3.0, "r_ga": 3.0, "l10_gf": 3.0, "l10_ga": 3.0, "pp": 20, "pk": 80, "pim_pg": 8.5, "xg": 50, "corsi": 50, "sv_pct": 90.5, "bk_sv_pct": 89.5, "pdo": 100.0, "streak": ""}
+    def_t = {"points": 0, "games": 35, "pt_pct": 50, "h_pt_pct": 50, "r_pt_pct": 50, "l10_w": 5, "gf_pg": 3.0, "ga_pg": 3.0, "h_gf": 3.0, "h_ga": 3.0, "r_gf": 3.0, "r_ga": 3.0, "l10_gf": 3.0, "l10_ga": 3.0, "pp": 20, "pk": 80, "pim_pg": 8.5, "xg": 50, "corsi": 50, "sv_pct": 90.5, "bk_sv_pct": 89.5, "pdo": 100.0, "streak": ""}
     thr = w_cfg["fav_threshold"]
     for d in sorted(by_date.keys()):
         prev_d = (datetime.strptime(d, "%Y-%m-%d") - timedelta(days=1)).strftime("%Y-%m-%d")
@@ -302,6 +323,12 @@ def build():
                 if mins_to_start <= 45: confirmed = True
             h_sv = c_hsv if c_hsv else (h["bk_sv_pct"] if hb else h["sv_pct"])
             a_sv = c_asv if c_asv else (a["bk_sv_pct"] if ab_b2b else a["sv_pct"])
+            avg_gp = (h.get("games", 35) + a.get("games", 35)) / 2.0
+            spring_k = 0.96 if avg_gp >= 64 else 1.0
+            h_playoff_mot = 2 if (avg_gp >= 58 and 51.0 <= h["pt_pct"] <= 61.0) else 0
+            a_playoff_mot = 2 if (avg_gp >= 58 and 51.0 <= a["pt_pct"] <= 61.0) else 0
+            h2h_diff = get_h2h_edge(ha, aa, h2h_cache) if d in active else 0
+            h2h_pts = max(-4, min(4, round(h2h_diff * w_cfg.get("w_h2h", 2.0))))
             rust_k = 0.94 if (h_rest_d >= 3.2 and a_rest_d >= 3.2) else 1.0
             h_att = (h["h_gf"] * 0.45 + h["l10_gf"] * 0.35 + h["gf_pg"] * 0.20) * (1 - min(0.08, h_stars * 0.035))
             a_att = (a["r_gf"] * 0.45 + a["l10_gf"] * 0.35 + a["gf_pg"] * 0.20) * (1 - min(0.08, a_stars * 0.035))
@@ -312,8 +339,8 @@ def build():
             l10_pace = ((h["l10_gf"] + h["l10_ga"]) + (a["l10_gf"] + a["l10_ga"])) / 2.0
             pace_k = 1.04 if l10_pace >= 6.6 else (0.96 if l10_pace <= 5.0 else 1.0)
             tm = w_cfg.get("tot_mult", 1.0)
-            eh = round(((h_att + a_def) / 2 * (h["xg"] / 50) * (90.5 / max(a_sv, 87.0)) * 1.02 + h_pp_edge) * rust_k * pace_k * tm, 2)
-            ea = round(((a_att + h_def) / 2 * (a["xg"] / 50) * (90.5 / max(h_sv, 87.0)) * 0.98 + a_pp_edge) * rust_k * pace_k * tm, 2)
+            eh = round(((h_att + a_def) / 2 * (h["xg"] / 50) * (90.5 / max(a_sv, 87.0)) * 1.02 + h_pp_edge) * rust_k * pace_k * spring_k * tm, 2)
+            ea = round(((a_att + h_def) / 2 * (a["xg"] / 50) * (90.5 / max(h_sv, 87.0)) * 0.98 + a_pp_edge) * rust_k * pace_k * spring_k * tm, 2)
             eh, ea = max(1.35, eh), max(1.35, ea)
             et = round(eh + ea, 2)
             h_pdo_adj = -2 if h["pdo"] > 103.5 else (2 if h["pdo"] < 97.0 else 0)
@@ -324,8 +351,8 @@ def build():
             a_gk = max(-6, min(6, round((a_sv - 90.5) * w_cfg["w_gk"])))
             h_loc_pct = h["h_pt_pct"] * 0.5 + h["pt_pct"] * 0.5
             a_loc_pct = a["r_pt_pct"] * 0.5 + a["pt_pct"] * 0.5
-            htot = h_fat + max(6, min(25, round(h_loc_pct * 0.35) - h_pen)) + max(5, min(20, round(10 + (h["xg"] - 45) * w_cfg["w_xg"] + (h["pp"] + h["pk"] - 100) * 0.35))) + max(4, min(16, round(h["l10_w"] * w_cfg["w_form"] + 2) + h_strk + h_pdo_adj)) + max(4, min(16, round(8 + (eh - ea) * 3) + h_gk))
-            atot = a_fat + max(6, min(25, round(a_loc_pct * 0.35) - a_pen)) + max(5, min(20, round(10 + (a["xg"] - 45) * w_cfg["w_xg"] + (a["pp"] + a["pk"] - 100) * 0.35))) + max(4, min(16, round(a["l10_w"] * w_cfg["w_form"] + 1) + a_strk + a_pdo_adj)) + max(4, min(16, round(7 + (ea - eh) * 3) + a_gk))
+            htot = h_fat + max(6, min(25, round(h_loc_pct * 0.35) - h_pen)) + max(5, min(20, round(10 + (h["xg"] - 45) * w_cfg["w_xg"] + (h["pp"] + h["pk"] - 100) * 0.35))) + max(4, min(16, round(h["l10_w"] * w_cfg["w_form"] + 2) + h_strk + h_pdo_adj + h_playoff_mot)) + max(4, min(16, round(8 + (eh - ea) * 3) + h_gk + h2h_pts))
+            atot = a_fat + max(6, min(25, round(a_loc_pct * 0.35) - a_pen)) + max(5, min(20, round(10 + (a["xg"] - 45) * w_cfg["w_xg"] + (a["pp"] + a["pk"] - 100) * 0.35))) + max(4, min(16, round(a["l10_w"] * w_cfg["w_form"] + 1) + a_strk + a_pdo_adj + a_playoff_mot)) + max(4, min(16, round(7 + (ea - eh) * 3) + a_gk - h2h_pts))
             is_prelim = any(t < ts for t in unfinished.get(ha, list()) + unfinished.get(aa, list()))
             raw_diff = htot - atot
             diff = 0 if is_prelim else raw_diff
