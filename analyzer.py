@@ -6,6 +6,7 @@ API = "https://" + ".".join(("api-web", "nhle", "com")) + "/v1"
 STATS = "https://" + ".".join(("api", "nhle", "com")) + "/stats/rest/en"
 MP = "https://" + ".".join(("moneypuck", "com")) + "/moneypuck/playerData/seasonSummary/2026/regular/teams.csv"
 CBS = "https://" + ".".join(("www", "cbssports", "com")) + "/nhl/injuries/"
+HDR = {"User-Agent": "Mozilla/5.0"}
 
 ARENAS = {
     "ANA": (33.81, -117.88, -8, "Honda Center"), "BOS": (42.37, -71.06, -5, "TD Garden"),
@@ -36,7 +37,7 @@ def dist_km(t1, t2):
     return round(12742 * math.atan2(math.sqrt(a), math.sqrt(1 - a))), abs(z1 - z2)
 
 def get_teams():
-    res = requests.get(f"{API}/standings/now", timeout=12).json()
+    res = requests.get(f"{API}/standings/now", headers=HDR, timeout=12).json()
     teams = dict()
     for t in res.get("standings", list()):
         ab, gp = t["teamAbbrev"]["default"], max(t["gamesPlayed"], 1)
@@ -53,7 +54,7 @@ def get_teams():
         }
     try:
         url = f"{STATS}/team/summary?cayenneExp=seasonId=20262027%20and%20gameTypeId=2"
-        for r in requests.get(url, timeout=10).json().get("data", list()):
+        for r in requests.get(url, headers=HDR, timeout=10).json().get("data", list()):
             fn = r.get("teamFullName", "")
             for info in teams.values():
                 if info["name"] in fn or fn in info["name"]:
@@ -61,7 +62,7 @@ def get_teams():
                     info["pk"] = round((r.get("penaltyKillPct") or 0.80) * 100, 1)
     except Exception: pass
     try:
-        mp = requests.get(MP, timeout=10)
+        mp = requests.get(MP, headers=HDR, timeout=10)
         if mp.status_code == 200:
             lines = mp.text.splitlines()
             hd = lines[0].split(",")
@@ -76,31 +77,36 @@ def get_teams():
                         teams[tc]["corsi"] = round(float(c[ic]) * 100, 1)
     except Exception: pass
     return teams
-def get_rosters(teams):
+def get_rosters():
     p_impact, goalies = dict(), dict()
-    for ab in teams:
-        try:
-            st = requests.get(f"{API}/club-stats/{ab}/now", timeout=6).json()
-            imp = dict()
-            for sk in st.get("skaters", list()):
-                ln = sk.get("lastName", dict()).get("default", "").lower()
-                gp = max(sk.get("gamesPlayed", 1), 1)
-                ppg = sk.get("points", 0) / gp
-                pos = sk.get("positionCode", "F")
-                if ln:
-                    w = 3.5 if ppg >= 0.85 else (2.5 if (ppg >= 0.6 or (pos == "D" and ppg >= 0.45)) else (1.3 if ppg >= 0.35 else 0.5))
-                    imp[ln] = max(imp.get(ln, 0), w)
-            p_impact[ab] = imp
-            gl = sorted(st.get("goalies", list()), key=lambda x: x.get("gamesPlayed", 0), reverse=True)
-            if gl and gl[0].get("gamesPlayed", 0) >= 3:
-                goalies[ab] = round((gl[0].get("savePctg") or 0.905) * 100, 2)
-        except Exception: pass
+    try:
+        u1 = f"{STATS}/skater/summary?limit=-1&cayenneExp=seasonId=20262027%20and%20gameTypeId=2"
+        for sk in requests.get(u1, headers=HDR, timeout=12).json().get("data", list()):
+            ab = sk.get("teamAbbrevs", "").split(",")[-1].strip()
+            ln = sk.get("skaterFullName", "").split(" ")[-1].lower()
+            gp = max(sk.get("gamesPlayed", 1), 1)
+            ppg = sk.get("points", 0) / gp
+            pos = sk.get("positionCode", "F")
+            if ab and ln:
+                w = 3.5 if ppg >= 0.85 else (2.5 if (ppg >= 0.6 or (pos == "D" and ppg >= 0.45)) else (1.3 if ppg >= 0.35 else 0.5))
+                p_impact.setdefault(ab, dict())[ln] = max(p_impact.get(ab, dict()).get(ln, 0), w)
+    except Exception: pass
+    try:
+        u2 = f"{STATS}/goalie/summary?limit=-1&cayenneExp=seasonId=20262027%20and%20gameTypeId=2"
+        g_best = dict()
+        for gl in requests.get(u2, headers=HDR, timeout=12).json().get("data", list()):
+            ab = gl.get("teamAbbrevs", "").split(",")[-1].strip()
+            gp = gl.get("gamesPlayed", 0)
+            if ab and gp >= 3 and gp > g_best.get(ab, 0):
+                g_best[ab] = gp
+                goalies[ab] = round((gl.get("savePct") or 0.905) * 100, 2)
+    except Exception: pass
     return p_impact, goalies
 
 def get_injuries():
     inj = dict()
     try:
-        soup = BeautifulSoup(requests.get(CBS, headers={"User-Agent": "Mozilla/5.0"}, timeout=12).text, "html.parser")
+        soup = BeautifulSoup(requests.get(CBS, headers=HDR, timeout=12).text, "html.parser")
         for sec in soup.select("div.TableBase"):
             ttl = sec.find_previous(list(("h3", "div")))
             name = ttl.get_text(strip=True) if ttl else ""
@@ -124,7 +130,7 @@ def calc_inj_penalty(inj_list, imp_map):
     return min(11, round(pen)), stars
 def build():
     teams = get_teams()
-    p_impact, goalies = get_rosters(teams)
+    p_impact, goalies = get_rosters()
     for ab, sv in goalies.items():
         if ab in teams: teams[ab]["sv_pct"] = sv
     inj, arch = get_injuries(), dict()
@@ -138,8 +144,11 @@ def build():
     upd = (now + timedelta(hours=3)).strftime("%d.%m.%Y %H:%M")
     d_yest = (now - timedelta(days=1)).strftime("%Y-%m-%d")
     d_today = now.strftime("%Y-%m-%d")
-    w1 = requests.get(f"{API}/schedule/{d_yest}", timeout=12).json().get("gameWeek", list())
-    w2 = requests.get(f"{API}/schedule/{d_today}", timeout=12).json().get("gameWeek", list())
+    try:
+        w1 = requests.get(f"{API}/schedule/{d_yest}", headers=HDR, timeout=12).json().get("gameWeek", list())
+        w2 = requests.get(f"{API}/schedule/{d_today}", headers=HDR, timeout=12).json().get("gameWeek", list())
+    except Exception:
+        w1, w2 = list(), list()
     by_date = {w["date"]: w.get("games", list()) for w in w1 + w2}
     done_states = ["FINAL", "OFF"]
     unfinished = dict()
