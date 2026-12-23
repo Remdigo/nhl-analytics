@@ -331,3 +331,29 @@ def build():
             item = {
                 "id": gid, "start_ts": ts, "date_msk": msk_dt.strftime("%d.%m"),
                 "time_msk": msk_dt.strftime("%d.%m %H:%M МСК"), "venue": venue,
+                "preliminary": is_prelim, "confirmed": confirmed, "is_fav": is_fav,
+                "verdict": verdict, "tot_text": tot_text, "exp_score": exp_score,
+                "log_text": f"{h_log} | {a_log}", "home": h, "away": a,
+                "h_inj": hi, "a_inj": ai, "h_tot": htot, "a_tot": atot,
+                "diff": diff, "raw_diff": raw_diff
+            }
+            if state in done_states:
+                hs = g.get("homeTeam", dict()).get("score", 0)
+                as_ = g.get("awayTeam", dict()).get("score", 0)
+                base = arch.get(gid, item)
+                base["real_score"] = f"{hs} : {as_}"
+                base["verdict"] = base.get("verdict", base_v)
+                base["exp_score"] = base.get("exp_score", exp_score)
+                d_check = base.get("raw_diff", base.get("diff", raw_diff))
+                fav = "home" if (d_check >= thr and base.get("is_fav", True)) else ("away" if (d_check <= -thr and base.get("is_fav", True)) else "none")
+                base["status"] = "neutral" if fav == "none" else ("win" if fav == ("home" if hs > as_ else "away") else "loss")
+                arch[gid] = base
+            elif d in active:
+                matches.append(item)
+                if gid not in arch or state not in ("LIVE", "CRIT"): arch[gid] = item
+    matches.sort(key=lambda x: x["start_ts"])
+    all_fin = sorted(list((v for v in arch.values() if v.get("real_score"))), key=lambda x: x.get("start_ts", 0), reverse=True)
+    out = {"updated_msk": upd, "model_info": w_cfg["last_note"], "standings": list(teams.values()), "matches": matches, "archive": all_fin[:1500]}
+    json.dump(out, open("data.json", "w", encoding="utf-8"), ensure_ascii=False, indent=2)
+
+build()
