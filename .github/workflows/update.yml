@@ -2,11 +2,11 @@ name: Auto Update NHL
 
 on:
   schedule:
-    # Регулярный запуск каждые 4 часа со сдвигом на 17-ю минуту (без задержек очереди GitHub)
-    - cron: '17 */4 * * *'
-    # Утренние запуски в 06:40 и 09:20 МСК сразу после окончания матчей НХЛ
-    - cron: '40 3 * * *'
-    - cron: '20 6 * * *'
+    # Дневные обновления таблиц и лазарета (раз в 4 часа)
+    - cron: '17 7,11,15 * * *'
+    # Игровое окно НХЛ (с 19:15 до 09:45 МСК каждые 30 мин для проверки составов и вратарей)
+    - cron: '15,45 16-23 * * *'
+    - cron: '15,45 0-6 * * *'
   workflow_dispatch:
 
 permissions:
@@ -35,4 +35,4 @@ jobs:
           git config --local user.email "bot@icemetricnhl.ru"
           git config --local user.name "github-actions[bot]"
           git add data.json
-          git diff --quiet && git diff --staged --quiet || (git commit -m "Auto-update NHL stats" && git push)
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Auto-update NHL stats v3.0" && git push)
