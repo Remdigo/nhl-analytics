@@ -1,5 +1,5 @@
 {
-  "updated_msk": "23.12.2026 14:51",
+  "updated_msk": "23.12.2026 14:57",
   "model_info": "Базовая калибровка v3.1",
   "standings": [
     {
@@ -604,7 +604,7 @@
       "pp": 20.0,
       "pk": 80.0,
       "pim_pg": 8.5,
-      "xg": 46.0,
+      "xg": 47.0,
       "corsi": 52.0,
       "sv_pct": 90.5,
       "bk_sv_pct": 89.5,
@@ -2306,10 +2306,10 @@
       "preliminary": false,
       "confirmed": false,
       "is_fav": false,
-      "verdict": "📊 Небольшое преимущество: Colorado Avalanche (+11 б.)",
-      "tot_text": "Прогноз xG-тотала: 6.84 → 🔥 Уверенный ТБ 5.5",
+      "verdict": "📊 Небольшое преимущество: Colorado Avalanche (+10 б.)",
+      "tot_text": "Прогноз xG-тотала: 6.91 → 🔥 Уверенный ТБ 5.5",
       "exp_score": "3 : 4",
-      "exp_tot": 6.84,
+      "exp_tot": 6.91,
       "log_text": "(22/25) | (20/25) перелет 1321 км поясов: 1ч",
       "home": {
         "abbr": "ANA",
@@ -2333,7 +2333,7 @@
         "pp": 20.0,
         "pk": 80.0,
         "pim_pg": 8.5,
-        "xg": 46.0,
+        "xg": 47.0,
         "corsi": 52.0,
         "sv_pct": 90.5,
         "bk_sv_pct": 89.5,
@@ -2371,10 +2371,10 @@
       },
       "h_inj": [],
       "a_inj": [],
-      "h_tot": 67,
+      "h_tot": 68,
       "a_tot": 78,
-      "diff": -11,
-      "raw_diff": -11
+      "diff": -10,
+      "raw_diff": -10
     },
     {
       "id": "2026020619",
