@@ -73,7 +73,6 @@ def get_teams():
                         teams[tc]["corsi"] = round(float(c[ic]) * 100, 1)
     except Exception: pass
     return teams
-
 def get_injuries():
     inj = dict()
     try:
@@ -100,7 +99,7 @@ def build():
                 arch[str(it["id"])] = it
         except Exception: pass
     now = datetime.now(timezone.utc)
-    upd = (now + timedelta(hours=3)).strftime("%d.%m.%Y %H:%M МСК")
+    upd = (now + timedelta(hours=3)).strftime("%d.%m.%Y %H:%M")
     d_yest = (now - timedelta(days=1)).strftime("%Y-%m-%d")
     d_today = now.strftime("%Y-%m-%d")
     w1 = requests.get(f"{API}/schedule/{d_yest}", timeout=12).json().get("gameWeek", list())
@@ -155,20 +154,31 @@ def build():
             is_prelim = any(t < ts for t in unfinished.get(ha, list()) + unfinished.get(aa, list()))
             raw_diff = htot - atot
             diff = 0 if is_prelim else raw_diff
-            display_venue = f"{venue} • ⏳ Предварительный расчет (обновится после ближайшей игры)" if is_prelim else venue
+            is_fav = (not is_prelim) and (abs(raw_diff) >= 9)
+            fav_name = h["name"] if raw_diff >= 9 else a["name"]
+            base_v = f"🔥 Явный фаворит: {fav_name} (перевес +{abs(raw_diff)} б.)" if abs(raw_diff) >= 9 else ("⚖️ Равные шансы команд (перевес минимальный)" if abs(raw_diff) <= 4 else f"📊 Небольшое преимущество: {fav_name} (+{abs(raw_diff)} б.)")
+            verdict = f"⏳ Предварительный расчет (обновится после ближайшей игры) • {base_v}" if is_prelim else base_v
+            tot_dir = "→ ТБ 5.5" if et >= 5.7 else "→ ТМ 5.5"
+            tot_text = f"Прогноз xG-тотала: {et} {tot_dir}"
+            exp_score = f"{round(eh)} : {round(ea)}"
+            h_log = f"({h_fat}/25)" + (" B2B" if hb else "") + (f" перелет {hf_km} км" if hf_km > 0 else "")
+            a_log = f"({a_fat}/25)" + (" B2B" if ab_b2b else "") + (f" перелет {af_km} км поясов: {af_tz}ч" if af_km > 0 else "")
+            log_text = f"{h_log} | {a_log}"
             item = {
                 "id": gid, "start_ts": ts, "date_msk": msk_dt.strftime("%d.%m"),
-                "time_msk": msk_dt.strftime("%d.%m %H:%M МСК"), "venue": display_venue,
-                "preliminary": is_prelim, "home": h, "away": a, "h_inj": hi, "a_inj": ai,
-                "h_b2b": hb, "a_b2b": ab_b2b, "hf_km": hf_km, "af_km": af_km, "af_tz": af_tz,
-                "h_fat": h_fat, "a_fat": a_fat, "h_tot": htot, "a_tot": atot, "diff": diff,
-                "raw_diff": raw_diff, "exp_h": eh, "exp_a": ea, "exp_tot": et
+                "time_msk": msk_dt.strftime("%d.%m %H:%M МСК"), "venue": venue,
+                "preliminary": is_prelim, "is_fav": is_fav, "verdict": verdict,
+                "tot_text": tot_text, "exp_score": exp_score, "log_text": log_text,
+                "home": h, "away": a, "h_inj": hi, "a_inj": ai,
+                "h_tot": htot, "a_tot": atot, "diff": diff, "raw_diff": raw_diff
             }
             if g.get("gameState") in done_states:
                 hs = g.get("homeTeam", dict()).get("score", 0)
                 as_ = g.get("awayTeam", dict()).get("score", 0)
                 base = arch.get(gid, item)
                 base["real_score"] = f"{hs} : {as_}"
+                base["verdict"] = base.get("verdict", base_v)
+                base["exp_score"] = base.get("exp_score", exp_score)
                 d_check = base.get("raw_diff", base.get("diff", raw_diff))
                 fav = "home" if d_check >= 9 else ("away" if d_check <= -9 else "none")
                 base["status"] = "neutral" if fav == "none" else ("win" if fav == ("home" if hs > as_ else "away") else "loss")
