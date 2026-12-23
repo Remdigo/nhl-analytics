@@ -102,11 +102,12 @@ def build():
     w1 = requests.get(f"{API}/schedule/{d_yest}", timeout=12).json().get("gameWeek", list())
     w2 = requests.get(f"{API}/schedule/{d_today}", timeout=12).json().get("gameWeek", list())
     by_date = {w["date"]: w.get("games", list()) for w in w1 + w2}
+    done_states = ["FINAL", "OFF"]
 
     unfinished = dict()
     for games_list in by_date.values():
         for g in games_list:
-            if g.get("gameState") not in ("FINAL", "OFF"):
+            if g.get("gameState") not in done_states:
                 g_ts = int((datetime.strptime(g["startTimeUTC"], "%Y-%m-%dT%H:%M:%SZ") + timedelta(hours=3)).timestamp())
                 for side in ("homeTeam", "awayTeam"):
                     ab = g[side]["abbrev"]
@@ -149,4 +150,19 @@ def build():
                 "h_fat": h_fat, "a_fat": a_fat, "h_tot": htot, "a_tot": atot, "diff": diff,
                 "raw_diff": raw_diff, "exp_h": eh, "exp_a": ea, "exp_tot": et
             }
-            if g.get("gameState") in ("FINAL", "OFF"):
+                       if g.get("gameState") in done_states:
+                hs, as_ = g.get("homeTeam", dict()).get("score", 0), g.get("awayTeam", dict()).get("score", 0)
+                base = arch.get(gid, item)
+                base["real_score"] = f"{hs} : {as_}"
+                d_check = base.get("raw_diff", base.get("diff", raw_diff))
+                fav = "home" if d_check >= 9 else ("away" if d_check <= -9 else "none")
+                base["status"] = "neutral" if fav == "none" else ("win" if fav == ("home" if hs > as_ else "away") else "loss")
+                arch[gid] = base
+            elif d in active:
+                matches.append(item)
+                if gid not in arch: arch[gid] = item
+    matches.sort(key=lambda x: x["start_ts"])
+    all_fin = sorted(list((v for v in arch.values() if v.get("real_score"))), key=lambda x: x.get("start_ts", 0), reverse=True)
+    json.dump({"updated_msk": upd, "standings": list(teams.values()), "matches": matches, "archive": all_fin[:1500]}, open("data.json", "w", encoding="utf-8"), ensure_ascii=False, indent=2)
+
+build()
