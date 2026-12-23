@@ -133,50 +133,69 @@ def check_gameday_roster(gid, g_by_id):
             return True, h_sv, a_sv
     except Exception: pass
     return False, None, None
-
 def load_weights():
-    base = {"fav_threshold": 14, "home_base": 24, "w_xg": 0.75, "w_gk": 2.6, "w_form": 1.3, "trained_on": 0, "win_rate": 0.0, "last_note": "Базовая калибровка v3.1"}
+    base = {
+        "fav_threshold": 14, "home_base": 24, "w_xg": 0.75, "w_gk": 2.6, "w_form": 1.3,
+        "tot_mult": 1.0, "tot_over_thr": 5.85, "tot_under_thr": 5.35,
+        "trained_on": 0, "win_rate": 0.0, "tot_trained_on": 0, "tot_win_rate": 0.0,
+        "last_note": "Базовая калибровка v3.2 (исходы + тоталы)"
+    }
     if os.path.exists("weights.json"):
         try:
             saved = json.load(open("weights.json", "r", encoding="utf-8"))
             base.update(saved)
         except Exception: pass
     return base
+
 def calibrate_weights(arch_list, w, force=False):
     closed = [x for x in arch_list if x.get("status") in ("win", "loss")]
-    n = len(closed)
-    if n < 12 and not force:
+    tot_closed = [x for x in arch_list if x.get("tot_status") in ("win", "loss")]
+    n, nt = len(closed), len(tot_closed)
+    if n < 12 and nt < 12 and not force:
         return w
-    if n == 0:
+    if n == w.get("trained_on") and nt == w.get("tot_trained_on") and not force:
         return w
-    recent = closed[:50]
-    wins = sum(1 for x in recent if x["status"] == "win")
-    rate = round((wins / len(recent)) * 100, 1)
-    if n == w.get("trained_on") and not force:
-        return w
-    losses = [x for x in recent if x["status"] == "loss"]
-    home_err = sum(1 for x in losses if x.get("raw_diff", 0) > 0)
-    xg_err = sum(1 for x in losses if (x.get("raw_diff", 0) > 0 and x.get("home", dict()).get("xg", 50) > x.get("away", dict()).get("xg", 50) + 3) or (x.get("raw_diff", 0) < 0 and x.get("away", dict()).get("xg", 50) > x.get("home", dict()).get("xg", 50) + 3))
-    gk_err = sum(1 for x in losses if (x.get("raw_diff", 0) > 0 and x.get("away", dict()).get("sv_pct", 90.5) > x.get("home", dict()).get("sv_pct", 90.5)) or (x.get("raw_diff", 0) < 0 and x.get("home", dict()).get("sv_pct", 90.5) > x.get("away", dict()).get("sv_pct", 90.5)))
     notes = list()
-    if rate < 75.0 and w["fav_threshold"] < 18:
-        w["fav_threshold"] += 1
-        notes.append(f"порог фаворита повышен до {w['fav_threshold']} б.")
-    elif rate > 83.0 and len(recent) >= 20 and w["fav_threshold"] > 13:
-        w["fav_threshold"] -= 1
-        notes.append(f"порог фаворита смягчен до {w['fav_threshold']} б.")
-    if len(losses) >= 3 and home_err / len(losses) > 0.65 and w["home_base"] > 22:
-        w["home_base"] -= 1
-        notes.append("снижен бонус домашнего льда")
-    if len(losses) >= 3 and xg_err / len(losses) > 0.55 and w["w_xg"] > 0.55:
-        w["w_xg"] = round(w["w_xg"] - 0.05, 2)
-        notes.append("уменьшен вес xG-владения")
-    if len(losses) >= 3 and gk_err / len(losses) > 0.45 and w["w_gk"] < 3.6:
-        w["w_gk"] = round(w["w_gk"] + 0.2, 2)
-        notes.append("усилен вес вратарской линии")
-    w["trained_on"] = n
-    w["win_rate"] = rate
-    w["last_note"] = f"Анализ {len(recent)} прогнозов (точность {rate}%): " + (", ".join(notes) if notes else "веса оптимальны")
+    if n > 0:
+        recent = closed[:50]
+        wins = sum(1 for x in recent if x["status"] == "win")
+        rate = round((wins / len(recent)) * 100, 1)
+        losses = [x for x in recent if x["status"] == "loss"]
+        home_err = sum(1 for x in losses if x.get("raw_diff", 0) > 0)
+        xg_err = sum(1 for x in losses if (x.get("raw_diff", 0) > 0 and x.get("home", dict()).get("xg", 50) > x.get("away", dict()).get("xg", 50) + 3) or (x.get("raw_diff", 0) < 0 and x.get("away", dict()).get("xg", 50) > x.get("home", dict()).get("xg", 50) + 3))
+        gk_err = sum(1 for x in losses if (x.get("raw_diff", 0) > 0 and x.get("away", dict()).get("sv_pct", 90.5) > x.get("home", dict()).get("sv_pct", 90.5)) or (x.get("raw_diff", 0) < 0 and x.get("home", dict()).get("sv_pct", 90.5) > x.get("away", dict()).get("sv_pct", 90.5)))
+        if rate < 75.0 and w["fav_threshold"] < 18:
+            w["fav_threshold"] += 1
+            notes.append(f"порог фаворита повышен до {w['fav_threshold']} б.")
+        elif rate > 83.0 and len(recent) >= 20 and w["fav_threshold"] > 13:
+            w["fav_threshold"] -= 1
+            notes.append(f"порог фаворита смягчен до {w['fav_threshold']} б.")
+        if len(losses) >= 3 and home_err / len(losses) > 0.65 and w["home_base"] > 22:
+            w["home_base"] -= 1
+            notes.append("снижен бонус льда")
+        if len(losses) >= 3 and xg_err / len(losses) > 0.55 and w["w_xg"] > 0.55:
+            w["w_xg"] = round(w["w_xg"] - 0.05, 2)
+            notes.append("уменьшен вес xG")
+        if len(losses) >= 3 and gk_err / len(losses) > 0.45 and w["w_gk"] < 3.6:
+            w["w_gk"] = round(w["w_gk"] + 0.2, 2)
+            notes.append("усилен вес вратарей")
+        w["trained_on"], w["win_rate"] = n, rate
+    if nt > 0:
+        t_rec = tot_closed[:50]
+        t_wins = sum(1 for x in t_rec if x["tot_status"] == "win")
+        t_rate = round((t_wins / len(t_rec)) * 100, 1)
+        t_loss = [x for x in t_rec if x["tot_status"] == "loss"]
+        over_err = sum(1 for x in t_loss if x.get("exp_tot", 5.6) >= w["tot_over_thr"])
+        under_err = sum(1 for x in t_loss if x.get("exp_tot", 5.6) <= w["tot_under_thr"])
+        if len(t_loss) >= 3:
+            if over_err / len(t_loss) > 0.62 and w["tot_mult"] > 0.92:
+                w["tot_mult"] = round(w["tot_mult"] - 0.015, 3)
+                notes.append("снижен множитель голов (меньше ложных ТБ)")
+            elif under_err / len(t_loss) > 0.62 and w["tot_mult"] < 1.08:
+                w["tot_mult"] = round(w["tot_mult"] + 0.015, 3)
+                notes.append("повышен множитель голов (меньше ложных ТМ)")
+        w["tot_trained_on"], w["tot_win_rate"] = nt, t_rate
+    w["last_note"] = f"v3.2 • Исходы: {w['win_rate']}% ({n} игр) | Тоталы: {w['tot_win_rate']}% ({nt} игр) • " + (", ".join(notes) if notes else "веса сбалансированы")
     return w
 
 def get_injuries():
@@ -284,13 +303,18 @@ def build():
             h_sv = c_hsv if c_hsv else (h["bk_sv_pct"] if hb else h["sv_pct"])
             a_sv = c_asv if c_asv else (a["bk_sv_pct"] if ab_b2b else a["sv_pct"])
             rust_k = 0.94 if (h_rest_d >= 3.2 and a_rest_d >= 3.2) else 1.0
-            h_att = h["h_gf"] * 0.45 + h["l10_gf"] * 0.35 + h["gf_pg"] * 0.20
-            a_att = a["r_gf"] * 0.45 + a["l10_gf"] * 0.35 + a["gf_pg"] * 0.20
+            h_att = (h["h_gf"] * 0.45 + h["l10_gf"] * 0.35 + h["gf_pg"] * 0.20) * (1 - min(0.08, h_stars * 0.035))
+            a_att = (a["r_gf"] * 0.45 + a["l10_gf"] * 0.35 + a["gf_pg"] * 0.20) * (1 - min(0.08, a_stars * 0.035))
             h_def = h["h_ga"] * 0.45 + h["l10_ga"] * 0.35 + h["ga_pg"] * 0.20
             a_def = a["r_ga"] * 0.45 + a["l10_ga"] * 0.35 + a["ga_pg"] * 0.20
-            pp_adj = ((a["pim_pg"] - 8.5) * (h["pp"] / 100) - (h["pim_pg"] - 8.5) * (a["pp"] / 100)) * 0.08
-            eh = round(((h_att + a_def) / 2 * (h["xg"] / 50) * (90.5 / max(a_sv, 87.0)) * 1.03 + max(0, pp_adj)) * rust_k, 2)
-            ea = round(((a_att + h_def) / 2 * (a["xg"] / 50) * (90.5 / max(h_sv, 87.0)) * 0.97 + max(0, -pp_adj)) * rust_k, 2)
+            h_pp_edge = (a["pim_pg"] / 8.5) * ((h["pp"] / 100.0) * (100.0 - a["pk"]) / 20.0 - 0.20) * 1.6
+            a_pp_edge = (h["pim_pg"] / 8.5) * ((a["pp"] / 100.0) * (100.0 - h["pk"]) / 20.0 - 0.20) * 1.6
+            l10_pace = ((h["l10_gf"] + h["l10_ga"]) + (a["l10_gf"] + a["l10_ga"])) / 2.0
+            pace_k = 1.04 if l10_pace >= 6.6 else (0.96 if l10_pace <= 5.0 else 1.0)
+            tm = w_cfg.get("tot_mult", 1.0)
+            eh = round(((h_att + a_def) / 2 * (h["xg"] / 50) * (90.5 / max(a_sv, 87.0)) * 1.02 + h_pp_edge) * rust_k * pace_k * tm, 2)
+            ea = round(((a_att + h_def) / 2 * (a["xg"] / 50) * (90.5 / max(h_sv, 87.0)) * 0.98 + a_pp_edge) * rust_k * pace_k * tm, 2)
+            eh, ea = max(1.35, eh), max(1.35, ea)
             et = round(eh + ea, 2)
             h_pdo_adj = -2 if h["pdo"] > 103.5 else (2 if h["pdo"] < 97.0 else 0)
             a_pdo_adj = -2 if a["pdo"] > 103.5 else (2 if a["pdo"] < 97.0 else 0)
@@ -323,8 +347,12 @@ def build():
             else:
                 base_v = f"📊 Небольшое преимущество: {fav_name} (+{abs(raw_diff)} б.)"
             verdict = f"⏳ Предварительный расчет (обновится после ближайшей игры) • {base_v}" if is_prelim else base_v
-            tot_dir = "→ ТБ 5.5" if et >= 5.7 else "→ ТМ 5.5"
-            tot_text = f"Прогноз xG-тотала: {et} {tot_dir}"
+            if et >= w_cfg["tot_over_thr"]:
+                tot_text = f"Прогноз xG-тотала: {et} → 🔥 Уверенный ТБ 5.5"
+            elif et <= w_cfg["tot_under_thr"]:
+                tot_text = f"Прогноз xG-тотала: {et} → ❄️ Уверенный ТМ 5.5"
+            else:
+                tot_text = f"Прогноз xG-тотала: {et} → ⚖️ Пограничный тотал (без ставки)"
             exp_score = f"{round(eh)} : {round(ea)}"
             h_log = f"({h_fat}/25)" + (" B2B" if hb else "") + (f" перелет {hf_km} км" if hf_km > 0 else "")
             a_log = f"({a_fat}/25)" + (" B2B" if ab_b2b else "") + (f" перелет {af_km} км поясов: {af_tz}ч" if af_km > 0 else "")
@@ -332,7 +360,7 @@ def build():
                 "id": gid, "start_ts": ts, "date_msk": msk_dt.strftime("%d.%m"),
                 "time_msk": msk_dt.strftime("%d.%m %H:%M МСК"), "venue": venue,
                 "preliminary": is_prelim, "confirmed": confirmed, "is_fav": is_fav,
-                "verdict": verdict, "tot_text": tot_text, "exp_score": exp_score,
+                "verdict": verdict, "tot_text": tot_text, "exp_score": exp_score, "exp_tot": et,
                 "log_text": f"{h_log} | {a_log}", "home": h, "away": a,
                 "h_inj": hi, "a_inj": ai, "h_tot": htot, "a_tot": atot,
                 "diff": diff, "raw_diff": raw_diff
@@ -344,9 +372,18 @@ def build():
                 base["real_score"] = f"{hs} : {as_}"
                 base["verdict"] = base.get("verdict", base_v)
                 base["exp_score"] = base.get("exp_score", exp_score)
+                e_t = base.get("exp_tot", et)
+                base["exp_tot"] = e_t
                 d_check = base.get("raw_diff", base.get("diff", raw_diff))
                 fav = "home" if (d_check >= thr and base.get("is_fav", True)) else ("away" if (d_check <= -thr and base.get("is_fav", True)) else "none")
                 base["status"] = "neutral" if fav == "none" else ("win" if fav == ("home" if hs > as_ else "away") else "loss")
+                real_g = hs + as_
+                if e_t >= w_cfg["tot_over_thr"]:
+                    base["tot_status"] = "win" if real_g >= 6 else "loss"
+                elif e_t <= w_cfg["tot_under_thr"]:
+                    base["tot_status"] = "win" if real_g <= 5 else "loss"
+                else:
+                    base["tot_status"] = "neutral"
                 arch[gid] = base
             elif d in active:
                 matches.append(item)
