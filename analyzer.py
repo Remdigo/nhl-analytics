@@ -122,7 +122,6 @@ def get_rosters():
 def check_gameday_roster(gid, g_by_id):
     try:
         gc = requests.get(f"{API}/gamecenter/{gid}/landing", headers=HDR, timeout=8).json()
-        summary = gc.get("summary", dict())
         rosters = gc.get("rosters", list())
         if len(rosters) >= 20:
             h_sv, a_sv = None, None
@@ -134,6 +133,52 @@ def check_gameday_roster(gid, g_by_id):
             return True, h_sv, a_sv
     except Exception: pass
     return False, None, None
+
+def load_weights():
+    base = {"fav_threshold": 14, "home_base": 24, "w_xg": 0.75, "w_gk": 2.6, "w_form": 1.3, "trained_on": 0, "win_rate": 0.0, "last_note": "Базовая калибровка v3.1"}
+    if os.path.exists("weights.json"):
+        try:
+            saved = json.load(open("weights.json", "r", encoding="utf-8"))
+            base.update(saved)
+        except Exception: pass
+    return base
+def calibrate_weights(arch_list, w, force=False):
+    closed = [x for x in arch_list if x.get("status") in ("win", "loss")]
+    n = len(closed)
+    if n < 12 and not force:
+        return w
+    if n == 0:
+        return w
+    recent = closed[:50]
+    wins = sum(1 for x in recent if x["status"] == "win")
+    rate = round((wins / len(recent)) * 100, 1)
+    if n == w.get("trained_on") and not force:
+        return w
+    losses = [x for x in recent if x["status"] == "loss"]
+    home_err = sum(1 for x in losses if x.get("raw_diff", 0) > 0)
+    xg_err = sum(1 for x in losses if (x.get("raw_diff", 0) > 0 and x.get("home", dict()).get("xg", 50) > x.get("away", dict()).get("xg", 50) + 3) or (x.get("raw_diff", 0) < 0 and x.get("away", dict()).get("xg", 50) > x.get("home", dict()).get("xg", 50) + 3))
+    gk_err = sum(1 for x in losses if (x.get("raw_diff", 0) > 0 and x.get("away", dict()).get("sv_pct", 90.5) > x.get("home", dict()).get("sv_pct", 90.5)) or (x.get("raw_diff", 0) < 0 and x.get("home", dict()).get("sv_pct", 90.5) > x.get("away", dict()).get("sv_pct", 90.5)))
+    notes = list()
+    if rate < 75.0 and w["fav_threshold"] < 18:
+        w["fav_threshold"] += 1
+        notes.append(f"порог фаворита повышен до {w['fav_threshold']} б.")
+    elif rate > 83.0 and len(recent) >= 20 and w["fav_threshold"] > 13:
+        w["fav_threshold"] -= 1
+        notes.append(f"порог фаворита смягчен до {w['fav_threshold']} б.")
+    if len(losses) >= 3 and home_err / len(losses) > 0.65 and w["home_base"] > 22:
+        w["home_base"] -= 1
+        notes.append("снижен бонус домашнего льда")
+    if len(losses) >= 3 and xg_err / len(losses) > 0.55 and w["w_xg"] > 0.55:
+        w["w_xg"] = round(w["w_xg"] - 0.05, 2)
+        notes.append("уменьшен вес xG-владения")
+    if len(losses) >= 3 and gk_err / len(losses) > 0.45 and w["w_gk"] < 3.6:
+        w["w_gk"] = round(w["w_gk"] + 0.2, 2)
+        notes.append("усилен вес вратарской линии")
+    w["trained_on"] = n
+    w["win_rate"] = rate
+    w["last_note"] = f"Анализ {len(recent)} прогнозов (точность {rate}%): " + (", ".join(notes) if notes else "веса оптимальны")
+    return w
+
 def get_injuries():
     inj = dict()
     try:
@@ -159,7 +204,6 @@ def calc_inj_penalty(inj_list, imp_map):
         if w >= 2.5: stars += 1
         pen += w
     return min(11, round(pen)), stars
-
 def build():
     teams = get_teams()
     p_impact, goalies, g_by_id = get_rosters()
@@ -176,6 +220,9 @@ def build():
             for it in old.get("archive", list()) + old.get("matches", list()):
                 arch[str(it["id"])] = it
         except Exception: pass
+    force_retrain = os.environ.get("FORCE_RETRAIN", "false").lower() == "true"
+    w_cfg = calibrate_weights(sorted(arch.values(), key=lambda x: x.get("start_ts", 0), reverse=True), load_weights(), force_retrain)
+    json.dump(w_cfg, open("weights.json", "w", encoding="utf-8"), ensure_ascii=False, indent=2)
     now = datetime.now(timezone.utc)
     now_ts = int((now + timedelta(hours=3)).timestamp())
     upd = (now + timedelta(hours=3)).strftime("%d.%m.%Y %H:%M")
@@ -201,6 +248,7 @@ def build():
     active = sorted(list((d for d in by_date if d >= d_today and by_date[d])))[:3]
     matches = list()
     def_t = {"points": 0, "pt_pct": 50, "h_pt_pct": 50, "r_pt_pct": 50, "l10_w": 5, "gf_pg": 3.0, "ga_pg": 3.0, "h_gf": 3.0, "h_ga": 3.0, "r_gf": 3.0, "r_ga": 3.0, "l10_gf": 3.0, "l10_ga": 3.0, "pp": 20, "pk": 80, "pim_pg": 8.5, "xg": 50, "corsi": 50, "sv_pct": 90.5, "bk_sv_pct": 89.5, "pdo": 100.0, "streak": ""}
+    thr = w_cfg["fav_threshold"]
     for d in sorted(by_date.keys()):
         prev_d = (datetime.strptime(d, "%Y-%m-%d") - timedelta(days=1)).strftime("%Y-%m-%d")
         prev_g = by_date.get(prev_d, list())
@@ -222,7 +270,7 @@ def build():
             a_road_streak = sum(1 for x in a_prev[-3:] if not x[1])
             hf_km, _ = dist_km(hp["homeTeam"]["abbrev"], ha) if hb else (0, 0)
             af_km, af_tz = dist_km(ap["homeTeam"]["abbrev"], ha) if ab_b2b else dist_km(aa, ha)
-            h_fat = 24 - (9 if hb else 0) - (3 if hf_km > 1200 else 0) - (2 if h_rest_d >= 3.2 else 0)
+            h_fat = w_cfg["home_base"] - (9 if hb else 0) - (3 if hf_km > 1200 else 0) - (2 if h_rest_d >= 3.2 else 0)
             a_fat = 21 - (9 if ab_b2b else 0) - (3 if af_km > 1500 else (1 if af_km > 700 else 0)) - (2 if af_tz >= 2 else 0) - (3 if a_road_streak >= 3 else 0) - (2 if a_rest_d >= 3.2 else 0)
             hi = next((v for k, v in inj.items() if h["name"].split(" ")[-1] in k or h["name"] in k), list())
             ai = next((v for k, v in inj.items() if a["name"].split(" ")[-1] in k or a["name"] in k), list())
@@ -248,16 +296,16 @@ def build():
             a_pdo_adj = -2 if a["pdo"] > 103.5 else (2 if a["pdo"] < 97.0 else 0)
             h_strk = -3 if (h["streak"].startswith("W") and int(h["streak"][1:] or 0) >= 5) else (2 if (h["streak"].startswith("L") and int(h["streak"][1:] or 0) >= 3) else 0)
             a_strk = -3 if (a["streak"].startswith("W") and int(a["streak"][1:] or 0) >= 5) else (2 if (a["streak"].startswith("L") and int(a["streak"][1:] or 0) >= 3) else 0)
-            h_gk = max(-6, min(6, round((h_sv - 90.5) * 2.6)))
-            a_gk = max(-6, min(6, round((a_sv - 90.5) * 2.6)))
+            h_gk = max(-6, min(6, round((h_sv - 90.5) * w_cfg["w_gk"])))
+            a_gk = max(-6, min(6, round((a_sv - 90.5) * w_cfg["w_gk"])))
             h_loc_pct = h["h_pt_pct"] * 0.5 + h["pt_pct"] * 0.5
             a_loc_pct = a["r_pt_pct"] * 0.5 + a["pt_pct"] * 0.5
-            htot = h_fat + max(6, min(25, round(h_loc_pct * 0.35) - h_pen)) + max(5, min(20, round(10 + (h["xg"] - 45) * 0.75 + (h["pp"] + h["pk"] - 100) * 0.35))) + max(4, min(16, round(h["l10_w"] * 1.3 + 2) + h_strk + h_pdo_adj)) + max(4, min(16, round(8 + (eh - ea) * 3) + h_gk))
-            atot = a_fat + max(6, min(25, round(a_loc_pct * 0.35) - a_pen)) + max(5, min(20, round(10 + (a["xg"] - 45) * 0.75 + (a["pp"] + a["pk"] - 100) * 0.35))) + max(4, min(16, round(a["l10_w"] * 1.3 + 1) + a_strk + a_pdo_adj)) + max(4, min(16, round(7 + (ea - eh) * 3) + a_gk))
+            htot = h_fat + max(6, min(25, round(h_loc_pct * 0.35) - h_pen)) + max(5, min(20, round(10 + (h["xg"] - 45) * w_cfg["w_xg"] + (h["pp"] + h["pk"] - 100) * 0.35))) + max(4, min(16, round(h["l10_w"] * w_cfg["w_form"] + 2) + h_strk + h_pdo_adj)) + max(4, min(16, round(8 + (eh - ea) * 3) + h_gk))
+            atot = a_fat + max(6, min(25, round(a_loc_pct * 0.35) - a_pen)) + max(5, min(20, round(10 + (a["xg"] - 45) * w_cfg["w_xg"] + (a["pp"] + a["pk"] - 100) * 0.35))) + max(4, min(16, round(a["l10_w"] * w_cfg["w_form"] + 1) + a_strk + a_pdo_adj)) + max(4, min(16, round(7 + (ea - eh) * 3) + a_gk))
             is_prelim = any(t < ts for t in unfinished.get(ha, list()) + unfinished.get(aa, list()))
             raw_diff = htot - atot
             diff = 0 if is_prelim else raw_diff
-            fav_side = "home" if raw_diff >= 14 else ("away" if raw_diff <= -14 else "none")
+            fav_side = "home" if raw_diff >= thr else ("away" if raw_diff <= -thr else "none")
             h_duels = sum([h_loc_pct > a_loc_pct, h["xg"] > a["xg"], eh > ea, h_fat >= a_fat])
             a_duels = sum([a_loc_pct > h_loc_pct, a["xg"] > h["xg"], ea > eh, a_fat > h_fat])
             consensus_ok = (fav_side == "home" and h_duels >= 3) or (fav_side == "away" and a_duels >= 3)
@@ -283,29 +331,3 @@ def build():
             item = {
                 "id": gid, "start_ts": ts, "date_msk": msk_dt.strftime("%d.%m"),
                 "time_msk": msk_dt.strftime("%d.%m %H:%M МСК"), "venue": venue,
-                "preliminary": is_prelim, "confirmed": confirmed, "is_fav": is_fav,
-                "verdict": verdict, "tot_text": tot_text, "exp_score": exp_score,
-                "log_text": f"{h_log} | {a_log}", "home": h, "away": a,
-                "h_inj": hi, "a_inj": ai, "h_tot": htot, "a_tot": atot,
-                "diff": diff, "raw_diff": raw_diff
-            }
-            if state in done_states:
-                hs = g.get("homeTeam", dict()).get("score", 0)
-                as_ = g.get("awayTeam", dict()).get("score", 0)
-                base = arch.get(gid, item)
-                base["real_score"] = f"{hs} : {as_}"
-                base["verdict"] = base.get("verdict", base_v)
-                base["exp_score"] = base.get("exp_score", exp_score)
-                d_check = base.get("raw_diff", base.get("diff", raw_diff))
-                fav = "home" if (d_check >= 14 and base.get("is_fav", True)) else ("away" if (d_check <= -14 and base.get("is_fav", True)) else "none")
-                base["status"] = "neutral" if fav == "none" else ("win" if fav == ("home" if hs > as_ else "away") else "loss")
-                arch[gid] = base
-            elif d in active:
-                matches.append(item)
-                if gid not in arch or state not in ("LIVE", "CRIT"): arch[gid] = item
-    matches.sort(key=lambda x: x["start_ts"])
-    all_fin = sorted(list((v for v in arch.values() if v.get("real_score"))), key=lambda x: x.get("start_ts", 0), reverse=True)
-    out = {"updated_msk": upd, "standings": list(teams.values()), "matches": matches, "archive": all_fin[:1500]}
-    json.dump(out, open("data.json", "w", encoding="utf-8"), ensure_ascii=False, indent=2)
-
-build()
