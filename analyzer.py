@@ -40,12 +40,15 @@ def get_teams():
     teams = dict()
     for t in res.get("standings", list()):
         ab, gp = t["teamAbbrev"]["default"], max(t["gamesPlayed"], 1)
+        l10_gp = max(t.get("l10Wins", 0) + t.get("l10Losses", 0) + t.get("l10OtLosses", 0), 1)
         teams[ab] = {
             "abbr": ab, "name": t["teamName"]["default"], "logo": t["teamLogo"],
             "points": t["points"], "games": gp, "pt_pct": round(t["pointPctg"] * 100, 1),
             "l10_w": t.get("l10Wins", 0), "l10_l": t.get("l10Losses", 0),
             "gf_pg": round(t["goalFor"] / gp, 2), "ga_pg": round(t["goalAgainst"] / gp, 2),
-            "pp": 20.0, "pk": 80.0, "xg": 50.0, "corsi": 50.0,
+            "l10_gf": round(t.get("l10GoalsFor", t["goalFor"] / gp * 10) / l10_gp, 2),
+            "l10_ga": round(t.get("l10GoalsAgainst", t["goalAgainst"] / gp * 10) / l10_gp, 2),
+            "pp": 20.0, "pk": 80.0, "xg": 50.0, "corsi": 50.0, "sv_pct": 90.5,
             "streak": f"{t.get('streakCode', '')}{t.get('streakCount', '')}"
         }
     try:
@@ -73,6 +76,27 @@ def get_teams():
                         teams[tc]["corsi"] = round(float(c[ic]) * 100, 1)
     except Exception: pass
     return teams
+def get_rosters(teams):
+    p_impact, goalies = dict(), dict()
+    for ab in teams:
+        try:
+            st = requests.get(f"{API}/club-stats/{ab}/now", timeout=6).json()
+            imp = dict()
+            for sk in st.get("skaters", list()):
+                ln = sk.get("lastName", dict()).get("default", "").lower()
+                gp = max(sk.get("gamesPlayed", 1), 1)
+                ppg = sk.get("points", 0) / gp
+                pos = sk.get("positionCode", "F")
+                if ln:
+                    w = 3.5 if ppg >= 0.85 else (2.5 if (ppg >= 0.6 or (pos == "D" and ppg >= 0.45)) else (1.3 if ppg >= 0.35 else 0.5))
+                    imp[ln] = max(imp.get(ln, 0), w)
+            p_impact[ab] = imp
+            gl = sorted(st.get("goalies", list()), key=lambda x: x.get("gamesPlayed", 0), reverse=True)
+            if gl and gl[0].get("gamesPlayed", 0) >= 3:
+                goalies[ab] = round((gl[0].get("savePctg") or 0.905) * 100, 2)
+        except Exception: pass
+    return p_impact, goalies
+
 def get_injuries():
     inj = dict()
     try:
@@ -81,7 +105,7 @@ def get_injuries():
             ttl = sec.find_previous(list(("h3", "div")))
             name = ttl.get_text(strip=True) if ttl else ""
             players = list()
-            for tr in sec.select("tr")[1:7]:
+            for tr in sec.select("tr")[1:8]:
                 c = list((td.get_text(" ", strip=True) for td in tr.select("td")))
                 if len(c) >= 4:
                     p = c[0].split(" ")[-1] if len(c[0].split(" ")) > 2 else c[0]
@@ -90,8 +114,20 @@ def get_injuries():
     except Exception: pass
     return inj
 
+def calc_inj_penalty(inj_list, imp_map):
+    pen, stars = 0.0, 0
+    for item in inj_list:
+        lname = item.split("(")[0].strip().split(" ")[-1].lower()
+        w = imp_map.get(lname, 0.8)
+        if w >= 2.5: stars += 1
+        pen += w
+    return min(11, round(pen)), stars
 def build():
-    teams, inj, arch = get_teams(), get_injuries(), dict()
+    teams = get_teams()
+    p_impact, goalies = get_rosters(teams)
+    for ab, sv in goalies.items():
+        if ab in teams: teams[ab]["sv_pct"] = sv
+    inj, arch = get_injuries(), dict()
     if os.path.exists("data.json"):
         try:
             old = json.load(open("data.json", "r", encoding="utf-8"))
@@ -117,7 +153,7 @@ def build():
                     unfinished.setdefault(ab, list()).append(g_ts)
     active = sorted(list((d for d in by_date if d >= d_today and by_date[d])))[:3]
     matches = list()
-    def_t = {"points": 0, "pt_pct": 50, "l10_w": 5, "gf_pg": 3.0, "ga_pg": 3.0, "pp": 20, "pk": 80, "xg": 50, "corsi": 50, "streak": ""}
+    def_t = {"points": 0, "pt_pct": 50, "l10_w": 5, "gf_pg": 3.0, "ga_pg": 3.0, "l10_gf": 3.0, "l10_ga": 3.0, "pp": 20, "pk": 80, "xg": 50, "corsi": 50, "sv_pct": 90.5, "streak": ""}
     for d in sorted(by_date.keys()):
         prev_d = (datetime.strptime(d, "%Y-%m-%d") - timedelta(days=1)).strftime("%Y-%m-%d")
         prev_g = by_date.get(prev_d, list())
@@ -136,27 +172,46 @@ def build():
             a_fat = 21 - (9 if ab_b2b else 0) - (3 if af_km > 1500 else (1 if af_km > 700 else 0)) - (2 if af_tz >= 2 else 0)
             hi = next((v for k, v in inj.items() if h["name"].split(" ")[-1] in k or h["name"] in k), list())
             ai = next((v for k, v in inj.items() if a["name"].split(" ")[-1] in k or a["name"] in k), list())
-            eh = round((h["gf_pg"] + a["ga_pg"]) / 2 * (h["xg"] / 50) * 1.03, 2)
-            ea = round((a["gf_pg"] + h["ga_pg"]) / 2 * (a["xg"] / 50) * 0.97, 2)
+            h_pen, h_stars = calc_inj_penalty(hi, p_impact.get(ha, dict()))
+            a_pen, a_stars = calc_inj_penalty(ai, p_impact.get(aa, dict()))
+            h_att = h["gf_pg"] * 0.55 + h["l10_gf"] * 0.45
+            a_att = a["gf_pg"] * 0.55 + a["l10_gf"] * 0.45
+            h_def = h["ga_pg"] * 0.55 + h["l10_ga"] * 0.45
+            a_def = a["ga_pg"] * 0.55 + a["l10_ga"] * 0.45
+            eh = round((h_att + a_def) / 2 * (h["xg"] / 50) * (90.5 / max(a["sv_pct"], 87.0)) * 1.03, 2)
+            ea = round((a_att + h_def) / 2 * (a["xg"] / 50) * (90.5 / max(h["sv_pct"], 87.0)) * 0.97, 2)
             et = round(eh + ea, 2)
-            h_p2 = max(8, min(25, round(h["pt_pct"] * 0.36) - len(hi)))
-            h_p3 = max(5, min(20, round(10 + (h["xg"] - 45) * 0.8 + (h["pp"] + h["pk"] - 100) * 0.35)))
-            h_p4 = max(4, min(15, round(h["l10_w"] * 1.3 + 2)))
-            h_p5 = max(5, min(15, round(8 + (eh - ea) * 3)))
+            h_strk = -3 if (h["streak"].startswith("W") and int(h["streak"][1:] or 0) >= 5) else (2 if (h["streak"].startswith("L") and int(h["streak"][1:] or 0) >= 3) else 0)
+            a_strk = -3 if (a["streak"].startswith("W") and int(a["streak"][1:] or 0) >= 5) else (2 if (a["streak"].startswith("L") and int(a["streak"][1:] or 0) >= 3) else 0)
+            h_gk = max(-5, min(6, round((h["sv_pct"] - 90.5) * 2.5)))
+            a_gk = max(-5, min(6, round((a["sv_pct"] - 90.5) * 2.5)))
+            h_p2 = max(6, min(25, round(h["pt_pct"] * 0.35) - h_pen))
+            h_p3 = max(5, min(20, round(10 + (h["xg"] - 45) * 0.75 + (h["pp"] + h["pk"] - 100) * 0.35)))
+            h_p4 = max(4, min(16, round(h["l10_w"] * 1.3 + 2) + h_strk))
+            h_p5 = max(4, min(16, round(8 + (eh - ea) * 3) + h_gk))
             htot = h_fat + h_p2 + h_p3 + h_p4 + h_p5
-            a_p2 = max(8, min(25, round(a["pt_pct"] * 0.36) - len(ai)))
-            a_p3 = max(5, min(20, round(10 + (a["xg"] - 45) * 0.8 + (a["pp"] + a["pk"] - 100) * 0.35)))
-            a_p4 = max(4, min(15, round(a["l10_w"] * 1.3 + 1)))
-            a_p5 = max(5, min(15, round(7 + (ea - eh) * 3)))
+            a_p2 = max(6, min(25, round(a["pt_pct"] * 0.35) - a_pen))
+            a_p3 = max(5, min(20, round(10 + (a["xg"] - 45) * 0.75 + (a["pp"] + a["pk"] - 100) * 0.35)))
+            a_p4 = max(4, min(16, round(a["l10_w"] * 1.3 + 1) + a_strk))
+            a_p5 = max(4, min(16, round(7 + (ea - eh) * 3) + a_gk))
             atot = a_fat + a_p2 + a_p3 + a_p4 + a_p5
             msk_dt = datetime.strptime(g["startTimeUTC"], "%Y-%m-%dT%H:%M:%SZ") + timedelta(hours=3)
             ts = int(msk_dt.timestamp())
             is_prelim = any(t < ts for t in unfinished.get(ha, list()) + unfinished.get(aa, list()))
             raw_diff = htot - atot
             diff = 0 if is_prelim else raw_diff
-            is_fav = (not is_prelim) and (abs(raw_diff) >= 9)
-            fav_name = h["name"] if raw_diff >= 9 else a["name"]
-            base_v = f"🔥 Явный фаворит: {fav_name} (перевес +{abs(raw_diff)} б.)" if abs(raw_diff) >= 9 else ("⚖️ Равные шансы команд (перевес минимальный)" if abs(raw_diff) <= 4 else f"📊 Небольшое преимущество: {fav_name} (+{abs(raw_diff)} б.)")
+            fav_side = "home" if raw_diff >= 13 else ("away" if raw_diff <= -13 else "none")
+            red_flag = (fav_side == "home" and (hb or h_stars >= 1)) or (fav_side == "away" and (ab_b2b or a_stars >= 1))
+            is_fav = (not is_prelim) and (fav_side != "none") and (not red_flag)
+            fav_name = h["name"] if raw_diff > 0 else a["name"]
+            if fav_side != "none" and not red_flag:
+                base_v = f"🔥 Явный фаворит: {fav_name} (перевес +{abs(raw_diff)} б.)"
+            elif fav_side != "none" and red_flag:
+                base_v = f"⚠️ Осторожный фаворит: {fav_name} (+{abs(raw_diff)} б., риск усталости/травм лидеров)"
+            elif abs(raw_diff) <= 5:
+                base_v = "⚖️ Равные шансы команд (перевес минимальный)"
+            else:
+                base_v = f"📊 Небольшое преимущество: {fav_name} (+{abs(raw_diff)} б.)"
             verdict = f"⏳ Предварительный расчет (обновится после ближайшей игры) • {base_v}" if is_prelim else base_v
             tot_dir = "→ ТБ 5.5" if et >= 5.7 else "→ ТМ 5.5"
             tot_text = f"Прогноз xG-тотала: {et} {tot_dir}"
@@ -180,7 +235,7 @@ def build():
                 base["verdict"] = base.get("verdict", base_v)
                 base["exp_score"] = base.get("exp_score", exp_score)
                 d_check = base.get("raw_diff", base.get("diff", raw_diff))
-                fav = "home" if d_check >= 9 else ("away" if d_check <= -9 else "none")
+                fav = "home" if d_check >= 13 else ("away" if d_check <= -13 else "none")
                 base["status"] = "neutral" if fav == "none" else ("win" if fav == ("home" if hs > as_ else "away") else "loss")
                 arch[gid] = base
             elif d in active:
