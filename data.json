@@ -1,5 +1,5 @@
 {
-  "updated_msk": "24.12.2026 02:47",
+  "updated_msk": "24.12.2026 04:16",
   "model_info": "Базовая калибровка v3.3 Pro (исходы + тоталы + H2H + фаза сезона)",
   "standings": [
     {
@@ -941,11 +941,11 @@
       "preliminary": false,
       "confirmed": false,
       "is_fav": false,
-      "verdict": "📊 Небольшое преимущество: Florida Panthers (+9 б.)",
+      "verdict": "📊 Небольшое преимущество: Florida Panthers (+7 б.)",
       "tot_text": "Прогноз xG-тотала: 6.81 → 🔥 Уверенный ТБ 5.5",
       "exp_score": "4 : 3",
       "exp_tot": 6.81,
-      "log_text": "(24/25) | (19/25) перелет 289 км поясов: 0ч",
+      "log_text": "(24/25) | (21/25) перелет 289 км поясов: 0ч",
       "home": {
         "abbr": "FLA",
         "name": "Florida Panthers",
@@ -1007,9 +1007,9 @@
       "h_inj": [],
       "a_inj": [],
       "h_tot": 78,
-      "a_tot": 69,
-      "diff": 9,
-      "raw_diff": 9
+      "a_tot": 71,
+      "diff": 7,
+      "raw_diff": 7
     },
     {
       "id": "2026020602",
@@ -1021,10 +1021,10 @@
       "confirmed": false,
       "is_fav": false,
       "verdict": "⚖️ Равные шансы команд (перевес минимальный)",
-      "tot_text": "Прогноз xG-тотала: 5.84 → ⚖️ Пограничный тотал (без ставки)",
+      "tot_text": "Прогноз xG-тотала: 6.21 → 🔥 Уверенный ТБ 5.5",
       "exp_score": "3 : 3",
-      "exp_tot": 5.84,
-      "log_text": "(22/25) | (19/25) перелет 279 км поясов: 0ч",
+      "exp_tot": 6.21,
+      "log_text": "(24/25) | (21/25) перелет 279 км поясов: 0ч",
       "home": {
         "abbr": "BOS",
         "name": "Boston Bruins",
@@ -1093,8 +1093,8 @@
         "Duclair (LW - Lower Body)",
         "Romanov (D - Knee)"
       ],
-      "h_tot": 69,
-      "a_tot": 64,
+      "h_tot": 71,
+      "a_tot": 66,
       "diff": 5,
       "raw_diff": 5
     },
@@ -1108,10 +1108,10 @@
       "confirmed": false,
       "is_fav": false,
       "verdict": "📊 Небольшое преимущество: New Jersey Devils (+7 б.)",
-      "tot_text": "Прогноз xG-тотала: 7.0 → 🔥 Уверенный ТБ 5.5",
+      "tot_text": "Прогноз xG-тотала: 7.45 → 🔥 Уверенный ТБ 5.5",
       "exp_score": "3 : 4",
-      "exp_tot": 7.0,
-      "log_text": "(22/25) | (19/25) перелет 458 км поясов: 0ч",
+      "exp_tot": 7.45,
+      "log_text": "(24/25) | (21/25) перелет 458 км поясов: 0ч",
       "home": {
         "abbr": "BUF",
         "name": "Buffalo Sabres",
@@ -1172,8 +1172,8 @@
       },
       "h_inj": [],
       "a_inj": [],
-      "h_tot": 70,
-      "a_tot": 77,
+      "h_tot": 72,
+      "a_tot": 79,
       "diff": -7,
       "raw_diff": -7
     },
@@ -1187,10 +1187,10 @@
       "confirmed": false,
       "is_fav": true,
       "verdict": "🔄 Базовый расчет (ждем составы) • 🔥 Явный фаворит: Montréal Canadiens (перевес +22 б.)",
-      "tot_text": "Прогноз xG-тотала: 5.69 → ⚖️ Пограничный тотал (без ставки)",
-      "exp_score": "3 : 2",
-      "exp_tot": 5.69,
-      "log_text": "(22/25) | (19/25) перелет 504 км поясов: 0ч",
+      "tot_text": "Прогноз xG-тотала: 6.05 → 🔥 Уверенный ТБ 5.5",
+      "exp_score": "3 : 3",
+      "exp_tot": 6.05,
+      "log_text": "(24/25) | (21/25) перелет 504 км поясов: 0ч",
       "home": {
         "abbr": "MTL",
         "name": "Montréal Canadiens",
@@ -1251,8 +1251,8 @@
       },
       "h_inj": [],
       "a_inj": [],
-      "h_tot": 76,
-      "a_tot": 54,
+      "h_tot": 78,
+      "a_tot": 56,
       "diff": 22,
       "raw_diff": 22
     },
@@ -1265,11 +1265,11 @@
       "preliminary": false,
       "confirmed": false,
       "is_fav": true,
-      "verdict": "🔄 Базовый расчет (ждем составы) • 🔥 Явный фаворит: Carolina Hurricanes (перевес +30 б.)",
+      "verdict": "🔄 Базовый расчет (ждем составы) • 🔥 Явный фаворит: Carolina Hurricanes (перевес +28 б.)",
       "tot_text": "Прогноз xG-тотала: 6.97 → 🔥 Уверенный ТБ 5.5",
       "exp_score": "4 : 3",
       "exp_tot": 6.97,
-      "log_text": "(24/25) | (19/25) перелет 528 км поясов: 0ч",
+      "log_text": "(24/25) | (21/25) перелет 528 км поясов: 0ч",
       "home": {
         "abbr": "CAR",
         "name": "Carolina Hurricanes",
@@ -1331,9 +1331,9 @@
       "h_inj": [],
       "a_inj": [],
       "h_tot": 91,
-      "a_tot": 61,
-      "diff": 30,
-      "raw_diff": 30
+      "a_tot": 63,
+      "diff": 28,
+      "raw_diff": 28
     },
     {
       "id": "2026020607",
@@ -1345,10 +1345,10 @@
       "confirmed": false,
       "is_fav": true,
       "verdict": "🔄 Базовый расчет (ждем составы) • 🔥 Явный фаворит: Nashville Predators (перевес +19 б.)",
-      "tot_text": "Прогноз xG-тотала: 5.93 → 🔥 Уверенный ТБ 5.5",
+      "tot_text": "Прогноз xG-тотала: 6.32 → 🔥 Уверенный ТБ 5.5",
       "exp_score": "3 : 3",
-      "exp_tot": 5.93,
-      "log_text": "(22/25) | (18/25) перелет 758 км поясов: 1ч",
+      "exp_tot": 6.32,
+      "log_text": "(24/25) | (20/25) перелет 758 км поясов: 1ч",
       "home": {
         "abbr": "NSH",
         "name": "Nashville Predators",
@@ -1409,8 +1409,8 @@
       },
       "h_inj": [],
       "a_inj": [],
-      "h_tot": 75,
-      "a_tot": 56,
+      "h_tot": 77,
+      "a_tot": 58,
       "diff": 19,
       "raw_diff": 19
     },
@@ -1424,10 +1424,10 @@
       "confirmed": false,
       "is_fav": true,
       "verdict": "🔄 Базовый расчет (ждем составы) • 🔥 Явный фаворит: Minnesota Wild (перевес +22 б.)",
-      "tot_text": "Прогноз xG-тотала: 6.48 → 🔥 Уверенный ТБ 5.5",
+      "tot_text": "Прогноз xG-тотала: 6.89 → 🔥 Уверенный ТБ 5.5",
       "exp_score": "4 : 3",
-      "exp_tot": 6.48,
-      "log_text": "(22/25) | (19/25) перелет 629 км поясов: 0ч",
+      "exp_tot": 6.89,
+      "log_text": "(24/25) | (21/25) перелет 629 км поясов: 0ч",
       "home": {
         "abbr": "MIN",
         "name": "Minnesota Wild",
@@ -1488,8 +1488,8 @@
       },
       "h_inj": [],
       "a_inj": [],
-      "h_tot": 85,
-      "a_tot": 63,
+      "h_tot": 87,
+      "a_tot": 65,
       "diff": 22,
       "raw_diff": 22
     },
@@ -1502,11 +1502,11 @@
       "preliminary": false,
       "confirmed": false,
       "is_fav": true,
-      "verdict": "🔄 Базовый расчет (ждем составы) • 🔥 Явный фаворит: Washington Capitals (перевес +20 б.)",
+      "verdict": "🔄 Базовый расчет (ждем составы) • 🔥 Явный фаворит: Washington Capitals (перевес +18 б.)",
       "tot_text": "Прогноз xG-тотала: 6.72 → 🔥 Уверенный ТБ 5.5",
       "exp_score": "4 : 3",
       "exp_tot": 6.72,
-      "log_text": "(24/25) | (19/25) перелет 528 км поясов: 0ч",
+      "log_text": "(24/25) | (21/25) перелет 528 км поясов: 0ч",
       "home": {
         "abbr": "WSH",
         "name": "Washington Capitals",
@@ -1568,9 +1568,9 @@
       "h_inj": [],
       "a_inj": [],
       "h_tot": 83,
-      "a_tot": 63,
-      "diff": 20,
-      "raw_diff": 20
+      "a_tot": 65,
+      "diff": 18,
+      "raw_diff": 18
     },
     {
       "id": "2026020609",
@@ -1580,12 +1580,12 @@
       "venue": "Scotiabank Saddledome",
       "preliminary": false,
       "confirmed": false,
-      "is_fav": false,
-      "verdict": "📊 Небольшое преимущество: Calgary Flames (+12 б.)",
+      "is_fav": true,
+      "verdict": "🔄 Базовый расчет (ждем составы) • 🔥 Явный фаворит: Calgary Flames (перевес +14 б.)",
       "tot_text": "Прогноз xG-тотала: 5.65 → ⚖️ Пограничный тотал (без ставки)",
       "exp_score": "3 : 3",
       "exp_tot": 5.65,
-      "log_text": "(22/25) | (21/25) перелет 674 км поясов: 1ч",
+      "log_text": "(24/25) | (21/25) перелет 674 км поясов: 1ч",
       "home": {
         "abbr": "CGY",
         "name": "Calgary Flames",
@@ -1646,10 +1646,10 @@
       },
       "h_inj": [],
       "a_inj": [],
-      "h_tot": 61,
+      "h_tot": 63,
       "a_tot": 49,
-      "diff": 12,
-      "raw_diff": 12
+      "diff": 14,
+      "raw_diff": 14
     },
     {
       "id": "2026020610",
@@ -1664,7 +1664,7 @@
       "tot_text": "Прогноз xG-тотала: 6.88 → 🔥 Уверенный ТБ 5.5",
       "exp_score": "3 : 3",
       "exp_tot": 6.88,
-      "log_text": "(22/25) | (20/25) перелет 936 км поясов: 1ч",
+      "log_text": "(24/25) | (20/25) перелет 936 км поясов: 1ч",
       "home": {
         "abbr": "LAK",
         "name": "Los Angeles Kings",
@@ -1725,10 +1725,10 @@
       },
       "h_inj": [],
       "a_inj": [],
-      "h_tot": 68,
+      "h_tot": 70,
       "a_tot": 69,
-      "diff": -1,
-      "raw_diff": -1
+      "diff": 1,
+      "raw_diff": 1
     },
     {
       "id": "2026020611",
@@ -1740,10 +1740,10 @@
       "confirmed": false,
       "is_fav": false,
       "verdict": "📊 Небольшое преимущество: San Jose Sharks (+6 б.)",
-      "tot_text": "Прогноз xG-тотала: 6.19 → 🔥 Уверенный ТБ 5.5",
+      "tot_text": "Прогноз xG-тотала: 6.59 → 🔥 Уверенный ТБ 5.5",
       "exp_score": "3 : 3",
-      "exp_tot": 6.19,
-      "log_text": "(22/25) | (19/25) перелет 614 км поясов: 0ч",
+      "exp_tot": 6.59,
+      "log_text": "(24/25) | (21/25) перелет 614 км поясов: 0ч",
       "home": {
         "abbr": "SJS",
         "name": "San Jose Sharks",
@@ -1804,8 +1804,8 @@
       },
       "h_inj": [],
       "a_inj": [],
-      "h_tot": 72,
-      "a_tot": 66,
+      "h_tot": 74,
+      "a_tot": 68,
       "diff": 6,
       "raw_diff": 6
     },
@@ -1898,10 +1898,10 @@
       "confirmed": false,
       "is_fav": true,
       "verdict": "🔄 Базовый расчет (ждем составы) • 🔥 Явный фаворит: St. Louis Blues (перевес +18 б.)",
-      "tot_text": "Прогноз xG-тотала: 6.23 → 🔥 Уверенный ТБ 5.5",
-      "exp_score": "3 : 3",
-      "exp_tot": 6.23,
-      "log_text": "(22/25) | (18/25) перелет 1405 км поясов: 1ч",
+      "tot_text": "Прогноз xG-тотала: 6.64 → 🔥 Уверенный ТБ 5.5",
+      "exp_score": "4 : 3",
+      "exp_tot": 6.64,
+      "log_text": "(24/25) | (20/25) перелет 1405 км поясов: 1ч",
       "home": {
         "abbr": "STL",
         "name": "St. Louis Blues",
@@ -1968,8 +1968,8 @@
         "Veleno (C - Lower Body)",
         "Shesterkin (G - Knee)"
       ],
-      "h_tot": 75,
-      "a_tot": 57,
+      "h_tot": 77,
+      "a_tot": 59,
       "diff": 18,
       "raw_diff": 18
     },
@@ -2061,11 +2061,11 @@
       "preliminary": true,
       "confirmed": false,
       "is_fav": false,
-      "verdict": "⏳ Предварительный расчет (обновится после ближайшей игры) • 📊 Небольшое преимущество: Dallas Stars (+7 б.)",
+      "verdict": "⏳ Предварительный расчет (обновится после ближайшей игры) • 📊 Небольшое преимущество: Dallas Stars (+9 б.)",
       "tot_text": "Прогноз xG-тотала: 6.36 → 🔥 Уверенный ТБ 5.5",
       "exp_score": "3 : 3",
       "exp_tot": 6.36,
-      "log_text": "(15/25) B2B | (16/25) перелет 2438 км поясов: 1ч",
+      "log_text": "(15/25) B2B | (18/25) перелет 2438 км поясов: 1ч",
       "home": {
         "abbr": "MTL",
         "name": "Montréal Canadiens",
@@ -2127,9 +2127,9 @@
       "h_inj": [],
       "a_inj": [],
       "h_tot": 61,
-      "a_tot": 68,
+      "a_tot": 70,
       "diff": 0,
-      "raw_diff": -7
+      "raw_diff": -9
     },
     {
       "id": "2026020616",
@@ -2305,12 +2305,12 @@
       "venue": "Honda Center",
       "preliminary": false,
       "confirmed": false,
-      "is_fav": true,
-      "verdict": "🔄 Базовый расчет (ждем составы) • 🔥 Явный фаворит: Colorado Avalanche (перевес +14 б.)",
+      "is_fav": false,
+      "verdict": "📊 Небольшое преимущество: Colorado Avalanche (+12 б.)",
       "tot_text": "Прогноз xG-тотала: 6.91 → 🔥 Уверенный ТБ 5.5",
       "exp_score": "3 : 4",
       "exp_tot": 6.91,
-      "log_text": "(22/25) | (20/25) перелет 1321 км поясов: 1ч",
+      "log_text": "(24/25) | (20/25) перелет 1321 км поясов: 1ч",
       "home": {
         "abbr": "ANA",
         "name": "Anaheim Ducks",
@@ -2371,10 +2371,10 @@
       },
       "h_inj": [],
       "a_inj": [],
-      "h_tot": 66,
+      "h_tot": 68,
       "a_tot": 80,
-      "diff": -14,
-      "raw_diff": -14
+      "diff": -12,
+      "raw_diff": -12
     },
     {
       "id": "2026020619",
