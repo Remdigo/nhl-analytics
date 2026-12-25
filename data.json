@@ -1,5 +1,5 @@
 {
-  "updated_msk": "25.12.2026 21:10",
+  "updated_msk": "25.12.2026 21:18",
   "weights": {
     "fav_threshold": 18,
     "home_base": 22,
@@ -17,6 +17,56 @@
     "last_note": "v3.3 Pro • Исходы: 60.0% (77 игр) | Тоталы: 63.6% (11 игр) • веса сбалансированы"
   },
   "matches": [
+    {
+      "id": "khl_fs_2612_Локомотив_Спартак",
+      "league": "KHL",
+      "league_label": "КХЛ (Россия)",
+      "start_ts": 1798291800,
+      "date_msk": "26.12",
+      "time_msk": "26.12 16:30 МСК",
+      "venue": "Арена • КХЛ (Россия)",
+      "preliminary": false,
+      "confirmed": false,
+      "lineups_confirmed": false,
+      "is_fav": true,
+      "verdict": "⏳ Ожидается подтверждение составов • 🔥 Явный фаворит (КХЛ (Россия)): Локомотив (перевес +29 б.)",
+      "tot_text": "Расчет xG-тотала: 2.9 → ❄️ Закрытый хоккей",
+      "exp_score": "2 : 1",
+      "exp_tot": 2.9,
+      "log_text": "(23/25) | (21/25)",
+      "home": {
+        "abbr": "ЛОК",
+        "name": "Локомотив",
+        "logo": "",
+        "points": 0,
+        "streak": "",
+        "gf_pg": 1.6,
+        "ga_pg": 1.3,
+        "xg": 52.0,
+        "corsi": 52.0,
+        "pp": 21.0,
+        "l10_w": 6
+      },
+      "away": {
+        "abbr": "СПА",
+        "name": "Спартак",
+        "logo": "",
+        "points": 0,
+        "streak": "",
+        "gf_pg": 1.3,
+        "ga_pg": 1.6,
+        "xg": 48.0,
+        "corsi": 48.0,
+        "pp": 19.0,
+        "l10_w": 4
+      },
+      "h_inj": [],
+      "a_inj": [],
+      "h_tot": 75,
+      "a_tot": 25,
+      "diff": 29,
+      "raw_diff": 29
+    },
     {
       "id": "shl_k_1027771608",
       "league": "SHL",
