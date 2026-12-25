@@ -1,5 +1,5 @@
 {
-  "updated_msk": "25.12.2026 20:10",
+  "updated_msk": "25.12.2026 20:18",
   "weights": {
     "fav_threshold": 18,
     "home_base": 22,
@@ -10,11 +10,11 @@
     "tot_mult": 0.91,
     "tot_over_thr": 5.85,
     "tot_under_thr": 5.35,
-    "trained_on": 84,
+    "trained_on": 77,
     "win_rate": 60.0,
     "tot_trained_on": 11,
     "tot_win_rate": 63.6,
-    "last_note": "v3.3 Pro • Исходы: 60.0% (84 игр) | Тоталы: 63.6% (11 игр) • веса сбалансированы"
+    "last_note": "v3.3 Pro • Исходы: 60.0% (77 игр) | Тоталы: 63.6% (11 игр) • веса сбалансированы"
   },
   "matches": [
     {
