@@ -1,5 +1,5 @@
 {
-  "updated_msk": "26.12.2026 12:41",
+  "updated_msk": "26.12.2026 13:07",
   "matches": [
     {
       "id": "khl_fs_khl_2612_СалаватЮлаев_Автомобилист",
@@ -57,10 +57,10 @@
         "h_freshness": "18/25",
         "a_freshness": "19/25",
         "goalies": {
-          "home_name": "Резервный голкипер (ротация B2B)",
+          "home_name": "Семён Вязовой (ротация B2B)",
           "home_sv": "90.9%",
           "home_b2b": true,
-          "away_name": "Резервный голкипер (ротация B2B)",
+          "away_name": "Владимир Галкин (ротация B2B)",
           "away_sv": "92.3%",
           "away_b2b": true
         },
@@ -134,10 +134,10 @@
         "h_freshness": "14/25",
         "a_freshness": "21/25",
         "goalies": {
-          "home_name": "Резервный голкипер (ротация B2B)",
+          "home_name": "Александр Трушков (ротация B2B)",
           "home_sv": "91.2%",
           "home_b2b": true,
-          "away_name": "Резервный голкипер (ротация B2B)",
+          "away_name": "Иван Кульбаков (ротация B2B)",
           "away_sv": "91.7%",
           "away_b2b": true
         },
