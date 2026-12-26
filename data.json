@@ -1,5 +1,5 @@
 {
-  "updated_msk": "26.12.2026 03:46",
+  "updated_msk": "26.12.2026 03:55",
   "weights": {
     "fav_threshold": 18,
     "home_base": 22,
@@ -116,6 +116,56 @@
       "a_tot": 75,
       "diff": -55,
       "raw_diff": -55
+    },
+    {
+      "id": "khl_fs_khl_2612_Локомотив_Спартак",
+      "league": "KHL",
+      "league_label": "КХЛ (Россия)",
+      "start_ts": 1798291800,
+      "date_msk": "26.12",
+      "time_msk": "26.12 16:30 МСК",
+      "venue": "Арена-2000 (Ярославль)",
+      "preliminary": false,
+      "confirmed": false,
+      "lineups_confirmed": false,
+      "is_fav": true,
+      "verdict": "⏳ Ожидается подтверждение составов • 🔥 Явный фаворит (КХЛ (Россия)): Спартак (перевес +28 б.) • ⚡ Локомотив: B2B (игра второй день подряд) | Спартак: B2B (игра второй день подряд)",
+      "tot_text": "Расчет xG-тотала: 4.6 → ❄️ Закрытый хоккей",
+      "exp_score": "2 : 2",
+      "exp_tot": 4.6,
+      "log_text": "(14/25) | (19/25)",
+      "home": {
+        "abbr": "ЛОК",
+        "name": "Локомотив",
+        "logo": "",
+        "points": 0,
+        "streak": "2П",
+        "gf_pg": 2.5,
+        "ga_pg": 2.5,
+        "xg": 38.8,
+        "corsi": 40.2,
+        "pp": 18.0,
+        "l10_w": 0
+      },
+      "away": {
+        "abbr": "СПА",
+        "name": "Спартак",
+        "logo": "",
+        "points": 10,
+        "streak": "3П",
+        "gf_pg": 1.8,
+        "ga_pg": 1.5,
+        "xg": 61.2,
+        "corsi": 59.8,
+        "pp": 21.5,
+        "l10_w": 5
+      },
+      "h_inj": [],
+      "a_inj": [],
+      "h_tot": 25,
+      "a_tot": 75,
+      "diff": -28,
+      "raw_diff": -28
     },
     {
       "id": "khl_fs_khl_2612_Северсталь_ЦСКА",
