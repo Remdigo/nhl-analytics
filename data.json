@@ -1,5 +1,5 @@
 {
-  "updated_msk": "26.12.2026 15:09",
+  "updated_msk": "26.12.2026 15:55",
   "weights": {
     "fav_threshold": 18,
     "home_base": 22,
@@ -1643,12 +1643,12 @@
       "time_msk": "26.12 19:30 МСК",
       "venue": "Домашняя арена (Вена Кэпиталз)",
       "preliminary": false,
-      "confirmed": false,
-      "lineups_confirmed": false,
+      "confirmed": true,
+      "lineups_confirmed": true,
       "is_fav": true,
-      "verdict": "⏳ Ожидается подтверждение составов • 🔥 Явный фаворит (ICEHL (Австрия)) [HIGH CONFIDENCE]: Ференцварош (перевес +23 б.) • ⚡ Вена Кэпиталз: Высокая доля ОТ/буллитов | Ференцварош: Высокая доля ОТ/буллитов",
-      "tot_text": "Расчет xG-тотала: 7.06 → 🔥 Высокая результативность",
-      "exp_score": "3 : 4",
+      "verdict": "🔒 Закрытый аналитический разбор ICEHL (Австрия) (доступно после оплаты)",
+      "tot_text": "🔒 Расчет тотала скрыт",
+      "exp_score": "🔒 : 🔒",
       "exp_tot": 7.06,
       "log_text": "(20/25) | (23/25)",
       "home": {
@@ -1706,8 +1706,8 @@
       },
       "h_inj": [],
       "a_inj": [],
-      "h_tot": 27,
-      "a_tot": 73,
+      "h_tot": 0,
+      "a_tot": 0,
       "diff": -23,
       "raw_diff": -23
     },
