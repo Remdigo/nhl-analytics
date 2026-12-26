@@ -1,5 +1,5 @@
 {
-  "updated_msk": "26.12.2026 13:39",
+  "updated_msk": "26.12.2026 13:50",
   "matches": [
     {
       "id": "khl_fs_khl_2612_СалаватЮлаев_Автомобилист",
@@ -211,10 +211,10 @@
         "h_freshness": "25/25",
         "a_freshness": "18/25",
         "goalies": {
-          "home_name": "Основной вратарь (подтверждён)",
+          "home_name": "Эрик Челльгрен",
           "home_sv": "91.6%",
           "home_b2b": false,
-          "away_name": "Резервный голкипер (ротация B2B)",
+          "away_name": "Якоб Юханссон (ротация B2B)",
           "away_sv": "90.4%",
           "away_b2b": true
         },
@@ -288,10 +288,10 @@
         "h_freshness": "23/25",
         "a_freshness": "21/25",
         "goalies": {
-          "home_name": "Основной вратарь (подтверждён)",
+          "home_name": "Линус Сёдерстрём",
           "home_sv": "90.9%",
           "home_b2b": false,
-          "away_name": "Основной вратарь (подтверждён)",
+          "away_name": "Маттеус Вард",
           "away_sv": "90.9%",
           "away_b2b": false
         },

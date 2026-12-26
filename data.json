@@ -1,5 +1,5 @@
 {
-  "updated_msk": "26.12.2026 13:39",
+  "updated_msk": "26.12.2026 13:50",
   "weights": {
     "fav_threshold": 18,
     "home_base": 22,
@@ -381,10 +381,10 @@
         "h_freshness": "25/25",
         "a_freshness": "18/25",
         "goalies": {
-          "home_name": "Основной вратарь (подтверждён)",
+          "home_name": "Эрик Челльгрен",
           "home_sv": "91.6%",
           "home_b2b": false,
-          "away_name": "Резервный голкипер (ротация B2B)",
+          "away_name": "Якоб Юханссон (ротация B2B)",
           "away_sv": "90.4%",
           "away_b2b": true
         },
@@ -458,10 +458,10 @@
         "h_freshness": "18/25",
         "a_freshness": "20/25",
         "goalies": {
-          "home_name": "Резервный голкипер (ротация B2B)",
+          "home_name": "Марек Лангхамер (ротация B2B)",
           "home_sv": "91.2%",
           "home_b2b": true,
-          "away_name": "Основной вратарь (подтверждён)",
+          "away_name": "Кристиан Хельянко",
           "away_sv": "90.2%",
           "away_b2b": false
         },
@@ -535,10 +535,10 @@
         "h_freshness": "23/25",
         "a_freshness": "21/25",
         "goalies": {
-          "home_name": "Основной вратарь (подтверждён)",
+          "home_name": "Линус Сёдерстрём",
           "home_sv": "90.9%",
           "home_b2b": false,
-          "away_name": "Основной вратарь (подтверждён)",
+          "away_name": "Маттеус Вард",
           "away_sv": "90.9%",
           "away_b2b": false
         },
@@ -615,7 +615,7 @@
           "home_name": "Основной вратарь (подтверждён)",
           "home_sv": "91.1%",
           "home_b2b": false,
-          "away_name": "Основной вратарь (подтверждён)",
+          "away_name": "Кари Пииройнен",
           "away_sv": "91.6%",
           "away_b2b": false
         },
@@ -689,10 +689,10 @@
         "h_freshness": "23/25",
         "a_freshness": "23/25",
         "goalies": {
-          "home_name": "Основной вратарь (подтверждён)",
+          "home_name": "Юха Яткола",
           "home_sv": "91.5%",
           "home_b2b": false,
-          "away_name": "Основной вратарь (подтверждён)",
+          "away_name": "Роопе Тапонен",
           "away_sv": "91.3%",
           "away_b2b": false
         },
@@ -769,7 +769,7 @@
           "home_name": "Основной вратарь (подтверждён)",
           "home_sv": "91.6%",
           "home_b2b": false,
-          "away_name": "Основной вратарь (подтверждён)",
+          "away_name": "Олоф Линдбом",
           "away_sv": "91.6%",
           "away_b2b": false
         },
@@ -843,10 +843,10 @@
         "h_freshness": "21/25",
         "a_freshness": "21/25",
         "goalies": {
-          "home_name": "Основной вратарь (подтверждён)",
+          "home_name": "Томи Кархунен",
           "home_sv": "91.0%",
           "home_b2b": false,
-          "away_name": "Основной вратарь (подтверждён)",
+          "away_name": "Вейни Вехвиляйнен",
           "away_sv": "91.9%",
           "away_b2b": false
         },
@@ -920,10 +920,10 @@
         "h_freshness": "22/25",
         "a_freshness": "20/25",
         "goalies": {
-          "home_name": "Основной вратарь (подтверждён)",
+          "home_name": "Адам Вернер",
           "home_sv": "91.1%",
           "home_b2b": false,
-          "away_name": "Основной вратарь (подтверждён)",
+          "away_name": "Никлас Рубин",
           "away_sv": "91.2%",
           "away_b2b": false
         },
@@ -1000,7 +1000,7 @@
           "home_name": "Основной вратарь (подтверждён)",
           "home_sv": "91.4%",
           "home_b2b": false,
-          "away_name": "Основной вратарь (подтверждён)",
+          "away_name": "Джон Летимон",
           "away_sv": "91.8%",
           "away_b2b": false
         },
@@ -1074,10 +1074,10 @@
         "h_freshness": "23/25",
         "a_freshness": "20/25",
         "goalies": {
-          "home_name": "Основной вратарь (подтверждён)",
+          "home_name": "Юха Метсола",
           "home_sv": "92.1%",
           "home_b2b": false,
-          "away_name": "Основной вратарь (подтверждён)",
+          "away_name": "Антуан Бибо",
           "away_sv": "90.4%",
           "away_b2b": false
         },
@@ -1308,7 +1308,7 @@
           "home_name": "Основной вратарь (подтверждён)",
           "home_sv": "91.1%",
           "home_b2b": false,
-          "away_name": "Основной вратарь (подтверждён)",
+          "away_name": "Ник Малик",
           "away_sv": "91.6%",
           "away_b2b": false
         },
@@ -1385,7 +1385,7 @@
           "home_name": "Основной вратарь (подтверждён)",
           "home_sv": "91.1%",
           "home_b2b": false,
-          "away_name": "Основной вратарь (подтверждён)",
+          "away_name": "Якуб Коварж",
           "away_sv": "91.0%",
           "away_b2b": false
         },
@@ -1462,7 +1462,7 @@
           "home_name": "Основной вратарь (подтверждён)",
           "home_sv": "90.9%",
           "home_b2b": false,
-          "away_name": "Основной вратарь (подтверждён)",
+          "away_name": "Роман Вилл",
           "away_sv": "92.0%",
           "away_b2b": false
         },
@@ -1536,7 +1536,7 @@
         "h_freshness": "22/25",
         "a_freshness": "24/25",
         "goalies": {
-          "home_name": "Основной вратарь (подтверждён)",
+          "home_name": "Станислав Шкорванек",
           "home_sv": "91.8%",
           "home_b2b": false,
           "away_name": "Основной вратарь (подтверждён)",
@@ -1616,7 +1616,7 @@
           "home_name": "Основной вратарь (подтверждён)",
           "home_sv": "91.0%",
           "home_b2b": false,
-          "away_name": "Основной вратарь (подтверждён)",
+          "away_name": "Михал Постелка",
           "away_sv": "91.4%",
           "away_b2b": false
         },
@@ -1690,7 +1690,7 @@
         "h_freshness": "22/25",
         "a_freshness": "20/25",
         "goalies": {
-          "home_name": "Основной вратарь (подтверждён)",
+          "home_name": "Ондржей Кацетл",
           "home_sv": "91.1%",
           "home_b2b": false,
           "away_name": "Основной вратарь (подтверждён)",
@@ -1844,7 +1844,7 @@
         "h_freshness": "24/25",
         "a_freshness": "22/25",
         "goalies": {
-          "home_name": "Основной вратарь (подтверждён)",
+          "home_name": "Максим Лагасе",
           "home_sv": "91.6%",
           "home_b2b": false,
           "away_name": "Основной вратарь (подтверждён)",
@@ -1921,10 +1921,10 @@
         "h_freshness": "21/25",
         "a_freshness": "20/25",
         "goalies": {
-          "home_name": "Основной вратарь (подтверждён)",
+          "home_name": "Фредерик Диков",
           "home_sv": "91.6%",
           "home_b2b": false,
-          "away_name": "Основной вратарь (подтверждён)",
+          "away_name": "Кристоффер Рифальк",
           "away_sv": "91.2%",
           "away_b2b": false
         },
@@ -1998,10 +1998,10 @@
         "h_freshness": "23/25",
         "a_freshness": "24/25",
         "goalies": {
-          "home_name": "Основной вратарь (подтверждён)",
+          "home_name": "Юнас Энрот",
           "home_sv": "91.2%",
           "home_b2b": false,
-          "away_name": "Основной вратарь (подтверждён)",
+          "away_name": "Эмиль Ларми",
           "away_sv": "91.8%",
           "away_b2b": false
         },
@@ -2075,7 +2075,7 @@
         "h_freshness": "24/25",
         "a_freshness": "20/25",
         "goalies": {
-          "home_name": "Основной вратарь (подтверждён)",
+          "home_name": "Расмус Тиронен",
           "home_sv": "90.8%",
           "home_b2b": false,
           "away_name": "Основной вратарь (подтверждён)",
@@ -2155,7 +2155,7 @@
           "home_name": "Основной вратарь (подтверждён)",
           "home_sv": "91.0%",
           "home_b2b": false,
-          "away_name": "Основной вратарь (подтверждён)",
+          "away_name": "Атте Толванен",
           "away_sv": "90.8%",
           "away_b2b": false
         },
@@ -2386,7 +2386,7 @@
           "home_name": "Основной вратарь (подтверждён)",
           "home_sv": "91.0%",
           "home_b2b": false,
-          "away_name": "Основной вратарь (подтверждён)",
+          "away_name": "Маттеус Вард",
           "away_sv": "91.0%",
           "away_b2b": false
         },
@@ -2460,7 +2460,7 @@
         "h_freshness": "22/25",
         "a_freshness": "23/25",
         "goalies": {
-          "home_name": "Основной вратарь (подтверждён)",
+          "home_name": "Юнас Энрот",
           "home_sv": "91.2%",
           "home_b2b": false,
           "away_name": "Основной вратарь (подтверждён)",
@@ -2537,7 +2537,7 @@
         "h_freshness": "23/25",
         "a_freshness": "22/25",
         "goalies": {
-          "home_name": "Основной вратарь (подтверждён)",
+          "home_name": "Линус Сёдерстрём",
           "home_sv": "91.0%",
           "home_b2b": false,
           "away_name": "Основной вратарь (подтверждён)",
@@ -2614,10 +2614,10 @@
         "h_freshness": "22/25",
         "a_freshness": "22/25",
         "goalies": {
-          "home_name": "Основной вратарь (подтверждён)",
+          "home_name": "Максим Лагасе",
           "home_sv": "91.6%",
           "home_b2b": false,
-          "away_name": "Основной вратарь (подтверждён)",
+          "away_name": "Кристоффер Рифальк",
           "away_sv": "91.5%",
           "away_b2b": false
         },
@@ -2694,7 +2694,7 @@
           "home_name": "Основной вратарь (подтверждён)",
           "home_sv": "91.5%",
           "home_b2b": false,
-          "away_name": "Основной вратарь (подтверждён)",
+          "away_name": "Фредерик Диков",
           "away_sv": "91.5%",
           "away_b2b": false
         },
@@ -2768,10 +2768,10 @@
         "h_freshness": "22/25",
         "a_freshness": "19/25",
         "goalies": {
-          "home_name": "Основной вратарь (подтверждён)",
+          "home_name": "Кристоффер Рифальк",
           "home_sv": "91.7%",
           "home_b2b": false,
-          "away_name": "Резервный голкипер (ротация B2B)",
+          "away_name": "Якоб Юханссон (ротация B2B)",
           "away_sv": "90.5%",
           "away_b2b": true
         },
@@ -2845,7 +2845,7 @@
         "h_freshness": "22/25",
         "a_freshness": "23/25",
         "goalies": {
-          "home_name": "Основной вратарь (подтверждён)",
+          "home_name": "Юнас Энрот",
           "home_sv": "91.2%",
           "home_b2b": false,
           "away_name": "Основной вратарь (подтверждён)",
@@ -2922,7 +2922,7 @@
         "h_freshness": "23/25",
         "a_freshness": "21/25",
         "goalies": {
-          "home_name": "Основной вратарь (подтверждён)",
+          "home_name": "Линус Сёдерстрём",
           "home_sv": "91.0%",
           "home_b2b": false,
           "away_name": "Основной вратарь (подтверждён)",
@@ -2999,10 +2999,10 @@
         "h_freshness": "22/25",
         "a_freshness": "23/25",
         "goalies": {
-          "home_name": "Основной вратарь (подтверждён)",
+          "home_name": "Максим Лагасе",
           "home_sv": "91.6%",
           "home_b2b": false,
-          "away_name": "Основной вратарь (подтверждён)",
+          "away_name": "Линус Сёдерстрём",
           "away_sv": "90.9%",
           "away_b2b": false
         },
@@ -3076,10 +3076,10 @@
         "h_freshness": "25/25",
         "a_freshness": "23/25",
         "goalies": {
-          "home_name": "Основной вратарь (подтверждён)",
+          "home_name": "Эрик Челльгрен",
           "home_sv": "91.3%",
           "home_b2b": false,
-          "away_name": "Основной вратарь (подтверждён)",
+          "away_name": "Эмиль Ларми",
           "away_sv": "91.6%",
           "away_b2b": false
         },
@@ -3230,10 +3230,10 @@
         "h_freshness": "23/25",
         "a_freshness": "20/25",
         "goalies": {
-          "home_name": "Основной вратарь (подтверждён)",
+          "home_name": "Эмиль Ларми",
           "home_sv": "91.9%",
           "home_b2b": false,
-          "away_name": "Основной вратарь (подтверждён)",
+          "away_name": "Фредерик Диков",
           "away_sv": "91.5%",
           "away_b2b": false
         },
@@ -3307,10 +3307,10 @@
         "h_freshness": "23/25",
         "a_freshness": "19/25",
         "goalies": {
-          "home_name": "Основной вратарь (подтверждён)",
+          "home_name": "Линус Сёдерстрём",
           "home_sv": "90.8%",
           "home_b2b": false,
-          "away_name": "Резервный голкипер (ротация B2B)",
+          "away_name": "Якоб Юханссон (ротация B2B)",
           "away_sv": "90.5%",
           "away_b2b": true
         },
@@ -3384,10 +3384,10 @@
         "h_freshness": "18/25",
         "a_freshness": "22/25",
         "goalies": {
-          "home_name": "Резервный голкипер (ротация B2B)",
+          "home_name": "Марек Лангхамер (ротация B2B)",
           "home_sv": "91.3%",
           "home_b2b": true,
-          "away_name": "Основной вратарь (подтверждён)",
+          "away_name": "Маттеус Вард",
           "away_sv": "90.8%",
           "away_b2b": false
         },
@@ -3461,10 +3461,10 @@
         "h_freshness": "23/25",
         "a_freshness": "19/25",
         "goalies": {
-          "home_name": "Основной вратарь (подтверждён)",
+          "home_name": "Линус Сёдерстрём",
           "home_sv": "91.0%",
           "home_b2b": false,
-          "away_name": "Основной вратарь (подтверждён)",
+          "away_name": "Кристиан Хельянко",
           "away_sv": "90.4%",
           "away_b2b": false
         },
@@ -3538,10 +3538,10 @@
         "h_freshness": "19/25",
         "a_freshness": "25/25",
         "goalies": {
-          "home_name": "Основной вратарь (подтверждён)",
+          "home_name": "Кристиан Хельянко",
           "home_sv": "90.4%",
           "home_b2b": false,
-          "away_name": "Основной вратарь (подтверждён)",
+          "away_name": "Эрик Челльгрен",
           "away_sv": "91.2%",
           "away_b2b": false
         },
@@ -3615,10 +3615,10 @@
         "h_freshness": "23/25",
         "a_freshness": "22/25",
         "goalies": {
-          "home_name": "Основной вратарь (подтверждён)",
+          "home_name": "Эмиль Ларми",
           "home_sv": "91.9%",
           "home_b2b": false,
-          "away_name": "Основной вратарь (подтверждён)",
+          "away_name": "Кристоффер Рифальк",
           "away_sv": "91.5%",
           "away_b2b": false
         },
@@ -3692,10 +3692,10 @@
         "h_freshness": "22/25",
         "a_freshness": "18/25",
         "goalies": {
-          "home_name": "Основной вратарь (подтверждён)",
+          "home_name": "Максим Лагасе",
           "home_sv": "91.4%",
           "home_b2b": false,
-          "away_name": "Резервный голкипер (ротация B2B)",
+          "away_name": "Марек Лангхамер (ротация B2B)",
           "away_sv": "91.4%",
           "away_b2b": true
         },
@@ -3769,7 +3769,7 @@
         "h_freshness": "23/25",
         "a_freshness": "21/25",
         "goalies": {
-          "home_name": "Основной вратарь (подтверждён)",
+          "home_name": "Эмиль Ларми",
           "home_sv": "91.9%",
           "home_b2b": false,
           "away_name": "Основной вратарь (подтверждён)",
@@ -3849,7 +3849,7 @@
           "home_name": "Основной вратарь (подтверждён)",
           "home_sv": "91.0%",
           "home_b2b": false,
-          "away_name": "Основной вратарь (подтверждён)",
+          "away_name": "Кристиан Хельянко",
           "away_sv": "90.4%",
           "away_b2b": false
         },
@@ -3923,10 +3923,10 @@
         "h_freshness": "25/25",
         "a_freshness": "22/25",
         "goalies": {
-          "home_name": "Основной вратарь (подтверждён)",
+          "home_name": "Эрик Челльгрен",
           "home_sv": "91.3%",
           "home_b2b": false,
-          "away_name": "Основной вратарь (подтверждён)",
+          "away_name": "Маттеус Вард",
           "away_sv": "91.0%",
           "away_b2b": false
         },
@@ -4000,10 +4000,10 @@
         "h_freshness": "22/25",
         "a_freshness": "23/25",
         "goalies": {
-          "home_name": "Основной вратарь (подтверждён)",
+          "home_name": "Маттеус Вард",
           "home_sv": "91.1%",
           "home_b2b": false,
-          "away_name": "Основной вратарь (подтверждён)",
+          "away_name": "Линус Сёдерстрём",
           "away_sv": "90.9%",
           "away_b2b": false
         },
@@ -4077,10 +4077,10 @@
         "h_freshness": "23/25",
         "a_freshness": "19/25",
         "goalies": {
-          "home_name": "Основной вратарь (подтверждён)",
+          "home_name": "Эмиль Ларми",
           "home_sv": "91.7%",
           "home_b2b": false,
-          "away_name": "Резервный голкипер (ротация B2B)",
+          "away_name": "Якоб Юханссон (ротация B2B)",
           "away_sv": "90.5%",
           "away_b2b": true
         },
@@ -4154,10 +4154,10 @@
         "h_freshness": "20/25",
         "a_freshness": "23/25",
         "goalies": {
-          "home_name": "Основной вратарь (подтверждён)",
+          "home_name": "Фредерик Диков",
           "home_sv": "91.6%",
           "home_b2b": false,
-          "away_name": "Основной вратарь (подтверждён)",
+          "away_name": "Эмиль Ларми",
           "away_sv": "91.6%",
           "away_b2b": false
         },
@@ -4231,7 +4231,7 @@
         "h_freshness": "22/25",
         "a_freshness": "21/25",
         "goalies": {
-          "home_name": "Основной вратарь (подтверждён)",
+          "home_name": "Маттеус Вард",
           "home_sv": "91.1%",
           "home_b2b": false,
           "away_name": "Основной вратарь (подтверждён)",
@@ -4308,7 +4308,7 @@
         "h_freshness": "19/25",
         "a_freshness": "21/25",
         "goalies": {
-          "home_name": "Резервный голкипер (ротация B2B)",
+          "home_name": "Якоб Юханссон (ротация B2B)",
           "home_sv": "90.7%",
           "home_b2b": true,
           "away_name": "Основной вратарь (подтверждён)",
@@ -4385,7 +4385,7 @@
         "h_freshness": "23/25",
         "a_freshness": "20/25",
         "goalies": {
-          "home_name": "Основной вратарь (подтверждён)",
+          "home_name": "Сэм Харви",
           "home_sv": "90.3%",
           "home_b2b": false,
           "away_name": "Основной вратарь (подтверждён)",
