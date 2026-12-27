@@ -1,5 +1,5 @@
 {
-  "updated_msk": "27.12.2026 12:44",
+  "updated_msk": "27.12.2026 13:02",
   "weights": {
     "fav_threshold": 18,
     "home_base": 22,
@@ -382,8 +382,8 @@
       "time_msk": "27.12 17:00 МСК",
       "venue": "Ледовый дворец (Санкт-Петербург)",
       "preliminary": false,
-      "confirmed": false,
-      "lineups_confirmed": false,
+      "confirmed": true,
+      "lineups_confirmed": true,
       "is_fav": false,
       "verdict": "⚖️ Равные шансы команд (КХЛ (Россия)) • ⚡ СКА: Плотный график: 3-я игра за 4 ночи, Trap Game: 1-й матч дома после 8 выездов, Слабый домашний лёд, 1st Home after 6G Road, 3-in-4 Fatigue | Драконы: Плотный график: 3-я игра за 4 ночи, Гостевой кризис, Высокая доля ОТ/буллитов, 3-in-4 Fatigue",
       "tot_text": "Расчет xG-тотала: 5.07 → ❄️ Закрытый хоккей",
