@@ -1,5 +1,5 @@
 {
-  "updated_msk": "28.12.2026 00:52",
+  "updated_msk": "28.12.2026 01:29",
   "weights": {
     "fav_threshold": 18,
     "home_base": 22,
@@ -17,95 +17,6 @@
     "last_note": "v4.0 Pro • Исходы: 76.5% (17 игр) | Тоталы: 66.7% (9 игр) • веса сбалансированы"
   },
   "matches": [
-    {
-      "id": "ahl_1029562",
-      "league": "AHL",
-      "league_label": "AHL (США/Канада)",
-      "start_ts": 1798398000,
-      "date_msk": "27.12",
-      "time_msk": "27.12 22:00 МСК",
-      "venue": "Домашняя арена (Торонто Марлис)",
-      "preliminary": false,
-      "confirmed": true,
-      "lineups_confirmed": true,
-      "is_fav": false,
-      "verdict": "⚖️ Равные шансы команд (AHL (США/Канада)) • ⚡ Торонто Марлис: Спад вратаря/обороны (L5: 4.8 ш/и), Leaky Defense/GK (-0.36)",
-      "tot_text": "Расчет xG-тотала: 6.62 → 🔥 Высокая результативность",
-      "exp_score": "3 : 4",
-      "exp_tot": 6.62,
-      "poisson": {
-        "p1_reg": 38.4,
-        "px_reg": 16.0,
-        "p2_reg": 45.6,
-        "p1_ot": 46.7,
-        "p2_ot": 53.3,
-        "over_45": 78.9,
-        "over_50": 75.5,
-        "over_55": 64.8,
-        "over_60": 58.3,
-        "exp_total": 6.62
-      },
-      "log_text": "(22/25) | (22/25)",
-      "home": {
-        "abbr": "TOR",
-        "name": "Торонто Марлис",
-        "logo": "",
-        "points": 18,
-        "streak": "Серия: 4 поражения",
-        "gf_pg": 3.19,
-        "ga_pg": 3.55,
-        "xg": 49.6,
-        "corsi": 49.6,
-        "pp": 21.9,
-        "l10_w": 5
-      },
-      "away": {
-        "abbr": "BEL",
-        "name": "Бельвиль Сенаторз",
-        "logo": "",
-        "points": 26,
-        "streak": "Серия: 1 победа",
-        "gf_pg": 2.98,
-        "ga_pg": 3.07,
-        "xg": 50.4,
-        "corsi": 50.4,
-        "pp": 21.9,
-        "l10_w": 5
-      },
-      "vip_report": {
-        "fav_team": "Бельвиль Сенаторз",
-        "edge_pts": 1,
-        "conf_tier": "LOW",
-        "exact_xg": "3.13 : 3.26",
-        "pace_desc": "Ожидается открытый атакующий хоккей с обилием бросков (расчётный тотал 6.62 шайбы).",
-        "h_story": "Торонто Марлис: спад вратаря/обороны (l5: 4.8 ш/и); уязвимая вратарская линия (высокая пропускаемость сверх нормы).",
-        "a_story": "Бельвиль Сенаторз: штатный игровой график без перегрузок.",
-        "h_split": "Дома: 3.08 забивает / 3.33 пропускает",
-        "a_split": "В гостях: 2.9 забивает / 2.7 пропускает",
-        "h_freshness": "22/25",
-        "a_freshness": "22/25",
-        "goalies": {
-          "home_name": "Основной вратарь (подтверждён)",
-          "home_sv": "90.2%",
-          "home_b2b": false,
-          "away_name": "Основной вратарь (подтверждён)",
-          "away_sv": "90.8%",
-          "away_b2b": false
-        },
-        "special_teams": {
-          "home_pp": "21.9%",
-          "away_pp": "21.9%",
-          "home_pk": "81.1%",
-          "away_pk": "82.7%"
-        }
-      },
-      "h_inj": [],
-      "a_inj": [],
-      "h_tot": 49,
-      "a_tot": 51,
-      "diff": -1,
-      "raw_diff": -1
-    },
     {
       "id": "ahl_1029563",
       "league": "AHL",
@@ -929,8 +840,8 @@
       "time_msk": "28.12 01:00 МСК",
       "venue": "Enterprise Center",
       "preliminary": false,
-      "confirmed": true,
-      "lineups_confirmed": true,
+      "confirmed": false,
+      "lineups_confirmed": false,
       "is_fav": false,
       "verdict": "📊 Небольшое преимущество: St. Louis Blues (+14 б.) • ⚡ HDCF%: 53.2% vs 60.6%",
       "tot_text": "Расчет xG-тотала: 5.76 → ⚖️ Пограничный баланс голов",
@@ -1627,8 +1538,8 @@
       "time_msk": "28.12 04:00 МСК",
       "venue": "Honda Center",
       "preliminary": false,
-      "confirmed": false,
-      "lineups_confirmed": false,
+      "confirmed": true,
+      "lineups_confirmed": true,
       "is_fav": false,
       "verdict": "📊 Небольшое преимущество: Colorado Avalanche (+17 б.) • ⚡ HDCF%: 45.0% vs 49.0%",
       "tot_text": "Расчет xG-тотала: 6.49 → 🔥 Высокая результативность (ТБ 5.5)",
@@ -6010,6 +5921,15 @@
         "pts": 30
       },
       {
+        "team": "Бельвиль Сенаторз",
+        "gp": 28,
+        "w": 14,
+        "l": 14,
+        "gf": 86,
+        "ga": 89,
+        "pts": 28
+      },
+      {
         "team": "Абботсфорд Кэнакс",
         "gp": 28,
         "w": 14,
@@ -6026,15 +5946,6 @@
         "gf": 84,
         "ga": 97,
         "pts": 28
-      },
-      {
-        "team": "Бельвиль Сенаторз",
-        "gp": 27,
-        "w": 13,
-        "l": 14,
-        "gf": 81,
-        "ga": 85,
-        "pts": 26
       },
       {
         "team": "Колорадо Иглз",
@@ -6083,11 +5994,11 @@
       },
       {
         "team": "Торонто Марлис",
-        "gp": 23,
+        "gp": 24,
         "w": 9,
-        "l": 14,
-        "gf": 71,
-        "ga": 76,
+        "l": 15,
+        "gf": 75,
+        "ga": 81,
         "pts": 18
       },
       {
