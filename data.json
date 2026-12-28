@@ -1,5 +1,5 @@
 {
-  "updated_msk": "29.12.2026 00:44",
+  "updated_msk": "29.12.2026 01:22",
   "weights": {
     "fav_threshold": 18,
     "home_base": 22,
@@ -10,11 +10,11 @@
     "tot_mult": 0.91,
     "tot_over_thr": 5.85,
     "tot_under_thr": 5.35,
-    "trained_on": 23,
-    "win_rate": 73.9,
-    "tot_trained_on": 17,
-    "tot_win_rate": 47.1,
-    "last_note": "v4.0 Pro • Исходы: 73.9% (23 игр) | Тоталы: 47.1% (17 игр) • веса сбалансированы"
+    "trained_on": 24,
+    "win_rate": 75.0,
+    "tot_trained_on": 18,
+    "tot_win_rate": 44.4,
+    "last_note": "v4.0 Pro • Исходы: 75.0% (24 игр) | Тоталы: 44.4% (18 игр) • веса сбалансированы"
   },
   "matches": [
     {
@@ -4377,7 +4377,7 @@
       "xg": 50.0,
       "corsi": 50.0,
       "sv_pct": 90.4,
-      "bk_sv_pct": 83.8,
+      "bk_sv_pct": 84.0,
       "pdo": 101.9,
       "streak": "W1",
       "gk1_name": "Jesper Wallstedt",
@@ -4466,9 +4466,9 @@
       "pim_pg": 8.5,
       "xg": 50.0,
       "corsi": 50.0,
-      "sv_pct": 88.7,
+      "sv_pct": 88.5,
       "bk_sv_pct": 90.2,
-      "pdo": 100.0,
+      "pdo": 99.8,
       "streak": "OT2",
       "gk1_name": "Carter Hart",
       "gk2_name": "Adin Hill"
