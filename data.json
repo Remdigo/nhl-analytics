@@ -1,5 +1,5 @@
 {
-  "updated_msk": "28.12.2026 17:04",
+  "updated_msk": "28.12.2026 17:58",
   "weights": {
     "fav_threshold": 18,
     "home_base": 22,
@@ -26,8 +26,8 @@
       "time_msk": "28.12 18:30 МСК",
       "venue": "Эспоо Метро Арена (Эспоо)",
       "preliminary": false,
-      "confirmed": false,
-      "lineups_confirmed": false,
+      "confirmed": true,
+      "lineups_confirmed": true,
       "is_fav": false,
       "verdict": "📊 Небольшое преимущество (LIIGA (Финляндия)): Киекко-Эспоо (+7 б.) • ⚡ Киекко-Эспоо: Давление в атаке (70% игр 3+ гола)",
       "tot_text": "Расчет xG-тотала: 5.36 → ⚖️ Пограничный баланс",
