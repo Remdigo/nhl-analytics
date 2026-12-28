@@ -1,5 +1,5 @@
 {
-  "updated_msk": "28.12.2026 09:19",
+  "updated_msk": "28.12.2026 10:10",
   "weights": {
     "fav_threshold": 18,
     "home_base": 22,
@@ -3691,8 +3691,8 @@
       "time_msk": "28.12 03:00 МСК",
       "venue": "Prudential Center",
       "preliminary": false,
-      "confirmed": false,
-      "lineups_confirmed": false,
+      "confirmed": true,
+      "lineups_confirmed": true,
       "is_fav": true,
       "verdict": "⏳ Ожидается подтверждение составов • 🔥 Явный фаворит: New Jersey Devils (перевес +19 б.)",
       "tot_text": "Расчет xG-тотала: 5.79 → ⚖️ Пограничный баланс голов",
