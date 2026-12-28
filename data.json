@@ -1,5 +1,5 @@
 {
-  "updated_msk": "28.12.2026 07:59",
+  "updated_msk": "28.12.2026 08:40",
   "weights": {
     "fav_threshold": 18,
     "home_base": 22,
@@ -115,12 +115,12 @@
       "time_msk": "28.12 12:30 МСК",
       "venue": "Фетисов Арена (Владивосток)",
       "preliminary": false,
-      "confirmed": false,
-      "lineups_confirmed": false,
+      "confirmed": true,
+      "lineups_confirmed": true,
       "is_fav": true,
-      "verdict": "⏳ Ожидается подтверждение составов • 🔥 Явный фаворит (КХЛ (Россия)): ХК Сочи (перевес +17 б.) • ⚡ Адмирал: Плотный график: 3-я игра за 4 ночи, Trap Game: 1-й матч дома после 5 выездов, Слабый домашний лёд, 1st Home after 5G Road, 3-in-4 Fatigue | ХК Сочи: Затяжной выезд (4-я игра в гостях), Дальний перелёт (7 ч. пояса), Jetlag +7h East",
-      "tot_text": "Расчет xG-тотала: 4.11 → ❄️ Закрытый хоккей",
-      "exp_score": "2 : 2",
+      "verdict": "🔒 Закрытый аналитический разбор КХЛ (Россия) (доступно после оплаты)",
+      "tot_text": "🔒 Расчет тотала скрыт",
+      "exp_score": "🔒 : 🔒",
       "exp_tot": 4.11,
       "poisson": {
         "p1_reg": 38.9,
@@ -190,8 +190,8 @@
       },
       "h_inj": [],
       "a_inj": [],
-      "h_tot": 33,
-      "a_tot": 67,
+      "h_tot": 0,
+      "a_tot": 0,
       "diff": -17,
       "raw_diff": -17
     },
