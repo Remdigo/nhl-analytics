@@ -1,5 +1,5 @@
 {
-  "updated_msk": "29.12.2026 17:40",
+  "updated_msk": "29.12.2026 17:46",
   "weights": {
     "fav_threshold": 18,
     "home_base": 22,
@@ -26,8 +26,8 @@
       "time_msk": "29.12 18:30 МСК",
       "venue": "Энерсе Арена (Пори)",
       "preliminary": false,
-      "confirmed": false,
-      "lineups_confirmed": false,
+      "confirmed": true,
+      "lineups_confirmed": true,
       "is_fav": false,
       "verdict": "📊 Небольшое преимущество (LIIGA (Финляндия)): Юкурит (+10 б.) • ⚡ Эссят: Спад вратаря/обороны (L5: 3.4 ш/и) | Юкурит: Спад вратаря/обороны (L5: 3.2 ш/и)",
       "tot_text": "Расчет xG-тотала: 5.73 → 🔥 Высокая результативность",
