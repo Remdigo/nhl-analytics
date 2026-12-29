@@ -1,5 +1,5 @@
 {
-  "updated_msk": "30.12.2026 01:31",
+  "updated_msk": "30.12.2026 01:46",
   "weights": {
     "fav_threshold": 18,
     "home_base": 22,
@@ -26,8 +26,8 @@
       "time_msk": "30.12 02:30 МСК",
       "venue": "Домашняя арена (Кливленд Монстерз)",
       "preliminary": false,
-      "confirmed": false,
-      "lineups_confirmed": false,
+      "confirmed": true,
+      "lineups_confirmed": true,
       "is_fav": false,
       "verdict": "⚖️ Равные шансы команд (AHL (США/Канада)) • ⚡ Кливленд Монстерз: B2B (игра второй день подряд), Спад вратаря/обороны (L5: 4.4 ш/и), Уязвимая вратарская линия | Шарлотт Чекерс: B2B (игра второй день подряд)",
       "tot_text": "Расчет xG-тотала: 6.5 → 🔥 Высокая результативность",
