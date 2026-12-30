@@ -1,5 +1,5 @@
 {
-  "updated_msk": "30.12.2026 22:16",
+  "updated_msk": "30.12.2026 22:31",
   "weights": {
     "fav_threshold": 18,
     "home_base": 22,
@@ -10,11 +10,11 @@
     "tot_mult": 0.91,
     "tot_over_thr": 5.85,
     "tot_under_thr": 5.35,
-    "trained_on": 38,
-    "win_rate": 73.7,
-    "tot_trained_on": 29,
-    "tot_win_rate": 51.7,
-    "last_note": "v4.0 Pro • Исходы: 73.7% (38 игр) | Тоталы: 51.7% (29 игр) • веса сбалансированы"
+    "trained_on": 41,
+    "win_rate": 73.2,
+    "tot_trained_on": 31,
+    "tot_win_rate": 51.6,
+    "last_note": "v4.0 Pro • Исходы: 73.2% (41 игр) | Тоталы: 51.6% (31 игр) • веса сбалансированы"
   },
   "matches": [
     {
@@ -1756,6 +1756,99 @@
     }
   ],
   "archive": [
+    {
+      "id": "cz_fs_cz_3012_Пардубице_Ческе-Будеёвице",
+      "league": "CZ",
+      "league_label": "Чехия • Extraliga",
+      "start_ts": 1798650000,
+      "date_msk": "30.12",
+      "time_msk": "30.12 20:00 МСК",
+      "venue": "Энтерия Арена (Пардубице)",
+      "preliminary": false,
+      "confirmed": true,
+      "lineups_confirmed": true,
+      "is_fav": true,
+      "verdict": "✅ Составы подтверждены • 🔥 Явный фаворит (Чехия • Extraliga) [HIGH CONFIDENCE]: Пардубице (перевес +31 б.) • ⚡ Пардубице: Плотный график: 3-я игра за 4 ночи, Фактор реванша (после 2:5), Нагрузка ОТ/Б (2 из 4 игр), Давление в атаке (70% игр 3+ гола), Домашняя крепость (88%), Высокая доля ОТ/буллитов, Пик формы (SoS), Финская площадка (28 м) | Ческе-Будеёвице: Плотный график: 3-я игра за 4 ночи, Высокая доля ОТ/буллитов",
+      "tot_text": "Расчет xG-тотала: 5.61 → ⚖️ Пограничный баланс",
+      "exp_score": "3.0 : 2.6",
+      "exp_tot": 5.61,
+      "poisson": {
+        "p1_reg": 56.0,
+        "px_reg": 16.6,
+        "p2_reg": 27.4,
+        "p1_ot": 64.6,
+        "p2_ot": 35.4,
+        "over_45": 65.9,
+        "over_50": 59.0,
+        "over_55": 49.0,
+        "over_60": 39.4,
+        "exp_total": 5.61
+      },
+      "log_text": "(25/25) | (23/25)",
+      "home": {
+        "abbr": "ПАР",
+        "name": "Пардубице",
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/cz/pardubitse.png?v=3",
+        "points": 68,
+        "streak": "Серия: 1 поражение",
+        "gf_pg": 3.33,
+        "ga_pg": 2.19,
+        "xg": 62.4,
+        "corsi": 60.9,
+        "pp": 24.2,
+        "l10_w": 8
+      },
+      "away": {
+        "abbr": "ЧЕС",
+        "name": "Ческе-Будеёвице",
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/cz/cheske-budeevitse.png?v=3",
+        "points": 52,
+        "streak": "Серия: 1 победа",
+        "gf_pg": 2.58,
+        "ga_pg": 2.91,
+        "xg": 37.6,
+        "corsi": 39.1,
+        "pp": 22.7,
+        "l10_w": 6
+      },
+      "vip_report": {
+        "fav_team": "Пардубице",
+        "edge_pts": 31,
+        "conf_tier": "HIGH",
+        "exact_xg": "3.12 : 2.38",
+        "pace_desc": "Сбалансированный темп игры: команды будут действовать осторожно с оглядкой на свои ворота (расчётный тотал 5.61 шайбы).",
+        "h_story": "Пардубице: плотный график (накопленная усталость защиты); фактор реванша (после 2:5); уверенно выступает на своём льду (88% побед); часто доводит матчи до овертайма и буллитов; находится на пике формы с учётом силы последних соперников; финская площадка (28 м — повышенный темп игры).",
+        "a_story": "Ческе-Будеёвице: плотный график (накопленная усталость защиты); часто доводит матчи до овертайма и буллитов.",
+        "h_split": "Дома: 3.89 забивает / 1.56 пропускает",
+        "a_split": "В гостях: 2.25 забивает / 3.38 пропускает",
+        "h_freshness": "25/25",
+        "a_freshness": "23/25",
+        "goalies": {
+          "home_name": "Роман Вилл",
+          "home_sv": "91.9%",
+          "home_b2b": false,
+          "away_name": "Основной вратарь (подтверждён)",
+          "away_sv": "91.0%",
+          "away_b2b": false
+        },
+        "special_teams": {
+          "home_pp": "24.2%",
+          "away_pp": "22.7%",
+          "home_pk": "85.5%",
+          "away_pk": "83.2%"
+        }
+      },
+      "h_inj": [],
+      "a_inj": [],
+      "h_tot": 75,
+      "a_tot": 25,
+      "diff": 31,
+      "raw_diff": 31,
+      "frozen_at_msk": "30.12.2026 19:16",
+      "real_score": "5 : 4",
+      "status": "win",
+      "tot_status": "neutral"
+    },
     {
       "id": "khl_fs_khl_3012_ДинамоМн_Лада",
       "league": "KHL",
@@ -7829,7 +7922,7 @@
         "w": 14,
         "l": 18,
         "gf": 93,
-        "ga": 77,
+        "ga": 78,
         "pts": 52,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/cz/sparta-praga.png?v=3"
       },
@@ -7878,7 +7971,7 @@
         "gp": 32,
         "w": 12,
         "l": 20,
-        "gf": 81,
+        "gf": 82,
         "ga": 79,
         "pts": 45,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/cz/mauntfild-gradets-kralove.png?v=3"
@@ -7914,24 +8007,24 @@
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/cz/litvinov.png?v=3"
       },
       {
+        "team": "Витковице",
+        "gp": 33,
+        "w": 7,
+        "l": 26,
+        "gf": 75,
+        "ga": 99,
+        "pts": 34,
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/cz/vitkovitse.png?v=3"
+      },
+      {
         "team": "Оломоуц",
         "gp": 32,
         "w": 7,
         "l": 25,
         "gf": 72,
-        "ga": 98,
+        "ga": 99,
         "pts": 34,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/cz/olomouts.png?v=3"
-      },
-      {
-        "team": "Витковице",
-        "gp": 33,
-        "w": 7,
-        "l": 26,
-        "gf": 74,
-        "ga": 99,
-        "pts": 33,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/cz/vitkovitse.png?v=3"
       }
     ],
     "SHL": [
@@ -7966,6 +8059,16 @@
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/shl/frelunda.png?v=3"
       },
       {
+        "team": "Брюнес",
+        "gp": 27,
+        "w": 14,
+        "l": 13,
+        "gf": 86,
+        "ga": 61,
+        "pts": 47,
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/shl/bryunes.png?v=3"
+      },
+      {
         "team": "Эребру",
         "gp": 27,
         "w": 13,
@@ -7974,16 +8077,6 @@
         "ga": 74,
         "pts": 46,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/shl/erebru.png?v=3"
-      },
-      {
-        "team": "Брюнес",
-        "gp": 27,
-        "w": 13,
-        "l": 14,
-        "gf": 85,
-        "ga": 61,
-        "pts": 45,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/shl/bryunes.png?v=3"
       },
       {
         "team": "Мальмё",
@@ -8021,8 +8114,8 @@
         "w": 9,
         "l": 18,
         "gf": 58,
-        "ga": 72,
-        "pts": 37,
+        "ga": 73,
+        "pts": 36,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/shl/yurgorden.png?v=3"
       },
       {
@@ -8387,7 +8480,7 @@
         "w": 20,
         "l": 17,
         "gf": 139,
-        "ga": 102,
+        "ga": 104,
         "pts": 68,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/icehl/olimpiya-lyublyana.png?v=3"
       },
@@ -8404,11 +8497,11 @@
       {
         "team": "Грац 99ерс",
         "gp": 35,
-        "w": 16,
-        "l": 19,
-        "gf": 110,
+        "w": 17,
+        "l": 18,
+        "gf": 111,
         "ga": 90,
-        "pts": 66,
+        "pts": 68,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/icehl/grats-99ers.png?v=3"
       },
       {
@@ -8426,7 +8519,7 @@
         "gp": 35,
         "w": 15,
         "l": 20,
-        "gf": 105,
+        "gf": 106,
         "ga": 106,
         "pts": 53,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/icehl/red-bull-zaltsburg.png?v=3"
@@ -8437,8 +8530,8 @@
         "w": 13,
         "l": 21,
         "gf": 127,
-        "ga": 125,
-        "pts": 49,
+        "ga": 126,
+        "pts": 48,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/icehl/ferentsvarosh.png?v=3"
       },
       {
@@ -8476,7 +8569,7 @@
         "gp": 35,
         "w": 9,
         "l": 26,
-        "gf": 95,
+        "gf": 97,
         "ga": 130,
         "pts": 39,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/icehl/fekhervar-av19.png?v=3"
@@ -8487,7 +8580,7 @@
         "w": 7,
         "l": 28,
         "gf": 75,
-        "ga": 117,
+        "ga": 118,
         "pts": 31,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/icehl/insbruk.png?v=3"
       },
