@@ -1,5 +1,5 @@
 {
-  "updated_msk": "30.12.2026 11:01",
+  "updated_msk": "30.12.2026 11:16",
   "weights": {
     "fav_threshold": 18,
     "home_base": 22,
@@ -26,8 +26,8 @@
       "time_msk": "30.12 12:00 МСК",
       "venue": "Платинум Арена (Хабаровск)",
       "preliminary": false,
-      "confirmed": false,
-      "lineups_confirmed": false,
+      "confirmed": true,
+      "lineups_confirmed": true,
       "is_fav": false,
       "verdict": "📊 Небольшое преимущество (КХЛ (Россия)): Амур (+12 б.) • ⚡ Амур: Стена в обороне (L5: 1.4 ш/и), Слабый домашний лёд | ХК Сочи: Затяжной выезд (5-я игра в гостях), Дальний перелёт (7 ч. пояса)",
       "tot_text": "Расчет xG-тотала: 4.39 → ❄️ Закрытый хоккей",
