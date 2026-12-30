@@ -1,5 +1,5 @@
 {
-  "updated_msk": "30.12.2026 22:31",
+  "updated_msk": "30.12.2026 22:42",
   "weights": {
     "fav_threshold": 18,
     "home_base": 22,
@@ -10,11 +10,11 @@
     "tot_mult": 0.91,
     "tot_over_thr": 5.85,
     "tot_under_thr": 5.35,
-    "trained_on": 41,
-    "win_rate": 73.2,
+    "trained_on": 42,
+    "win_rate": 73.8,
     "tot_trained_on": 31,
     "tot_win_rate": 51.6,
-    "last_note": "v4.0 Pro • Исходы: 73.2% (41 игр) | Тоталы: 51.6% (31 игр) • веса сбалансированы"
+    "last_note": "v4.0 Pro • Исходы: 73.8% (42 игр) | Тоталы: 51.6% (31 игр) • веса сбалансированы"
   },
   "matches": [
     {
@@ -1756,6 +1756,99 @@
     }
   ],
   "archive": [
+    {
+      "id": "icehl_fs_icehl_3012_Ференцварош_Грац99ерс",
+      "league": "ICEHL",
+      "league_label": "ICEHL (Австрия)",
+      "start_ts": 1798651800,
+      "date_msk": "30.12",
+      "time_msk": "30.12 20:30 МСК",
+      "venue": "Домашняя арена (Ференцварош)",
+      "preliminary": false,
+      "confirmed": true,
+      "lineups_confirmed": true,
+      "is_fav": true,
+      "verdict": "✅ Составы подтверждены • 🔥 Явный фаворит (ICEHL (Австрия)) [HIGH CONFIDENCE]: Грац 99ерс (перевес +21 б.) • ⚡ Ференцварош: Плотный график: 3-я игра за 4 ночи, Спад вратаря/обороны (L5: 4.4 ш/и), Давление в атаке (70% игр 3+ гола), Домашняя крепость (75%), Высокая доля ОТ/буллитов, Широкая площадка (30 м), Уязвимая вратарская линия | Грац 99ерс: Плотный график: 3-я игра за 4 ночи, Опасны на выезде (85%), Высокая доля ОТ/буллитов",
+      "tot_text": "Расчет xG-тотала: 6.55 → 🔥 Высокая результативность",
+      "exp_score": "3.0 : 3.5",
+      "exp_tot": 6.55,
+      "poisson": {
+        "p1_reg": 40.0,
+        "px_reg": 16.1,
+        "p2_reg": 43.8,
+        "p1_ot": 48.3,
+        "p2_ot": 51.7,
+        "over_45": 78.2,
+        "over_50": 74.5,
+        "over_55": 63.8,
+        "over_60": 57.1,
+        "exp_total": 6.55
+      },
+      "log_text": "(21/25) | (23/25)",
+      "home": {
+        "abbr": "ФЕР",
+        "name": "Ференцварош",
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/icehl/ferentsvarosh.png?v=3",
+        "points": 48,
+        "streak": "Серия: 4 поражения",
+        "gf_pg": 4.01,
+        "ga_pg": 3.73,
+        "xg": 41.6,
+        "corsi": 42.6,
+        "pp": 21.2,
+        "l10_w": 4
+      },
+      "away": {
+        "abbr": "ГРА",
+        "name": "Грац 99ерс",
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/icehl/grats-99ers.png?v=3",
+        "points": 65,
+        "streak": "Серия: 1 победа",
+        "gf_pg": 3.07,
+        "ga_pg": 2.56,
+        "xg": 58.4,
+        "corsi": 57.4,
+        "pp": 22.7,
+        "l10_w": 6
+      },
+      "vip_report": {
+        "fav_team": "Грац 99ерс",
+        "edge_pts": 21,
+        "conf_tier": "HIGH",
+        "exact_xg": "3.29 : 3.4",
+        "pace_desc": "Ожидается открытый атакующий хоккей с обилием бросков (расчётный тотал 6.55 шайбы).",
+        "h_story": "Ференцварош: плотный график (накопленная усталость защиты); уверенно выступает на своём льду (75% побед); часто доводит матчи до овертайма и буллитов; широкая европейская площадка (30 м — ниже темп и меньше бросков с пятака); уязвимая вратарская линия.",
+        "a_story": "Грац 99ерс: плотный график (накопленная усталость защиты); одна из лучших команд лиги по игре в гостях (85% побед); часто доводит матчи до овертайма и буллитов.",
+        "h_split": "Дома: 5.75 забивает / 3.25 пропускает",
+        "a_split": "В гостях: 3.43 забивает / 2.14 пропускает",
+        "h_freshness": "21/25",
+        "a_freshness": "23/25",
+        "goalies": {
+          "home_name": "Основной вратарь (подтверждён)",
+          "home_sv": "89.9%",
+          "home_b2b": false,
+          "away_name": "Основной вратарь (подтверждён)",
+          "away_sv": "91.5%",
+          "away_b2b": false
+        },
+        "special_teams": {
+          "home_pp": "21.2%",
+          "away_pp": "22.7%",
+          "home_pk": "80.6%",
+          "away_pk": "84.3%"
+        }
+      },
+      "h_inj": [],
+      "a_inj": [],
+      "h_tot": 29,
+      "a_tot": 71,
+      "diff": -21,
+      "raw_diff": -21,
+      "frozen_at_msk": "30.12.2026 19:56",
+      "real_score": "1 : 2",
+      "status": "win",
+      "tot_status": "loss"
+    },
     {
       "id": "cz_fs_cz_3012_Пардубице_Ческе-Будеёвице",
       "league": "CZ",
@@ -8083,7 +8176,7 @@
         "gp": 27,
         "w": 10,
         "l": 17,
-        "gf": 72,
+        "gf": 74,
         "ga": 60,
         "pts": 44,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/shl/malme.png?v=3"
@@ -8124,7 +8217,7 @@
         "w": 9,
         "l": 18,
         "gf": 65,
-        "ga": 75,
+        "ga": 77,
         "pts": 34,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/shl/vekshe.png?v=3"
       },
@@ -8469,10 +8562,20 @@
         "gp": 35,
         "w": 20,
         "l": 15,
-        "gf": 112,
+        "gf": 113,
         "ga": 81,
-        "pts": 70,
+        "pts": 71,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/icehl/pustertal.png?v=3"
+      },
+      {
+        "team": "Блэк Уингз Линц",
+        "gp": 35,
+        "w": 17,
+        "l": 18,
+        "gf": 130,
+        "ga": 100,
+        "pts": 69,
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/icehl/blek-uingz-lints.png?v=3"
       },
       {
         "team": "Олимпия Любляна",
@@ -8483,16 +8586,6 @@
         "ga": 104,
         "pts": 68,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/icehl/olimpiya-lyublyana.png?v=3"
-      },
-      {
-        "team": "Блэк Уингз Линц",
-        "gp": 35,
-        "w": 17,
-        "l": 18,
-        "gf": 129,
-        "ga": 100,
-        "pts": 68,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/icehl/blek-uingz-lints.png?v=3"
       },
       {
         "team": "Грац 99ерс",
@@ -8547,11 +8640,11 @@
       {
         "team": "Филлах",
         "gp": 34,
-        "w": 11,
-        "l": 23,
+        "w": 10,
+        "l": 24,
         "gf": 100,
-        "ga": 123,
-        "pts": 43,
+        "ga": 124,
+        "pts": 41,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/icehl/fillakh.png?v=3"
       },
       {
@@ -8587,10 +8680,10 @@
       {
         "team": "Форарльберг",
         "gp": 36,
-        "w": 5,
-        "l": 31,
+        "w": 4,
+        "l": 32,
         "gf": 87,
-        "ga": 150,
+        "ga": 151,
         "pts": 27,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/icehl/forarlberg.png?v=3"
       }
