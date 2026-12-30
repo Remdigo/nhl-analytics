@@ -1,5 +1,5 @@
 {
-  "updated_msk": "30.12.2026 04:53",
+  "updated_msk": "30.12.2026 05:01",
   "weights": {
     "fav_threshold": 18,
     "home_base": 22,
@@ -1583,8 +1583,8 @@
       "time_msk": "30.12 05:40 МСК",
       "venue": "Climate Pledge Arena",
       "preliminary": false,
-      "confirmed": false,
-      "lineups_confirmed": false,
+      "confirmed": true,
+      "lineups_confirmed": true,
       "is_fav": false,
       "verdict": "⚖️ Равные шансы команд",
       "tot_text": "Расчет xG-тотала: 6.17 → 🔥 Высокая результативность (ТБ 5.5)",
