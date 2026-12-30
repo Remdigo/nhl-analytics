@@ -1,5 +1,5 @@
 {
-  "updated_msk": "30.12.2026 23:01",
+  "updated_msk": "30.12.2026 23:16",
   "weights": {
     "fav_threshold": 18,
     "home_base": 22,
@@ -10,11 +10,11 @@
     "tot_mult": 0.91,
     "tot_over_thr": 5.85,
     "tot_under_thr": 5.35,
-    "trained_on": 43,
-    "win_rate": 74.4,
-    "tot_trained_on": 32,
-    "tot_win_rate": 50.0,
-    "last_note": "v4.0 Pro • Исходы: 74.4% (43 игр) | Тоталы: 50.0% (32 игр) • веса сбалансированы"
+    "trained_on": 44,
+    "win_rate": 72.7,
+    "tot_trained_on": 33,
+    "tot_win_rate": 48.5,
+    "last_note": "v4.0 Pro • Исходы: 72.7% (44 игр) | Тоталы: 48.5% (33 игр) • веса сбалансированы"
   },
   "matches": [
     {
@@ -113,8 +113,8 @@
       "time_msk": "31.12 00:00 МСК",
       "venue": "UBS Arena",
       "preliminary": false,
-      "confirmed": false,
-      "lineups_confirmed": false,
+      "confirmed": true,
+      "lineups_confirmed": true,
       "is_fav": false,
       "verdict": "⚖️ Равные шансы команд • ⚡ HDCF%: 46.3% vs 59.5%",
       "tot_text": "Расчет xG-тотала: 5.25 → ❄️ Закрытый хоккей (ТМ 5.5)",
@@ -8323,7 +8323,7 @@
         "gp": 27,
         "w": 18,
         "l": 9,
-        "gf": 98,
+        "gf": 99,
         "ga": 47,
         "pts": 64,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/shl/ferestad.png?v=3"
@@ -8383,7 +8383,7 @@
         "gp": 27,
         "w": 12,
         "l": 15,
-        "gf": 70,
+        "gf": 71,
         "ga": 68,
         "pts": 43,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/shl/luleo.png?v=3"
@@ -8424,7 +8424,7 @@
         "w": 8,
         "l": 19,
         "gf": 63,
-        "ga": 75,
+        "ga": 76,
         "pts": 32,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/shl/timro.png?v=3"
       },
@@ -8454,7 +8454,7 @@
         "w": 6,
         "l": 21,
         "gf": 55,
-        "ga": 92,
+        "ga": 93,
         "pts": 24,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/shl/lincheping.png?v=3"
       }
@@ -8750,7 +8750,7 @@
         "w": 22,
         "l": 13,
         "gf": 138,
-        "ga": 95,
+        "ga": 96,
         "pts": 76,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/icehl/boltsano.png?v=3"
       },
@@ -8760,7 +8760,7 @@
         "w": 20,
         "l": 15,
         "gf": 113,
-        "ga": 82,
+        "ga": 83,
         "pts": 70,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/icehl/pustertal.png?v=3"
       },
@@ -8779,7 +8779,7 @@
         "gp": 37,
         "w": 20,
         "l": 17,
-        "gf": 139,
+        "gf": 140,
         "ga": 104,
         "pts": 68,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/icehl/olimpiya-lyublyana.png?v=3"
@@ -8809,7 +8809,7 @@
         "gp": 35,
         "w": 15,
         "l": 20,
-        "gf": 107,
+        "gf": 108,
         "ga": 106,
         "pts": 53,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/icehl/red-bull-zaltsburg.png?v=3"
@@ -8849,7 +8849,7 @@
         "gp": 35,
         "w": 9,
         "l": 26,
-        "gf": 98,
+        "gf": 99,
         "ga": 124,
         "pts": 39,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/icehl/milan.png?v=3"
@@ -8860,7 +8860,7 @@
         "w": 9,
         "l": 26,
         "gf": 97,
-        "ga": 130,
+        "ga": 131,
         "pts": 39,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/icehl/fekhervar-av19.png?v=3"
       },
@@ -8870,7 +8870,7 @@
         "w": 7,
         "l": 28,
         "gf": 75,
-        "ga": 119,
+        "ga": 120,
         "pts": 31,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/icehl/insbruk.png?v=3"
       },
@@ -8879,7 +8879,7 @@
         "gp": 36,
         "w": 5,
         "l": 31,
-        "gf": 88,
+        "gf": 89,
         "ga": 151,
         "pts": 27,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/icehl/forarlberg.png?v=3"
