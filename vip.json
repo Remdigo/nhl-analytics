@@ -1,5 +1,5 @@
 {
-  "updated_msk": "30.12.2026 12:05",
+  "updated_msk": "30.12.2026 12:16",
   "matches": [
     {
       "id": "khl_fs_khl_3012_Адмирал_Сибирь",
@@ -34,7 +34,7 @@
         "abbr": "АДМ",
         "name": "Адмирал",
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/khl/admiral.png",
-        "points": 6,
+        "points": 34,
         "streak": "Серия: 1 победа",
         "gf_pg": 1.48,
         "ga_pg": 2.42,
@@ -47,7 +47,7 @@
         "abbr": "СИБ",
         "name": "Сибирь",
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/khl/sibir.png",
-        "points": 12,
+        "points": 36,
         "streak": "Серия: 4 победы",
         "gf_pg": 2.21,
         "ga_pg": 1.65,
