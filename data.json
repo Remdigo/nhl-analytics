@@ -1,5 +1,5 @@
 {
-  "updated_msk": "31.12.2026 02:16",
+  "updated_msk": "31.12.2026 02:31",
   "weights": {
     "fav_threshold": 18,
     "home_base": 22,
@@ -575,8 +575,8 @@
       "time_msk": "31.12 03:05 МСК",
       "venue": "Домашняя арена (Спрингфилд Тандербёрдс)",
       "preliminary": false,
-      "confirmed": false,
-      "lineups_confirmed": false,
+      "confirmed": true,
+      "lineups_confirmed": true,
       "is_fav": false,
       "verdict": "📊 Небольшое преимущество (AHL (США/Канада)): Спрингфилд Тандербёрдс (+11 б.) • ⚡ Спрингфилд Тандербёрдс: Давление в атаке (80% игр 3+ гола), Слабый домашний лёд, Пик формы (SoS)",
       "tot_text": "Расчет xG-тотала: 5.79 → 🔥 Высокая результативность",
