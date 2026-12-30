@@ -1,5 +1,5 @@
 {
-  "updated_msk": "30.12.2026 19:31",
+  "updated_msk": "30.12.2026 19:37",
   "weights": {
     "fav_threshold": 18,
     "home_base": 22,
@@ -8430,7 +8430,7 @@
         "l": 11,
         "gf": 113,
         "ga": 83,
-        "pts": 50,
+        "pts": 75,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/liiga/lukko.png?v=3"
       },
       {
@@ -8440,7 +8440,7 @@
         "l": 12,
         "gf": 98,
         "ga": 73,
-        "pts": 46,
+        "pts": 69,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/liiga/ilves.png?v=3"
       },
       {
@@ -8450,7 +8450,7 @@
         "l": 11,
         "gf": 111,
         "ga": 77,
-        "pts": 44,
+        "pts": 66,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/liiga/saypa.png?v=3"
       },
       {
@@ -8460,7 +8460,7 @@
         "l": 12,
         "gf": 105,
         "ga": 81,
-        "pts": 44,
+        "pts": 66,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/liiga/yup.png?v=3"
       },
       {
@@ -8470,7 +8470,7 @@
         "l": 15,
         "gf": 99,
         "ga": 89,
-        "pts": 44,
+        "pts": 66,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/liiga/yukurit.png?v=3"
       },
       {
@@ -8480,7 +8480,7 @@
         "l": 16,
         "gf": 102,
         "ga": 103,
-        "pts": 40,
+        "pts": 60,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/liiga/tps.png?v=3"
       },
       {
@@ -8490,7 +8490,7 @@
         "l": 17,
         "gf": 102,
         "ga": 95,
-        "pts": 36,
+        "pts": 54,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/liiga/ifk-helsinki.png?v=3"
       },
       {
@@ -8500,7 +8500,7 @@
         "l": 19,
         "gf": 97,
         "ga": 110,
-        "pts": 36,
+        "pts": 54,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/liiga/kyarpyat.png?v=3"
       },
       {
@@ -8510,7 +8510,7 @@
         "l": 21,
         "gf": 109,
         "ga": 102,
-        "pts": 34,
+        "pts": 51,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/liiga/kiekko-espoo.png?v=3"
       },
       {
@@ -8520,7 +8520,7 @@
         "l": 18,
         "gf": 92,
         "ga": 87,
-        "pts": 34,
+        "pts": 51,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/liiga/tappara.png?v=3"
       },
       {
@@ -8530,7 +8530,7 @@
         "l": 19,
         "gf": 83,
         "ga": 95,
-        "pts": 34,
+        "pts": 51,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/liiga/hameenlinna.png?v=3"
       },
       {
@@ -8540,7 +8540,7 @@
         "l": 20,
         "gf": 94,
         "ga": 89,
-        "pts": 32,
+        "pts": 48,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/liiga/pelikans.png?v=3"
       },
       {
@@ -8550,7 +8550,7 @@
         "l": 21,
         "gf": 86,
         "ga": 102,
-        "pts": 32,
+        "pts": 48,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/liiga/essyat.png?v=3"
       },
       {
@@ -8560,7 +8560,7 @@
         "l": 22,
         "gf": 92,
         "ga": 103,
-        "pts": 30,
+        "pts": 45,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/liiga/kalpa.png?v=3"
       },
       {
@@ -8570,7 +8570,7 @@
         "l": 19,
         "gf": 71,
         "ga": 91,
-        "pts": 30,
+        "pts": 45,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/liiga/vaasan-sport.png?v=3"
       },
       {
@@ -8580,7 +8580,7 @@
         "l": 23,
         "gf": 94,
         "ga": 113,
-        "pts": 26,
+        "pts": 39,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/liiga/yokerit.png?v=3"
       },
       {
@@ -8590,7 +8590,7 @@
         "l": 28,
         "gf": 80,
         "ga": 135,
-        "pts": 16,
+        "pts": 24,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/liiga/kookoo.png?v=3"
       }
     ],
@@ -8764,7 +8764,7 @@
         "l": 5,
         "gf": 59,
         "ga": 37,
-        "pts": 26,
+        "pts": 39,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/cz/pardubitse.png?v=3"
       },
       {
@@ -8774,7 +8774,7 @@
         "l": 5,
         "gf": 50,
         "ga": 38,
-        "pts": 26,
+        "pts": 39,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/cz/plzen.png?v=3"
       },
       {
@@ -8784,7 +8784,7 @@
         "l": 6,
         "gf": 63,
         "ga": 40,
-        "pts": 24,
+        "pts": 36,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/cz/bili-tigrzhi-liberets.png?v=3"
       },
       {
@@ -8794,7 +8794,7 @@
         "l": 7,
         "gf": 51,
         "ga": 42,
-        "pts": 20,
+        "pts": 30,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/cz/sparta-praga.png?v=3"
       },
       {
@@ -8804,7 +8804,7 @@
         "l": 8,
         "gf": 54,
         "ga": 52,
-        "pts": 20,
+        "pts": 30,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/cz/otselarzhi-trshinets.png?v=3"
       },
       {
@@ -8814,7 +8814,7 @@
         "l": 8,
         "gf": 47,
         "ga": 49,
-        "pts": 20,
+        "pts": 30,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/cz/cheske-budeevitse.png?v=3"
       },
       {
@@ -8824,7 +8824,7 @@
         "l": 8,
         "gf": 42,
         "ga": 44,
-        "pts": 18,
+        "pts": 27,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/cz/kometa-brno.png?v=3"
       },
       {
@@ -8834,7 +8834,7 @@
         "l": 10,
         "gf": 42,
         "ga": 39,
-        "pts": 16,
+        "pts": 24,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/cz/mauntfild-gradets-kralove.png?v=3"
       },
       {
@@ -8844,7 +8844,7 @@
         "l": 10,
         "gf": 45,
         "ga": 58,
-        "pts": 16,
+        "pts": 24,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/cz/kladno.png?v=3"
       },
       {
@@ -8854,7 +8854,7 @@
         "l": 11,
         "gf": 40,
         "ga": 43,
-        "pts": 14,
+        "pts": 21,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/cz/karlovy-vary.png?v=3"
       },
       {
@@ -8864,7 +8864,7 @@
         "l": 12,
         "gf": 40,
         "ga": 53,
-        "pts": 14,
+        "pts": 21,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/cz/vitkovitse.png?v=3"
       },
       {
@@ -8874,7 +8874,7 @@
         "l": 11,
         "gf": 47,
         "ga": 48,
-        "pts": 12,
+        "pts": 18,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/cz/olomouts.png?v=3"
       },
       {
@@ -8884,7 +8884,7 @@
         "l": 12,
         "gf": 37,
         "ga": 48,
-        "pts": 12,
+        "pts": 18,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/cz/mlada-boleslav.png?v=3"
       },
       {
@@ -8894,7 +8894,7 @@
         "l": 12,
         "gf": 33,
         "ga": 59,
-        "pts": 12,
+        "pts": 18,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/cz/litvinov.png?v=3"
       }
     ],
