@@ -1,5 +1,5 @@
 {
-  "updated_msk": "30.12.2026 20:20",
+  "updated_msk": "30.12.2026 20:31",
   "weights": {
     "fav_threshold": 18,
     "home_base": 22,
@@ -649,12 +649,12 @@
       "time_msk": "30.12 21:15 МСК",
       "venue": "Домашняя арена (Олимпия Любляна)",
       "preliminary": false,
-      "confirmed": false,
-      "lineups_confirmed": false,
+      "confirmed": true,
+      "lineups_confirmed": true,
       "is_fav": true,
-      "verdict": "⏳ Ожидается подтверждение составов • 🔥 Явный фаворит (ICEHL (Австрия)) [HIGH CONFIDENCE]: Олимпия Любляна (перевес +38 б.) • ⚡ Олимпия Любляна: Плотный график: 3-я игра за 4 ночи, Высокая доля ОТ/буллитов, Широкая площадка (30 м) | Фехервар АВ19: Плотный график: 3-я игра за 4 ночи, Нагрузка ОТ/Б (2 из 4 игр), Гостевой кризис, Высокая доля ОТ/буллитов, Уязвимая вратарская линия",
-      "tot_text": "Расчет xG-тотала: 6.6 → 🔥 Высокая результативность",
-      "exp_score": "3.6 : 3.0",
+      "verdict": "🔒 Закрытый аналитический разбор ICEHL (Австрия) (доступно после оплаты)",
+      "tot_text": "🔒 Расчет тотала скрыт",
+      "exp_score": "🔒 : 🔒",
       "exp_tot": 6.6,
       "poisson": {
         "p1_reg": 54.4,
@@ -724,8 +724,8 @@
       },
       "h_inj": [],
       "a_inj": [],
-      "h_tot": 75,
-      "a_tot": 25,
+      "h_tot": 0,
+      "a_tot": 0,
       "diff": 38,
       "raw_diff": 38
     },
@@ -738,12 +738,12 @@
       "time_msk": "30.12 21:15 МСК",
       "venue": "Домашняя арена (Ред Булл Зальцбург)",
       "preliminary": false,
-      "confirmed": false,
-      "lineups_confirmed": false,
+      "confirmed": true,
+      "lineups_confirmed": true,
       "is_fav": true,
-      "verdict": "⏳ Ожидается подтверждение составов • 🔥 Явный фаворит (ICEHL (Австрия)) [HIGH CONFIDENCE]: Ред Булл Зальцбург (перевес +21 б.) • ⚡ Ред Булл Зальцбург: Плотный график: 3-я игра за 4 ночи, Спад вратаря/обороны (L5: 3.6 ш/и), Высокая доля ОТ/буллитов, Широкая площадка (30 м) | Инсбрук: Плотный график: 3-я игра за 4 ночи, Гостевой кризис, Высокая доля ОТ/буллитов, Уязвимая вратарская линия",
-      "tot_text": "Расчет xG-тотала: 5.78 → 🔥 Высокая результативность",
-      "exp_score": "3.1 : 2.7",
+      "verdict": "🔒 Закрытый аналитический разбор ICEHL (Австрия) (доступно после оплаты)",
+      "tot_text": "🔒 Расчет тотала скрыт",
+      "exp_score": "🔒 : 🔒",
       "exp_tot": 5.78,
       "poisson": {
         "p1_reg": 49.5,
@@ -813,8 +813,8 @@
       },
       "h_inj": [],
       "a_inj": [],
-      "h_tot": 71,
-      "a_tot": 29,
+      "h_tot": 0,
+      "a_tot": 0,
       "diff": 21,
       "raw_diff": 21
     },
@@ -827,12 +827,12 @@
       "time_msk": "30.12 21:15 МСК",
       "venue": "Домашняя арена (Вена Кэпиталз)",
       "preliminary": false,
-      "confirmed": false,
-      "lineups_confirmed": false,
+      "confirmed": true,
+      "lineups_confirmed": true,
       "is_fav": true,
-      "verdict": "⏳ Ожидается подтверждение составов • 🔥 Явный фаворит (ICEHL (Австрия)) [HIGH CONFIDENCE]: Клагенфурт (перевес +23 б.) • ⚡ Вена Кэпиталз: Плотный график: 3-я игра за 4 ночи, Высокая доля ОТ/буллитов, Широкая площадка (30 м) | Клагенфурт: Опасны на выезде (66%), Неудобный соперник (H2H 2:0), Высокая доля ОТ/буллитов",
-      "tot_text": "Расчет xG-тотала: 5.28 → ⚖️ Пограничный баланс",
-      "exp_score": "2.4 : 2.9",
+      "verdict": "🔒 Закрытый аналитический разбор ICEHL (Австрия) (доступно после оплаты)",
+      "tot_text": "🔒 Расчет тотала скрыт",
+      "exp_score": "🔒 : 🔒",
       "exp_tot": 5.28,
       "poisson": {
         "p1_reg": 37.6,
@@ -902,8 +902,8 @@
       },
       "h_inj": [],
       "a_inj": [],
-      "h_tot": 27,
-      "a_tot": 73,
+      "h_tot": 0,
+      "a_tot": 0,
       "diff": -23,
       "raw_diff": -23
     },
@@ -7627,7 +7627,7 @@
         "gp": 37,
         "w": 22,
         "l": 15,
-        "gf": 114,
+        "gf": 115,
         "ga": 83,
         "pts": 75,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/liiga/lukko.png?v=3"
@@ -7648,7 +7648,7 @@
         "w": 17,
         "l": 17,
         "gf": 111,
-        "ga": 78,
+        "ga": 79,
         "pts": 63,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/liiga/saypa.png?v=3"
       },
@@ -7727,7 +7727,7 @@
         "gp": 37,
         "w": 10,
         "l": 27,
-        "gf": 95,
+        "gf": 96,
         "ga": 113,
         "pts": 44,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/liiga/yokerit.png?v=3"
@@ -7748,7 +7748,7 @@
         "w": 5,
         "l": 32,
         "gf": 80,
-        "ga": 136,
+        "ga": 137,
         "pts": 26,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/liiga/kookoo.png?v=3"
       }
@@ -7797,11 +7797,11 @@
       {
         "team": "Северсталь",
         "gp": 42,
-        "w": 18,
-        "l": 24,
-        "gf": 105,
+        "w": 19,
+        "l": 23,
+        "gf": 106,
         "ga": 97,
-        "pts": 51,
+        "pts": 52,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/khl/severstal.png?v=3"
       },
       {
@@ -7813,16 +7813,6 @@
         "ga": 97,
         "pts": 50,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/khl/traktor.png?v=3"
-      },
-      {
-        "team": "Торпедо",
-        "gp": 40,
-        "w": 20,
-        "l": 20,
-        "gf": 104,
-        "ga": 89,
-        "pts": 50,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/khl/torpedo.png?v=3"
       },
       {
         "team": "Динамо М",
@@ -7843,6 +7833,16 @@
         "ga": 89,
         "pts": 49,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/khl/spartak.png?v=3"
+      },
+      {
+        "team": "Торпедо",
+        "gp": 40,
+        "w": 20,
+        "l": 20,
+        "gf": 104,
+        "ga": 90,
+        "pts": 49,
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/khl/torpedo.png?v=3"
       },
       {
         "team": "Динамо Мн",
@@ -7982,7 +7982,7 @@
         "w": 21,
         "l": 11,
         "gf": 115,
-        "ga": 73,
+        "ga": 74,
         "pts": 71,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/cz/pardubitse.png?v=3"
       },
@@ -8011,7 +8011,7 @@
         "gp": 32,
         "w": 16,
         "l": 16,
-        "gf": 85,
+        "gf": 86,
         "ga": 88,
         "pts": 52,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/cz/cheske-budeevitse.png?v=3"
@@ -8027,24 +8027,34 @@
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/cz/plzen.png?v=3"
       },
       {
-        "team": "Спарта Прага",
-        "gp": 32,
-        "w": 13,
-        "l": 19,
-        "gf": 88,
-        "ga": 76,
-        "pts": 50,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/cz/sparta-praga.png?v=3"
-      },
-      {
         "team": "Карловы Вары",
         "gp": 32,
         "w": 15,
         "l": 17,
         "gf": 77,
-        "ga": 66,
+        "ga": 67,
         "pts": 50,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/cz/karlovy-vary.png?v=3"
+      },
+      {
+        "team": "Спарта Прага",
+        "gp": 32,
+        "w": 13,
+        "l": 19,
+        "gf": 88,
+        "ga": 77,
+        "pts": 49,
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/cz/sparta-praga.png?v=3"
+      },
+      {
+        "team": "Маунтфилд Градец-Кралове",
+        "gp": 32,
+        "w": 13,
+        "l": 19,
+        "gf": 81,
+        "ga": 74,
+        "pts": 48,
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/cz/mauntfild-gradets-kralove.png?v=3"
       },
       {
         "team": "Кладно",
@@ -8057,21 +8067,11 @@
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/cz/kladno.png?v=3"
       },
       {
-        "team": "Маунтфилд Градец-Кралове",
-        "gp": 32,
-        "w": 12,
-        "l": 20,
-        "gf": 80,
-        "ga": 74,
-        "pts": 46,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/cz/mauntfild-gradets-kralove.png?v=3"
-      },
-      {
         "team": "Комета Брно",
         "gp": 31,
         "w": 9,
         "l": 22,
-        "gf": 75,
+        "gf": 76,
         "ga": 83,
         "pts": 42,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/cz/kometa-brno.png?v=3"
@@ -8085,6 +8085,16 @@
         "ga": 94,
         "pts": 37,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/cz/mlada-boleslav.png?v=3"
+      },
+      {
+        "team": "Витковице",
+        "gp": 33,
+        "w": 8,
+        "l": 25,
+        "gf": 74,
+        "ga": 98,
+        "pts": 35,
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/cz/vitkovitse.png?v=3"
       },
       {
         "team": "Литвинов",
@@ -8102,19 +8112,9 @@
         "w": 7,
         "l": 25,
         "gf": 71,
-        "ga": 97,
-        "pts": 34,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/cz/olomouts.png?v=3"
-      },
-      {
-        "team": "Витковице",
-        "gp": 33,
-        "w": 7,
-        "l": 26,
-        "gf": 73,
         "ga": 98,
         "pts": 33,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/cz/vitkovitse.png?v=3"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/cz/olomouts.png?v=3"
       }
     ],
     "SHL": [
@@ -8586,12 +8586,12 @@
       },
       {
         "team": "Грац 99ерс",
-        "gp": 34,
+        "gp": 35,
         "w": 16,
-        "l": 18,
+        "l": 19,
         "gf": 109,
         "ga": 89,
-        "pts": 65,
+        "pts": 66,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/icehl/grats-99ers.png?v=3"
       },
       {
@@ -8616,12 +8616,12 @@
       },
       {
         "team": "Ференцварош",
-        "gp": 33,
+        "gp": 34,
         "w": 13,
-        "l": 20,
+        "l": 21,
         "gf": 126,
         "ga": 124,
-        "pts": 48,
+        "pts": 49,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/icehl/ferentsvarosh.png?v=3"
       },
       {
