@@ -1,5 +1,5 @@
 {
-  "updated_msk": "30.12.2026 14:01",
+  "updated_msk": "30.12.2026 14:07",
   "weights": {
     "fav_threshold": 18,
     "home_base": 22,
@@ -8556,7 +8556,7 @@
         "gf": 115,
         "ga": 83,
         "pts": 44,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/roc.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/rochester-amerikans.png"
       },
       {
         "team": "Тусон Роудраннерс",
@@ -8566,7 +8566,7 @@
         "gf": 102,
         "ga": 73,
         "pts": 42,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/tuc.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/tuson-roudranners.png"
       },
       {
         "team": "Калгари Рэнглерс",
@@ -8576,7 +8576,7 @@
         "gf": 108,
         "ga": 86,
         "pts": 42,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/cgy.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/kalgari-renglers.png"
       },
       {
         "team": "Милуоки Эдмиралс",
@@ -8586,7 +8586,7 @@
         "gf": 92,
         "ga": 71,
         "pts": 42,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/mil.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/miluoki-edmirals.png"
       },
       {
         "team": "Манитоба Мус",
@@ -8596,7 +8596,7 @@
         "gf": 114,
         "ga": 98,
         "pts": 42,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/mb.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/manitoba-mus.png"
       },
       {
         "team": "Хендерсон Силвер Найтс",
@@ -8606,7 +8606,7 @@
         "gf": 80,
         "ga": 62,
         "pts": 38,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/hsk.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/khenderson-silver-nayts.png"
       },
       {
         "team": "Лаваль Рокет",
@@ -8616,7 +8616,7 @@
         "gf": 109,
         "ga": 79,
         "pts": 36,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/lav.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/laval-roket.png"
       },
       {
         "team": "Херши Беарс",
@@ -8626,7 +8626,7 @@
         "gf": 100,
         "ga": 86,
         "pts": 36,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/her.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/khershi-bears.png"
       },
       {
         "team": "Шарлотт Чекерс",
@@ -8636,7 +8636,7 @@
         "gf": 95,
         "ga": 97,
         "pts": 36,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/clt.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/sharlott-chekers.png"
       },
       {
         "team": "Уилкс-Барре/Скрэнтон Пингвинз",
@@ -8666,7 +8666,7 @@
         "gf": 93,
         "ga": 97,
         "pts": 34,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/ont.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/ontario-reyn.png"
       },
       {
         "team": "Торонто Марлис",
@@ -8686,7 +8686,7 @@
         "gf": 98,
         "ga": 88,
         "pts": 32,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/pro.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/providens-bryuinz.png"
       },
       {
         "team": "Коачелла Вэлли Файрбёрдс",
@@ -8696,7 +8696,7 @@
         "gf": 105,
         "ga": 105,
         "pts": 32,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/cv.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/koachella-velli-fayrberds.png"
       },
       {
         "team": "Хартфорд Вулф Пэк",
@@ -8706,7 +8706,7 @@
         "gf": 88,
         "ga": 88,
         "pts": 32,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/hfd.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/khartford-vulf-pek.png"
       },
       {
         "team": "Сан-Хосе Барракуда",
@@ -8716,7 +8716,7 @@
         "gf": 102,
         "ga": 115,
         "pts": 32,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/sj.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/san-khose-barrakuda.png"
       },
       {
         "team": "Сан-Диего Галлз",
@@ -8726,7 +8726,7 @@
         "gf": 101,
         "ga": 95,
         "pts": 30,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/sd.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/san-diego-gallz.png"
       },
       {
         "team": "Абботсфорд Кэнакс",
@@ -8736,7 +8736,7 @@
         "gf": 92,
         "ga": 94,
         "pts": 30,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/abb.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/abbotsford-kenaks.png"
       },
       {
         "team": "Бельвиль Сенаторз",
@@ -8746,7 +8746,7 @@
         "gf": 91,
         "ga": 98,
         "pts": 30,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/bel.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/belvil-senatorz.png"
       },
       {
         "team": "Чикаго Вулвз",
@@ -8756,7 +8756,7 @@
         "gf": 85,
         "ga": 101,
         "pts": 28,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/chi.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/chikago-vulvz.png"
       },
       {
         "team": "Гамильтон Хэммерс",
@@ -8766,7 +8766,7 @@
         "gf": 87,
         "ga": 107,
         "pts": 28,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/hml.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/gamilton-khemmers.png"
       },
       {
         "team": "Спрингфилд Тандербёрдс",
@@ -8796,7 +8796,7 @@
         "gf": 97,
         "ga": 104,
         "pts": 24,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/col.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/kolorado-iglz.png"
       },
       {
         "team": "Сиракьюз Кранч",
@@ -8806,7 +8806,7 @@
         "gf": 82,
         "ga": 90,
         "pts": 24,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/syr.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/sirakyuz-kranch.png"
       },
       {
         "team": "Айова Уайлд",
@@ -8816,7 +8816,7 @@
         "gf": 84,
         "ga": 99,
         "pts": 24,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/ia.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/ayova-uayld.png"
       },
       {
         "team": "Кливленд Монстерз",
@@ -8836,7 +8836,7 @@
         "gf": 79,
         "ga": 113,
         "pts": 20,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/lv.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/likhay-velli-fantoms.png"
       },
       {
         "team": "Техас Старз",
@@ -8846,7 +8846,7 @@
         "gf": 71,
         "ga": 106,
         "pts": 16,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/tex.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/tekhas-starz.png"
       },
       {
         "team": "Бейкерсфилд Кондорс",
