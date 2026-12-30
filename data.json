@@ -1,5 +1,5 @@
 {
-  "updated_msk": "30.12.2026 16:50",
+  "updated_msk": "30.12.2026 16:53",
   "weights": {
     "fav_threshold": 18,
     "home_base": 22,
@@ -49,7 +49,7 @@
       "home": {
         "abbr": "КАР",
         "name": "Карловы Вары",
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/cz/karlovy-vary.png",
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/cz/karlovy-vary.png?v=3",
         "points": 47,
         "streak": "Серия: 1 поражение",
         "gf_pg": 2.62,
@@ -62,7 +62,7 @@
       "away": {
         "abbr": "КОМ",
         "name": "Комета Брно",
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/cz/kometa-brno.png",
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/cz/kometa-brno.png?v=3",
         "points": 42,
         "streak": "Серия: 2 победы",
         "gf_pg": 2.35,
@@ -138,7 +138,7 @@
       "home": {
         "abbr": "ОЦЕ",
         "name": "Оцеларжи Тршинец",
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/cz/otselarzhi-trshinets.png",
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/cz/otselarzhi-trshinets.png?v=3",
         "points": 62,
         "streak": "Серия: 2 поражения",
         "gf_pg": 2.97,
@@ -151,7 +151,7 @@
       "away": {
         "abbr": "КЛА",
         "name": "Кладно",
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/cz/kladno.png",
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/cz/kladno.png?v=3",
         "points": 46,
         "streak": "Серия: 7 поражений",
         "gf_pg": 2.17,
@@ -227,7 +227,7 @@
       "home": {
         "abbr": "JYP",
         "name": "ЮП",
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/liiga/yup.png",
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/liiga/yup.png?v=3",
         "points": 44,
         "streak": "Серия: 3 победы",
         "gf_pg": 2.74,
@@ -240,7 +240,7 @@
       "away": {
         "abbr": "SPO",
         "name": "Ваасан Спорт",
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/liiga/vaasan-sport.png",
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/liiga/vaasan-sport.png?v=3",
         "points": 30,
         "streak": "Серия: 2 победы",
         "gf_pg": 2.21,
@@ -316,7 +316,7 @@
       "home": {
         "abbr": "KOO",
         "name": "КооКоо",
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/liiga/kookoo.png",
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/liiga/kookoo.png?v=3",
         "points": 16,
         "streak": "Серия: 2 поражения",
         "gf_pg": 2.34,
@@ -329,7 +329,7 @@
       "away": {
         "abbr": "JOK",
         "name": "Йокерит",
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/liiga/yokerit.png",
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/liiga/yokerit.png?v=3",
         "points": 26,
         "streak": "Серия: 2 победы",
         "gf_pg": 2.92,
@@ -405,7 +405,7 @@
       "home": {
         "abbr": "KÄR",
         "name": "Кярпят",
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/liiga/kyarpyat.png",
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/liiga/kyarpyat.png?v=3",
         "points": 36,
         "streak": "Серия: 1 победа",
         "gf_pg": 2.52,
@@ -418,7 +418,7 @@
       "away": {
         "abbr": "TAP",
         "name": "Таппара",
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/liiga/tappara.png",
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/liiga/tappara.png?v=3",
         "points": 34,
         "streak": "Серия: 2 победы",
         "gf_pg": 3.14,
@@ -494,7 +494,7 @@
       "home": {
         "abbr": "SAI",
         "name": "СайПа",
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/liiga/saypa.png",
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/liiga/saypa.png?v=3",
         "points": 44,
         "streak": "Серия: 1 победа",
         "gf_pg": 3.57,
@@ -507,7 +507,7 @@
       "away": {
         "abbr": "LUK",
         "name": "Лукко",
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/liiga/lukko.png",
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/liiga/lukko.png?v=3",
         "points": 50,
         "streak": "Серия: 2 поражения",
         "gf_pg": 3.09,
@@ -583,7 +583,7 @@
       "home": {
         "abbr": "TPS",
         "name": "ТПС",
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/liiga/tps.png",
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/liiga/tps.png?v=3",
         "points": 40,
         "streak": "Серия: 2 победы",
         "gf_pg": 2.91,
@@ -596,7 +596,7 @@
       "away": {
         "abbr": "HPK",
         "name": "Хямеэнлинна",
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/liiga/khyameenlinna.png",
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/liiga/hameenlinna.png?v=3",
         "points": 34,
         "streak": "Серия: 4 поражения",
         "gf_pg": 2.38,
@@ -672,7 +672,7 @@
       "home": {
         "abbr": "ДИН",
         "name": "Динамо Мн",
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/khl/dinamo-mn.png",
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/khl/dinamo-mn.png?v=3",
         "points": 47,
         "streak": "Серия: 6 побед",
         "gf_pg": 3.06,
@@ -685,7 +685,7 @@
       "away": {
         "abbr": "ЛАД",
         "name": "Лада",
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/khl/lada.png",
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/khl/lada.png?v=3",
         "points": 21,
         "streak": "Серия: 1 поражение",
         "gf_pg": 1.65,
@@ -761,7 +761,7 @@
       "home": {
         "abbr": "ЛОК",
         "name": "Локомотив",
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/khl/lokomotiv.png",
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/khl/lokomotiv.png?v=3",
         "points": 55,
         "streak": "Серия: 1 победа",
         "gf_pg": 2.16,
@@ -774,7 +774,7 @@
       "away": {
         "abbr": "АК ",
         "name": "Ак Барс",
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/khl/ak-bars.png",
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/khl/ak-bars.png?v=3",
         "points": 43,
         "streak": "Серия: 2 победы",
         "gf_pg": 2.95,
@@ -850,7 +850,7 @@
       "home": {
         "abbr": "ТОР",
         "name": "Торпедо",
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/khl/torpedo.png",
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/khl/torpedo.png?v=3",
         "points": 49,
         "streak": "Серия: 3 поражения",
         "gf_pg": 2.69,
@@ -863,7 +863,7 @@
       "away": {
         "abbr": "СЕВ",
         "name": "Северсталь",
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/khl/severstal.png",
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/khl/severstal.png?v=3",
         "points": 50,
         "streak": "Серия: 1 поражение",
         "gf_pg": 2.41,
@@ -939,7 +939,7 @@
       "home": {
         "abbr": "ЛИТ",
         "name": "Литвинов",
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/cz/litvinov.png",
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/cz/litvinov.png?v=3",
         "points": 35,
         "streak": "Серия: 3 поражения",
         "gf_pg": 1.8,
@@ -952,7 +952,7 @@
       "away": {
         "abbr": "БИЛ",
         "name": "Били Тигржи Либерец",
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/cz/bili-tigrzhi-liberets.png",
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/cz/bili-tigrzhi-liberets.png?v=3",
         "points": 55,
         "streak": "Серия: 4 победы",
         "gf_pg": 3.38,
@@ -1028,7 +1028,7 @@
       "home": {
         "abbr": "МЛА",
         "name": "Млада Болеслав",
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/cz/mlada-boleslav.png",
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/cz/mlada-boleslav.png?v=3",
         "points": 34,
         "streak": "Серия: 1 победа",
         "gf_pg": 2.33,
@@ -1041,7 +1041,7 @@
       "away": {
         "abbr": "ПЛЬ",
         "name": "Пльзень",
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/cz/plzen.png",
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/cz/plzen.png?v=3",
         "points": 51,
         "streak": "Серия: 2 победы",
         "gf_pg": 2.65,
@@ -1117,7 +1117,7 @@
       "home": {
         "abbr": "МАУ",
         "name": "Маунтфилд Градец-Кралове",
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/cz/mauntfild-gradets-kralove.png",
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/cz/mauntfild-gradets-kralove.png?v=3",
         "points": 45,
         "streak": "Серия: 2 поражения",
         "gf_pg": 2.4,
@@ -1130,7 +1130,7 @@
       "away": {
         "abbr": "СПА",
         "name": "Спарта Прага",
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/cz/sparta-praga.png",
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/cz/sparta-praga.png?v=3",
         "points": 49,
         "streak": "Серия: 5 побед",
         "gf_pg": 3.2,
@@ -1206,7 +1206,7 @@
       "home": {
         "abbr": "ОЛО",
         "name": "Оломоуц",
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/cz/olomouts.png",
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/cz/olomouts.png?v=3",
         "points": 33,
         "streak": "Серия: 1 победа",
         "gf_pg": 2.83,
@@ -1219,7 +1219,7 @@
       "away": {
         "abbr": "ВИТ",
         "name": "Витковице",
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/cz/vitkovitse.png",
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/cz/vitkovitse.png?v=3",
         "points": 32,
         "streak": "Серия: 1 поражение",
         "gf_pg": 2.2,
@@ -1295,7 +1295,7 @@
       "home": {
         "abbr": "ПАР",
         "name": "Пардубице",
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/cz/pardubitse.png",
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/cz/pardubitse.png?v=3",
         "points": 68,
         "streak": "Серия: 1 поражение",
         "gf_pg": 3.33,
@@ -1308,7 +1308,7 @@
       "away": {
         "abbr": "ЧЕС",
         "name": "Ческе-Будеёвице",
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/cz/cheske-budeevitse.png",
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/cz/cheske-budeevitse.png?v=3",
         "points": 52,
         "streak": "Серия: 1 победа",
         "gf_pg": 2.58,
@@ -1384,7 +1384,7 @@
       "home": {
         "abbr": "ФЕР",
         "name": "Ференцварош",
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/icehl/ferentsvarosh.png",
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/icehl/ferentsvarosh.png?v=3",
         "points": 48,
         "streak": "Серия: 4 поражения",
         "gf_pg": 4.01,
@@ -1397,7 +1397,7 @@
       "away": {
         "abbr": "ГРА",
         "name": "Грац 99ерс",
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/icehl/grats-99ers.png",
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/icehl/grats-99ers.png?v=3",
         "points": 65,
         "streak": "Серия: 1 победа",
         "gf_pg": 3.07,
@@ -1473,7 +1473,7 @@
       "home": {
         "abbr": "БЛЭ",
         "name": "Блэк Уингз Линц",
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/icehl/blek-uingz-lints.png",
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/icehl/blek-uingz-lints.png?v=3",
         "points": 68,
         "streak": "Серия: 3 победы",
         "gf_pg": 3.58,
@@ -1486,7 +1486,7 @@
       "away": {
         "abbr": "ФИЛ",
         "name": "Филлах",
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/icehl/fillakh.png",
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/icehl/fillakh.png?v=3",
         "points": 40,
         "streak": "Серия: 3 поражения",
         "gf_pg": 2.99,
@@ -1562,7 +1562,7 @@
       "home": {
         "abbr": "БРЮ",
         "name": "Брюнес",
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/shl/bryunes.png",
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/shl/bryunes.png?v=3",
         "points": 44,
         "streak": "Серия: 4 победы",
         "gf_pg": 3.36,
@@ -1575,7 +1575,7 @@
       "away": {
         "abbr": "ЮРГ",
         "name": "Юргорден",
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/shl/yurgorden.png",
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/shl/yurgorden.png?v=3",
         "points": 36,
         "streak": "Серия: 4 победы",
         "gf_pg": 2.36,
@@ -1651,7 +1651,7 @@
       "home": {
         "abbr": "ФЕР",
         "name": "Ферьестад",
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/shl/ferestad.png",
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/shl/ferestad.png?v=3",
         "points": 61,
         "streak": "Серия: 1 поражение",
         "gf_pg": 3.02,
@@ -1664,7 +1664,7 @@
       "away": {
         "abbr": "ЛИН",
         "name": "Линчёпинг",
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/shl/lincheping.png",
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/shl/lincheping.png?v=3",
         "points": 24,
         "streak": "Серия: 5 поражений",
         "gf_pg": 1.75,
@@ -1740,7 +1740,7 @@
       "home": {
         "abbr": "ХВ-",
         "name": "ХВ-71",
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/shl/khv-71.png",
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/shl/khv-71.png?v=3",
         "points": 23,
         "streak": "Серия: 2 поражения",
         "gf_pg": 2.05,
@@ -1753,7 +1753,7 @@
       "away": {
         "abbr": "ЭРЕ",
         "name": "Эребру",
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/shl/erebru.png",
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/shl/erebru.png?v=3",
         "points": 46,
         "streak": "Серия: 2 победы",
         "gf_pg": 2.53,
@@ -1829,7 +1829,7 @@
       "home": {
         "abbr": "БЬЁ",
         "name": "Бьёрклёвен",
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/shl/berkleven.png",
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/shl/berkleven.png?v=3",
         "points": 30,
         "streak": "Серия: 2 поражения",
         "gf_pg": 2.42,
@@ -1842,7 +1842,7 @@
       "away": {
         "abbr": "ШЕЛ",
         "name": "Шеллефтео",
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/shl/shellefteo.png",
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/shl/shellefteo.png?v=3",
         "points": 51,
         "streak": "Серия: 1 победа",
         "gf_pg": 3.33,
@@ -1918,7 +1918,7 @@
       "home": {
         "abbr": "ЛУЛ",
         "name": "Лулео",
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/shl/luleo.png",
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/shl/luleo.png?v=3",
         "points": 40,
         "streak": "Серия: 4 победы",
         "gf_pg": 2.86,
@@ -1931,7 +1931,7 @@
       "away": {
         "abbr": "ТИМ",
         "name": "Тимро",
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/shl/timro.png",
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/shl/timro.png?v=3",
         "points": 32,
         "streak": "Серия: 3 поражения",
         "gf_pg": 2.67,
@@ -2007,7 +2007,7 @@
       "home": {
         "abbr": "МАЛ",
         "name": "Мальмё",
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/shl/malme.png",
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/shl/malme.png?v=3",
         "points": 41,
         "streak": "Серия: 2 победы",
         "gf_pg": 2.21,
@@ -2020,7 +2020,7 @@
       "away": {
         "abbr": "ВЕК",
         "name": "Векшё",
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/shl/vekshe.png",
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/shl/vekshe.png?v=3",
         "points": 34,
         "streak": "Серия: 4 поражения",
         "gf_pg": 2.09,
@@ -2096,7 +2096,7 @@
       "home": {
         "abbr": "ОЛИ",
         "name": "Олимпия Любляна",
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/icehl/olimpiya-lyublyana.png",
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/icehl/olimpiya-lyublyana.png?v=3",
         "points": 68,
         "streak": "Серия: 1 поражение",
         "gf_pg": 3.28,
@@ -2109,7 +2109,7 @@
       "away": {
         "abbr": "ФЕХ",
         "name": "Фехервар АВ19",
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/icehl/fekhervar-av19.png",
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/icehl/fekhervar-av19.png?v=3",
         "points": 36,
         "streak": "Серия: 1 победа",
         "gf_pg": 2.86,
@@ -2185,7 +2185,7 @@
       "home": {
         "abbr": "РЕД",
         "name": "Ред Булл Зальцбург",
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/icehl/red-bull-zaltsburg.png",
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/icehl/red-bull-zaltsburg.png?v=3",
         "points": 50,
         "streak": "Серия: 3 поражения",
         "gf_pg": 2.95,
@@ -2198,7 +2198,7 @@
       "away": {
         "abbr": "ИНС",
         "name": "Инсбрук",
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/icehl/insbruk.png",
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/icehl/insbruk.png?v=3",
         "points": 31,
         "streak": "Серия: 1 победа",
         "gf_pg": 2.58,
@@ -2274,7 +2274,7 @@
       "home": {
         "abbr": "ВЕН",
         "name": "Вена Кэпиталз",
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/icehl/vena-kepitalz.png",
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/icehl/vena-kepitalz.png?v=3",
         "points": 44,
         "streak": "Серия: 2 победы",
         "gf_pg": 3.31,
@@ -2287,7 +2287,7 @@
       "away": {
         "abbr": "КЛА",
         "name": "Клагенфурт",
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/icehl/klagenfurt.png",
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/icehl/klagenfurt.png?v=3",
         "points": 64,
         "streak": "Серия: 1 победа",
         "gf_pg": 2.98,
@@ -2363,7 +2363,7 @@
       "home": {
         "abbr": "ИНГ",
         "name": "Ингольштадт",
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/del/ingolshtadt.png",
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/del/ingolshtadt.png?v=3",
         "points": 8,
         "streak": "Серия: 2 поражения",
         "gf_pg": 3.22,
@@ -2376,7 +2376,7 @@
       "away": {
         "abbr": "ИЗЕ",
         "name": "Изерлон Рустерс",
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/del/izerlon-rusters.png",
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/del/izerlon-rusters.png?v=3",
         "points": 8,
         "streak": "Серия: 3 поражения",
         "gf_pg": 2.69,
@@ -2452,7 +2452,7 @@
       "home": {
         "abbr": "ФОР",
         "name": "Форарльберг",
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/icehl/forarlberg.png",
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/icehl/forarlberg.png?v=3",
         "points": 18,
         "streak": "Серия: 1 поражение",
         "gf_pg": 2.83,
@@ -2465,7 +2465,7 @@
       "away": {
         "abbr": "ПУС",
         "name": "Пустерталь",
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/icehl/pustertal.png",
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/icehl/pustertal.png?v=3",
         "points": 70,
         "streak": "Серия: 4 победы",
         "gf_pg": 3.27,
@@ -2541,7 +2541,7 @@
       "home": {
         "abbr": "МИЛ",
         "name": "Милан",
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/icehl/milan.png",
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/icehl/milan.png?v=3",
         "points": 39,
         "streak": "Серия: 5 поражений",
         "gf_pg": 2.42,
@@ -2554,7 +2554,7 @@
       "away": {
         "abbr": "БОЛ",
         "name": "Больцано",
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/icehl/boltsano.png",
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/icehl/boltsano.png?v=3",
         "points": 73,
         "streak": "Серия: 2 победы",
         "gf_pg": 3.52,
@@ -3862,7 +3862,7 @@
       "home": {
         "abbr": "КЁЛ",
         "name": "Кёльнер Хайе",
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/del/kelner-khaye.png",
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/del/kelner-haye.png?v=3",
         "points": 8,
         "streak": "Серия: 3 поражения",
         "gf_pg": 2.42,
@@ -3875,7 +3875,7 @@
       "away": {
         "abbr": "ФИШ",
         "name": "Фиштаун Пингвинз",
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/del/fishtaun-pingvinz.png",
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/del/fishtaun-pingvinz.png?v=3",
         "points": 8,
         "streak": "Серия: 1 поражение",
         "gf_pg": 2.41,
@@ -8639,7 +8639,7 @@
         "gf": 121,
         "ga": 85,
         "pts": 46,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/grand-rapids-griffins.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/grand-rapids-griffins.png?v=3"
       },
       {
         "team": "Рочестер Американс",
@@ -8649,7 +8649,7 @@
         "gf": 115,
         "ga": 83,
         "pts": 44,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/rochester-amerikans.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/rochester-amerikans.png?v=3"
       },
       {
         "team": "Тусон Роудраннерс",
@@ -8659,7 +8659,7 @@
         "gf": 102,
         "ga": 73,
         "pts": 42,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/tuson-roudranners.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/tuson-roudranners.png?v=3"
       },
       {
         "team": "Калгари Рэнглерс",
@@ -8669,7 +8669,7 @@
         "gf": 108,
         "ga": 86,
         "pts": 42,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/kalgari-renglers.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/kalgari-renglers.png?v=3"
       },
       {
         "team": "Милуоки Эдмиралс",
@@ -8679,7 +8679,7 @@
         "gf": 92,
         "ga": 71,
         "pts": 42,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/miluoki-edmirals.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/miluoki-edmirals.png?v=3"
       },
       {
         "team": "Манитоба Мус",
@@ -8689,7 +8689,7 @@
         "gf": 114,
         "ga": 98,
         "pts": 42,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/manitoba-mus.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/manitoba-mus.png?v=3"
       },
       {
         "team": "Хендерсон Силвер Найтс",
@@ -8699,7 +8699,7 @@
         "gf": 80,
         "ga": 62,
         "pts": 38,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/khenderson-silver-nayts.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/khenderson-silver-nayts.png?v=3"
       },
       {
         "team": "Лаваль Рокет",
@@ -8709,7 +8709,7 @@
         "gf": 109,
         "ga": 79,
         "pts": 36,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/laval-roket.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/laval-roket.png?v=3"
       },
       {
         "team": "Херши Беарс",
@@ -8719,7 +8719,7 @@
         "gf": 100,
         "ga": 86,
         "pts": 36,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/khershi-bears.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/khershi-bears.png?v=3"
       },
       {
         "team": "Шарлотт Чекерс",
@@ -8729,7 +8729,7 @@
         "gf": 95,
         "ga": 97,
         "pts": 36,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/sharlott-chekers.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/sharlott-chekers.png?v=3"
       },
       {
         "team": "Уилкс-Барре/Скрэнтон Пингвинз",
@@ -8739,7 +8739,7 @@
         "gf": 104,
         "ga": 99,
         "pts": 34,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/uilks-barre-skrenton-pingvinz.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/uilks-barre-skrenton-pingvinz.png?v=3"
       },
       {
         "team": "Ютика Кометс",
@@ -8749,7 +8749,7 @@
         "gf": 79,
         "ga": 74,
         "pts": 34,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/yutika-komets.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/yutika-komets.png?v=3"
       },
       {
         "team": "Онтарио Рейн",
@@ -8759,7 +8759,7 @@
         "gf": 93,
         "ga": 97,
         "pts": 34,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/ontario-reyn.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/ontario-reyn.png?v=3"
       },
       {
         "team": "Торонто Марлис",
@@ -8769,7 +8769,7 @@
         "gf": 110,
         "ga": 95,
         "pts": 32,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/toronto-marlis.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/toronto-marlis.png?v=3"
       },
       {
         "team": "Провиденс Брюинз",
@@ -8779,7 +8779,7 @@
         "gf": 98,
         "ga": 88,
         "pts": 32,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/providens-bryuinz.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/providens-bryuinz.png?v=3"
       },
       {
         "team": "Коачелла Вэлли Файрбёрдс",
@@ -8789,7 +8789,7 @@
         "gf": 105,
         "ga": 105,
         "pts": 32,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/koachella-velli-fayrberds.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/koachella-velli-fayrberds.png?v=3"
       },
       {
         "team": "Хартфорд Вулф Пэк",
@@ -8799,7 +8799,7 @@
         "gf": 88,
         "ga": 88,
         "pts": 32,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/khartford-vulf-pek.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/khartford-vulf-pek.png?v=3"
       },
       {
         "team": "Сан-Хосе Барракуда",
@@ -8809,7 +8809,7 @@
         "gf": 102,
         "ga": 115,
         "pts": 32,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/san-khose-barrakuda.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/san-khose-barrakuda.png?v=3"
       },
       {
         "team": "Сан-Диего Галлз",
@@ -8819,7 +8819,7 @@
         "gf": 101,
         "ga": 95,
         "pts": 30,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/san-diego-gallz.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/san-diego-gallz.png?v=3"
       },
       {
         "team": "Абботсфорд Кэнакс",
@@ -8829,7 +8829,7 @@
         "gf": 92,
         "ga": 94,
         "pts": 30,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/abbotsford-kenaks.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/abbotsford-kenaks.png?v=3"
       },
       {
         "team": "Бельвиль Сенаторз",
@@ -8839,7 +8839,7 @@
         "gf": 91,
         "ga": 98,
         "pts": 30,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/belvil-senatorz.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/belvil-senatorz.png?v=3"
       },
       {
         "team": "Чикаго Вулвз",
@@ -8849,7 +8849,7 @@
         "gf": 85,
         "ga": 101,
         "pts": 28,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/chikago-vulvz.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/chikago-vulvz.png?v=3"
       },
       {
         "team": "Гамильтон Хэммерс",
@@ -8859,7 +8859,7 @@
         "gf": 87,
         "ga": 107,
         "pts": 28,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/gamilton-khemmers.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/gamilton-khemmers.png?v=3"
       },
       {
         "team": "Спрингфилд Тандербёрдс",
@@ -8869,7 +8869,7 @@
         "gf": 81,
         "ga": 87,
         "pts": 26,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/springfild-tanderberds.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/springfild-tanderberds.png?v=3"
       },
       {
         "team": "Рокфорд Айсхогс",
@@ -8879,7 +8879,7 @@
         "gf": 84,
         "ga": 110,
         "pts": 26,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/rokford-ayskhogs.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/rokford-ayskhogs.png?v=3"
       },
       {
         "team": "Колорадо Иглз",
@@ -8889,7 +8889,7 @@
         "gf": 97,
         "ga": 104,
         "pts": 24,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/kolorado-iglz.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/kolorado-iglz.png?v=3"
       },
       {
         "team": "Сиракьюз Кранч",
@@ -8899,7 +8899,7 @@
         "gf": 82,
         "ga": 90,
         "pts": 24,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/sirakyuz-kranch.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/sirakyuz-kranch.png?v=3"
       },
       {
         "team": "Айова Уайлд",
@@ -8909,7 +8909,7 @@
         "gf": 84,
         "ga": 99,
         "pts": 24,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/ayova-uayld.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/ayova-uayld.png?v=3"
       },
       {
         "team": "Кливленд Монстерз",
@@ -8919,7 +8919,7 @@
         "gf": 89,
         "ga": 114,
         "pts": 24,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/klivlend-monsterz.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/klivlend-monsterz.png?v=3"
       },
       {
         "team": "Лихай Вэлли Фантомс",
@@ -8929,7 +8929,7 @@
         "gf": 79,
         "ga": 113,
         "pts": 20,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/likhay-velli-fantoms.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/likhay-velli-fantoms.png?v=3"
       },
       {
         "team": "Техас Старз",
@@ -8939,7 +8939,7 @@
         "gf": 71,
         "ga": 106,
         "pts": 16,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/tekhas-starz.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/tekhas-starz.png?v=3"
       },
       {
         "team": "Бейкерсфилд Кондорс",
@@ -8949,7 +8949,7 @@
         "gf": 71,
         "ga": 110,
         "pts": 12,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/beykersfild-kondors.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/beykersfild-kondors.png?v=3"
       }
     ],
     "LIIGA": [
@@ -8961,7 +8961,7 @@
         "gf": 113,
         "ga": 83,
         "pts": 50,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/liiga/lukko.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/liiga/lukko.png?v=3"
       },
       {
         "team": "Ильвес",
@@ -8971,7 +8971,7 @@
         "gf": 98,
         "ga": 73,
         "pts": 46,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/liiga/ilves.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/liiga/ilves.png?v=3"
       },
       {
         "team": "СайПа",
@@ -8981,7 +8981,7 @@
         "gf": 111,
         "ga": 77,
         "pts": 44,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/liiga/saypa.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/liiga/saypa.png?v=3"
       },
       {
         "team": "ЮП",
@@ -8991,7 +8991,7 @@
         "gf": 105,
         "ga": 81,
         "pts": 44,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/liiga/yup.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/liiga/yup.png?v=3"
       },
       {
         "team": "Юкурит",
@@ -9001,7 +9001,7 @@
         "gf": 99,
         "ga": 89,
         "pts": 44,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/liiga/yukurit.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/liiga/yukurit.png?v=3"
       },
       {
         "team": "ТПС",
@@ -9011,7 +9011,7 @@
         "gf": 102,
         "ga": 103,
         "pts": 40,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/liiga/tps.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/liiga/tps.png?v=3"
       },
       {
         "team": "ХИФК",
@@ -9021,7 +9021,7 @@
         "gf": 102,
         "ga": 95,
         "pts": 36,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/liiga/khifk.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/liiga/ifk-helsinki.png?v=3"
       },
       {
         "team": "Кярпят",
@@ -9031,7 +9031,7 @@
         "gf": 97,
         "ga": 110,
         "pts": 36,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/liiga/kyarpyat.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/liiga/kyarpyat.png?v=3"
       },
       {
         "team": "Киекко-Эспоо",
@@ -9041,7 +9041,7 @@
         "gf": 109,
         "ga": 102,
         "pts": 34,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/liiga/kiekko-espoo.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/liiga/kiekko-espoo.png?v=3"
       },
       {
         "team": "Таппара",
@@ -9051,7 +9051,7 @@
         "gf": 92,
         "ga": 87,
         "pts": 34,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/liiga/tappara.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/liiga/tappara.png?v=3"
       },
       {
         "team": "Хямеэнлинна",
@@ -9061,7 +9061,7 @@
         "gf": 83,
         "ga": 95,
         "pts": 34,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/liiga/khyameenlinna.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/liiga/hameenlinna.png?v=3"
       },
       {
         "team": "Пеликанс",
@@ -9071,7 +9071,7 @@
         "gf": 94,
         "ga": 89,
         "pts": 32,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/liiga/pelikans.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/liiga/pelikans.png?v=3"
       },
       {
         "team": "Эссят",
@@ -9081,7 +9081,7 @@
         "gf": 86,
         "ga": 102,
         "pts": 32,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/liiga/essyat.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/liiga/essyat.png?v=3"
       },
       {
         "team": "КалПа",
@@ -9091,7 +9091,7 @@
         "gf": 92,
         "ga": 103,
         "pts": 30,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/liiga/kalpa.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/liiga/kalpa.png?v=3"
       },
       {
         "team": "Ваасан Спорт",
@@ -9101,7 +9101,7 @@
         "gf": 71,
         "ga": 91,
         "pts": 30,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/liiga/vaasan-sport.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/liiga/vaasan-sport.png?v=3"
       },
       {
         "team": "Йокерит",
@@ -9111,7 +9111,7 @@
         "gf": 94,
         "ga": 113,
         "pts": 26,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/liiga/yokerit.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/liiga/yokerit.png?v=3"
       },
       {
         "team": "КооКоо",
@@ -9121,7 +9121,7 @@
         "gf": 80,
         "ga": 135,
         "pts": 16,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/liiga/kookoo.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/liiga/kookoo.png?v=3"
       }
     ],
     "KHL": [
@@ -9133,7 +9133,7 @@
         "gf": 118,
         "ga": 75,
         "pts": 58,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/khl/tsska.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/khl/tsska.png?v=3"
       },
       {
         "team": "Локомотив",
@@ -9143,7 +9143,7 @@
         "gf": 105,
         "ga": 69,
         "pts": 55,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/khl/lokomotiv.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/khl/lokomotiv.png?v=3"
       },
       {
         "team": "Авангард",
@@ -9153,7 +9153,7 @@
         "gf": 98,
         "ga": 88,
         "pts": 53,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/khl/avangard.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/khl/avangard.png?v=3"
       },
       {
         "team": "Металлург Мг",
@@ -9163,7 +9163,7 @@
         "gf": 136,
         "ga": 112,
         "pts": 52,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/khl/metallurg-mg.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/khl/metallurg-mg.png?v=3"
       },
       {
         "team": "Трактор",
@@ -9173,7 +9173,7 @@
         "gf": 115,
         "ga": 97,
         "pts": 50,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/khl/traktor.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/khl/traktor.png?v=3"
       },
       {
         "team": "Северсталь",
@@ -9183,7 +9183,7 @@
         "gf": 104,
         "ga": 96,
         "pts": 50,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/khl/severstal.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/khl/severstal.png?v=3"
       },
       {
         "team": "Динамо М",
@@ -9193,7 +9193,7 @@
         "gf": 93,
         "ga": 91,
         "pts": 50,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/khl/dinamo-m.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/khl/dinamo-m.png?v=3"
       },
       {
         "team": "Спартак",
@@ -9203,7 +9203,7 @@
         "gf": 105,
         "ga": 89,
         "pts": 49,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/khl/spartak.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/khl/spartak.png?v=3"
       },
       {
         "team": "Торпедо",
@@ -9213,7 +9213,7 @@
         "gf": 103,
         "ga": 88,
         "pts": 49,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/khl/torpedo.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/khl/torpedo.png?v=3"
       },
       {
         "team": "Динамо Мн",
@@ -9223,7 +9223,7 @@
         "gf": 102,
         "ga": 94,
         "pts": 47,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/khl/dinamo-mn.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/khl/dinamo-mn.png?v=3"
       },
       {
         "team": "Нефтехимик",
@@ -9233,7 +9233,7 @@
         "gf": 109,
         "ga": 122,
         "pts": 47,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/khl/neftekhimik.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/khl/neftekhimik.png?v=3"
       },
       {
         "team": "Автомобилист",
@@ -9243,7 +9243,7 @@
         "gf": 105,
         "ga": 88,
         "pts": 45,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/khl/avtomobilist.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/khl/avtomobilist.png?v=3"
       },
       {
         "team": "Амур",
@@ -9253,7 +9253,7 @@
         "gf": 81,
         "ga": 75,
         "pts": 44,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/khl/amur.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/khl/amur.png?v=3"
       },
       {
         "team": "Салават Юлаев",
@@ -9263,7 +9263,7 @@
         "gf": 114,
         "ga": 121,
         "pts": 44,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/khl/salavat-yulaev.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/khl/salavat-yulaev.png?v=3"
       },
       {
         "team": "Ак Барс",
@@ -9273,7 +9273,7 @@
         "gf": 101,
         "ga": 96,
         "pts": 43,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/khl/ak-bars.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/khl/ak-bars.png?v=3"
       },
       {
         "team": "Барыс",
@@ -9283,7 +9283,7 @@
         "gf": 118,
         "ga": 118,
         "pts": 39,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/khl/barys.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/khl/barys.png?v=3"
       },
       {
         "team": "СКА",
@@ -9293,7 +9293,7 @@
         "gf": 120,
         "ga": 123,
         "pts": 39,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/khl/ska.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/khl/ska.png?v=3"
       },
       {
         "team": "Драконы",
@@ -9303,7 +9303,7 @@
         "gf": 99,
         "ga": 110,
         "pts": 38,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/khl/drakony.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/khl/drakony.png?v=3"
       },
       {
         "team": "Сибирь",
@@ -9313,7 +9313,7 @@
         "gf": 92,
         "ga": 104,
         "pts": 38,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/khl/sibir.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/khl/sibir.png?v=3"
       },
       {
         "team": "Адмирал",
@@ -9323,7 +9323,7 @@
         "gf": 94,
         "ga": 120,
         "pts": 34,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/khl/admiral.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/khl/admiral.png?v=3"
       },
       {
         "team": "ХК Сочи",
@@ -9333,7 +9333,7 @@
         "gf": 71,
         "ga": 140,
         "pts": 24,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/khl/khk-sochi.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/khl/khk-sochi.png?v=3"
       },
       {
         "team": "Лада",
@@ -9343,7 +9343,7 @@
         "gf": 63,
         "ga": 130,
         "pts": 21,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/khl/lada.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/khl/lada.png?v=3"
       }
     ],
     "CZ": [
@@ -9355,7 +9355,7 @@
         "gf": 113,
         "ga": 73,
         "pts": 68,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/cz/pardubitse.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/cz/pardubitse.png?v=3"
       },
       {
         "team": "Оцеларжи Тршинец",
@@ -9365,7 +9365,7 @@
         "gf": 110,
         "ga": 82,
         "pts": 62,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/cz/otselarzhi-trshinets.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/cz/otselarzhi-trshinets.png?v=3"
       },
       {
         "team": "Били Тигржи Либерец",
@@ -9375,7 +9375,7 @@
         "gf": 99,
         "ga": 76,
         "pts": 55,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/cz/bili-tigrzhi-liberets.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/cz/bili-tigrzhi-liberets.png?v=3"
       },
       {
         "team": "Ческе-Будеёвице",
@@ -9385,7 +9385,7 @@
         "gf": 85,
         "ga": 86,
         "pts": 52,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/cz/cheske-budeevitse.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/cz/cheske-budeevitse.png?v=3"
       },
       {
         "team": "Пльзень",
@@ -9395,7 +9395,7 @@
         "gf": 81,
         "ga": 69,
         "pts": 51,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/cz/plzen.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/cz/plzen.png?v=3"
       },
       {
         "team": "Спарта Прага",
@@ -9405,7 +9405,7 @@
         "gf": 88,
         "ga": 76,
         "pts": 49,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/cz/sparta-praga.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/cz/sparta-praga.png?v=3"
       },
       {
         "team": "Карловы Вары",
@@ -9415,7 +9415,7 @@
         "gf": 74,
         "ga": 66,
         "pts": 47,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/cz/karlovy-vary.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/cz/karlovy-vary.png?v=3"
       },
       {
         "team": "Кладно",
@@ -9425,7 +9425,7 @@
         "gf": 82,
         "ga": 97,
         "pts": 46,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/cz/kladno.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/cz/kladno.png?v=3"
       },
       {
         "team": "Маунтфилд Градец-Кралове",
@@ -9435,7 +9435,7 @@
         "gf": 80,
         "ga": 74,
         "pts": 45,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/cz/mauntfild-gradets-kralove.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/cz/mauntfild-gradets-kralove.png?v=3"
       },
       {
         "team": "Комета Брно",
@@ -9445,7 +9445,7 @@
         "gf": 75,
         "ga": 80,
         "pts": 42,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/cz/kometa-brno.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/cz/kometa-brno.png?v=3"
       },
       {
         "team": "Литвинов",
@@ -9455,7 +9455,7 @@
         "gf": 63,
         "ga": 92,
         "pts": 35,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/cz/litvinov.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/cz/litvinov.png?v=3"
       },
       {
         "team": "Млада Болеслав",
@@ -9465,7 +9465,7 @@
         "gf": 66,
         "ga": 94,
         "pts": 34,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/cz/mlada-boleslav.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/cz/mlada-boleslav.png?v=3"
       },
       {
         "team": "Оломоуц",
@@ -9475,7 +9475,7 @@
         "gf": 71,
         "ga": 97,
         "pts": 33,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/cz/olomouts.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/cz/olomouts.png?v=3"
       },
       {
         "team": "Витковице",
@@ -9485,7 +9485,7 @@
         "gf": 73,
         "ga": 98,
         "pts": 32,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/cz/vitkovitse.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/cz/vitkovitse.png?v=3"
       }
     ],
     "SHL": [
@@ -9497,7 +9497,7 @@
         "gf": 96,
         "ga": 47,
         "pts": 61,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/shl/ferestad.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/shl/ferestad.png?v=3"
       },
       {
         "team": "Шеллефтео",
@@ -9507,7 +9507,7 @@
         "gf": 92,
         "ga": 69,
         "pts": 51,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/shl/shellefteo.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/shl/shellefteo.png?v=3"
       },
       {
         "team": "Фрёлунда",
@@ -9517,7 +9517,7 @@
         "gf": 82,
         "ga": 59,
         "pts": 49,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/shl/frelunda.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/shl/frelunda.png?v=3"
       },
       {
         "team": "Эребру",
@@ -9527,7 +9527,7 @@
         "gf": 66,
         "ga": 71,
         "pts": 46,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/shl/erebru.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/shl/erebru.png?v=3"
       },
       {
         "team": "Брюнес",
@@ -9537,7 +9537,7 @@
         "gf": 84,
         "ga": 60,
         "pts": 44,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/shl/bryunes.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/shl/bryunes.png?v=3"
       },
       {
         "team": "Мальмё",
@@ -9547,7 +9547,7 @@
         "gf": 69,
         "ga": 58,
         "pts": 41,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/shl/malme.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/shl/malme.png?v=3"
       },
       {
         "team": "Лулео",
@@ -9557,7 +9557,7 @@
         "gf": 69,
         "ga": 68,
         "pts": 40,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/shl/luleo.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/shl/luleo.png?v=3"
       },
       {
         "team": "Рёгле",
@@ -9567,7 +9567,7 @@
         "gf": 71,
         "ga": 74,
         "pts": 38,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/shl/regle.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/shl/regle.png?v=3"
       },
       {
         "team": "Юргорден",
@@ -9577,7 +9577,7 @@
         "gf": 57,
         "ga": 71,
         "pts": 36,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/shl/yurgorden.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/shl/yurgorden.png?v=3"
       },
       {
         "team": "Векшё",
@@ -9587,7 +9587,7 @@
         "gf": 63,
         "ga": 72,
         "pts": 34,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/shl/vekshe.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/shl/vekshe.png?v=3"
       },
       {
         "team": "Тимро",
@@ -9597,7 +9597,7 @@
         "gf": 63,
         "ga": 74,
         "pts": 32,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/shl/timro.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/shl/timro.png?v=3"
       },
       {
         "team": "Бьёрклёвен",
@@ -9607,7 +9607,7 @@
         "gf": 56,
         "ga": 81,
         "pts": 30,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/shl/berkleven.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/shl/berkleven.png?v=3"
       },
       {
         "team": "Линчёпинг",
@@ -9617,7 +9617,7 @@
         "gf": 55,
         "ga": 90,
         "pts": 24,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/shl/lincheping.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/shl/lincheping.png?v=3"
       },
       {
         "team": "ХВ-71",
@@ -9627,7 +9627,7 @@
         "gf": 57,
         "ga": 86,
         "pts": 23,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/shl/khv-71.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/shl/khv-71.png?v=3"
       }
     ],
     "DEL": [
@@ -9639,7 +9639,7 @@
         "gf": 35,
         "ga": 19,
         "pts": 18,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/del/red-bull-myunkhen.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/del/red-bull-myunkhen.png?v=3"
       },
       {
         "team": "Нюрнберг Айс Тайгерс",
@@ -9649,7 +9649,7 @@
         "gf": 30,
         "ga": 24,
         "pts": 12,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/del/nyurnberg-ays-taygers.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/del/nyurnberg-ays-taygers.png?v=3"
       },
       {
         "team": "Айсберен Берлин",
@@ -9659,7 +9659,7 @@
         "gf": 32,
         "ga": 28,
         "pts": 12,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/del/aysberen-berlin.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/del/aysberen-berlin.png?v=3"
       },
       {
         "team": "Аугсбургер Пантер",
@@ -9669,7 +9669,7 @@
         "gf": 31,
         "ga": 31,
         "pts": 12,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/del/augsburger-panter.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/del/augsburger-panter.png?v=3"
       },
       {
         "team": "Штраубинг Тайгерс",
@@ -9679,7 +9679,7 @@
         "gf": 26,
         "ga": 25,
         "pts": 10,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/del/shtraubing-taygers.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/del/shtraubing-taygers.png?v=3"
       },
       {
         "team": "Лёвен Франкфурт",
@@ -9689,7 +9689,7 @@
         "gf": 27,
         "ga": 31,
         "pts": 10,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/del/leven-frankfurt.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/del/leven-frankfurt.png?v=3"
       },
       {
         "team": "Ингольштадт",
@@ -9699,7 +9699,7 @@
         "gf": 28,
         "ga": 25,
         "pts": 8,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/del/ingolshtadt.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/del/ingolshtadt.png?v=3"
       },
       {
         "team": "Адлер Мангейм",
@@ -9709,7 +9709,7 @@
         "gf": 26,
         "ga": 24,
         "pts": 8,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/del/adler-mangeym.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/del/adler-mangeym.png?v=3"
       },
       {
         "team": "Изерлон Рустерс",
@@ -9719,7 +9719,7 @@
         "gf": 26,
         "ga": 26,
         "pts": 8,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/del/izerlon-rusters.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/del/izerlon-rusters.png?v=3"
       },
       {
         "team": "Гриззлис Вольфсбург",
@@ -9729,7 +9729,7 @@
         "gf": 32,
         "ga": 33,
         "pts": 8,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/del/grizzlis-volfsburg.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/del/grizzlis-volfsburg.png?v=3"
       },
       {
         "team": "Крефельд Пингвин",
@@ -9739,7 +9739,7 @@
         "gf": 29,
         "ga": 32,
         "pts": 8,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/del/krefeld-pingvin.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/del/krefeld-pingvin.png?v=3"
       },
       {
         "team": "Фиштаун Пингвинз",
@@ -9749,7 +9749,7 @@
         "gf": 27,
         "ga": 31,
         "pts": 8,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/del/fishtaun-pingvinz.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/del/fishtaun-pingvinz.png?v=3"
       },
       {
         "team": "Кёльнер Хайе",
@@ -9759,7 +9759,7 @@
         "gf": 25,
         "ga": 31,
         "pts": 8,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/del/kelner-khaye.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/del/kelner-haye.png?v=3"
       },
       {
         "team": "Швеннингер Уайлд Уингз",
@@ -9769,7 +9769,7 @@
         "gf": 20,
         "ga": 34,
         "pts": 4,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/del/shvenninger-uayld-uingz.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/del/shvenninger-uayld-uingz.png?v=3"
       }
     ],
     "NL": [
@@ -9781,7 +9781,7 @@
         "gf": 123,
         "ga": 82,
         "pts": 69,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/nl/tsyurikh-layons.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/nl/tsyurikh-layons.png?v=3"
       },
       {
         "team": "Цуг",
@@ -9791,7 +9791,7 @@
         "gf": 114,
         "ga": 63,
         "pts": 65,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/nl/tsug.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/nl/tsug.png?v=3"
       },
       {
         "team": "Берн",
@@ -9801,7 +9801,7 @@
         "gf": 101,
         "ga": 84,
         "pts": 64,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/nl/bern.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/nl/bern.png?v=3"
       },
       {
         "team": "Амбри-Пиотта",
@@ -9811,7 +9811,7 @@
         "gf": 113,
         "ga": 100,
         "pts": 58,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/nl/ambri-piotta.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/nl/ambri-piotta.png?v=3"
       },
       {
         "team": "Лангнау Тайгерс",
@@ -9821,7 +9821,7 @@
         "gf": 114,
         "ga": 94,
         "pts": 53,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/nl/langnau-taygers.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/nl/langnau-taygers.png?v=3"
       },
       {
         "team": "Женева-Серветт",
@@ -9831,7 +9831,7 @@
         "gf": 81,
         "ga": 94,
         "pts": 50,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/nl/zheneva-servett.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/nl/zheneva-servett.png?v=3"
       },
       {
         "team": "Ажуа",
@@ -9841,7 +9841,7 @@
         "gf": 106,
         "ga": 108,
         "pts": 47,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/nl/azhua.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/nl/azhua.png?v=3"
       },
       {
         "team": "Лугано",
@@ -9851,7 +9851,7 @@
         "gf": 98,
         "ga": 102,
         "pts": 46,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/nl/lugano.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/nl/lugano.png?v=3"
       },
       {
         "team": "Лозанна",
@@ -9861,7 +9861,7 @@
         "gf": 91,
         "ga": 103,
         "pts": 45,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/nl/lozanna.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/nl/lozanna.png?v=3"
       },
       {
         "team": "Фрибур-Готтерон",
@@ -9871,7 +9871,7 @@
         "gf": 87,
         "ga": 75,
         "pts": 43,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/nl/fribur-gotteron.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/nl/fribur-gotteron.png?v=3"
       },
       {
         "team": "Рапперсвиль-Йона",
@@ -9881,7 +9881,7 @@
         "gf": 87,
         "ga": 117,
         "pts": 36,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/nl/rappersvil-yona.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/nl/rappersvil-yona.png?v=3"
       },
       {
         "team": "Давос",
@@ -9891,7 +9891,7 @@
         "gf": 74,
         "ga": 98,
         "pts": 35,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/nl/davos.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/nl/davos.png?v=3"
       },
       {
         "team": "Клотен",
@@ -9901,7 +9901,7 @@
         "gf": 79,
         "ga": 117,
         "pts": 34,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/nl/kloten.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/nl/kloten.png?v=3"
       },
       {
         "team": "Биль",
@@ -9911,7 +9911,7 @@
         "gf": 93,
         "ga": 124,
         "pts": 30,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/nl/bil.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/nl/bil.png?v=3"
       }
     ],
     "ICEHL": [
@@ -9923,7 +9923,7 @@
         "gf": 134,
         "ga": 95,
         "pts": 73,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/icehl/boltsano.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/icehl/boltsano.png?v=3"
       },
       {
         "team": "Пустерталь",
@@ -9933,7 +9933,7 @@
         "gf": 112,
         "ga": 80,
         "pts": 70,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/icehl/pustertal.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/icehl/pustertal.png?v=3"
       },
       {
         "team": "Олимпия Любляна",
@@ -9943,7 +9943,7 @@
         "gf": 139,
         "ga": 100,
         "pts": 68,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/icehl/olimpiya-lyublyana.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/icehl/olimpiya-lyublyana.png?v=3"
       },
       {
         "team": "Блэк Уингз Линц",
@@ -9953,7 +9953,7 @@
         "gf": 128,
         "ga": 98,
         "pts": 68,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/icehl/blek-uingz-lints.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/icehl/blek-uingz-lints.png?v=3"
       },
       {
         "team": "Грац 99ерс",
@@ -9963,7 +9963,7 @@
         "gf": 109,
         "ga": 89,
         "pts": 65,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/icehl/grats-99ers.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/icehl/grats-99ers.png?v=3"
       },
       {
         "team": "Клагенфурт",
@@ -9973,7 +9973,7 @@
         "gf": 118,
         "ga": 88,
         "pts": 64,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/icehl/klagenfurt.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/icehl/klagenfurt.png?v=3"
       },
       {
         "team": "Ред Булл Зальцбург",
@@ -9983,7 +9983,7 @@
         "gf": 103,
         "ga": 106,
         "pts": 50,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/icehl/red-bull-zaltsburg.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/icehl/red-bull-zaltsburg.png?v=3"
       },
       {
         "team": "Ференцварош",
@@ -9993,7 +9993,7 @@
         "gf": 126,
         "ga": 124,
         "pts": 48,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/icehl/ferentsvarosh.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/icehl/ferentsvarosh.png?v=3"
       },
       {
         "team": "Вена Кэпиталз",
@@ -10003,7 +10003,7 @@
         "gf": 96,
         "ga": 98,
         "pts": 44,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/icehl/vena-kepitalz.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/icehl/vena-kepitalz.png?v=3"
       },
       {
         "team": "Филлах",
@@ -10013,7 +10013,7 @@
         "gf": 98,
         "ga": 122,
         "pts": 40,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/icehl/fillakh.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/icehl/fillakh.png?v=3"
       },
       {
         "team": "Милан",
@@ -10023,7 +10023,7 @@
         "gf": 98,
         "ga": 120,
         "pts": 39,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/icehl/milan.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/icehl/milan.png?v=3"
       },
       {
         "team": "Фехервар АВ19",
@@ -10033,7 +10033,7 @@
         "gf": 93,
         "ga": 130,
         "pts": 36,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/icehl/fekhervar-av19.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/icehl/fekhervar-av19.png?v=3"
       },
       {
         "team": "Инсбрук",
@@ -10043,7 +10043,7 @@
         "gf": 75,
         "ga": 115,
         "pts": 31,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/icehl/insbruk.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/icehl/insbruk.png?v=3"
       },
       {
         "team": "Форарльберг",
@@ -10053,7 +10053,7 @@
         "gf": 86,
         "ga": 150,
         "pts": 18,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/icehl/forarlberg.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/icehl/forarlberg.png?v=3"
       }
     ]
   }
