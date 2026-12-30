@@ -1,5 +1,5 @@
 {
-  "updated_msk": "30.12.2026 17:16",
+  "updated_msk": "30.12.2026 17:20",
   "weights": {
     "fav_threshold": 18,
     "home_base": 22,
@@ -2630,7 +2630,7 @@
       "home": {
         "abbr": "WBS",
         "name": "Уилкс-Барре/Скрэнтон Пингвинз",
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/wbs.png",
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/uilks-barre-skrenton-pingvinz.png?v=3",
         "points": 34,
         "streak": "Серия: 5 побед",
         "gf_pg": 3.33,
@@ -2643,7 +2643,7 @@
       "away": {
         "abbr": "PRO",
         "name": "Провиденс Брюинз",
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/pro.png",
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/providens-bryuinz.png?v=3",
         "points": 32,
         "streak": "Серия: 4 поражения",
         "gf_pg": 2.72,
@@ -2823,7 +2823,7 @@
       "home": {
         "abbr": "HER",
         "name": "Херши Беарс",
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/her.png",
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/khershi-bears.png?v=3",
         "points": 36,
         "streak": "Серия: 3 поражения",
         "gf_pg": 3.26,
@@ -2836,7 +2836,7 @@
       "away": {
         "abbr": "ROC",
         "name": "Рочестер Американс",
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/roc.png",
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/rochester-amerikans.png?v=3",
         "points": 44,
         "streak": "Серия: 6 побед",
         "gf_pg": 3.64,
@@ -2912,7 +2912,7 @@
       "home": {
         "abbr": "LAV",
         "name": "Лаваль Рокет",
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/lav.png",
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/laval-roket.png?v=3",
         "points": 36,
         "streak": "Серия: 1 победа",
         "gf_pg": 2.99,
@@ -2925,7 +2925,7 @@
       "away": {
         "abbr": "BEL",
         "name": "Бельвиль Сенаторз",
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/bel.png",
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/belvil-senatorz.png?v=3",
         "points": 30,
         "streak": "Серия: 2 победы",
         "gf_pg": 3.02,
@@ -3001,7 +3001,7 @@
       "home": {
         "abbr": "HAM",
         "name": "Гамильтон Хэммерс",
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/ham.png",
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/gamilton-khemmers.png?v=3",
         "points": 28,
         "streak": "Серия: 2 победы",
         "gf_pg": 2.71,
@@ -3014,7 +3014,7 @@
       "away": {
         "abbr": "SYR",
         "name": "Сиракьюз Кранч",
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/syr.png",
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/sirakyuz-kranch.png?v=3",
         "points": 24,
         "streak": "Серия: 3 поражения",
         "gf_pg": 2.95,
@@ -3090,7 +3090,7 @@
       "home": {
         "abbr": "CGY",
         "name": "Калгари Рэнглерс",
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/cgy.png",
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/kalgari-renglers.png?v=3",
         "points": 42,
         "streak": "Серия: 1 победа",
         "gf_pg": 3.59,
@@ -3103,7 +3103,7 @@
       "away": {
         "abbr": "HSK",
         "name": "Хендерсон Силвер Найтс",
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/hsk.png",
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/khenderson-silver-nayts.png?v=3",
         "points": 38,
         "streak": "Серия: 2 поражения",
         "gf_pg": 2.66,
@@ -3179,7 +3179,7 @@
       "home": {
         "abbr": "SPR",
         "name": "Спрингфилд Тандербёрдс",
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/spr.png",
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/springfild-tanderberds.png?v=3",
         "points": 26,
         "streak": "Серия: 2 победы",
         "gf_pg": 3.23,
@@ -3192,7 +3192,7 @@
       "away": {
         "abbr": "HFD",
         "name": "Хартфорд Вулф Пэк",
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/hfd.png",
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/khartford-vulf-pek.png?v=3",
         "points": 32,
         "streak": "Серия: 1 поражение",
         "gf_pg": 2.72,
@@ -3268,7 +3268,7 @@
       "home": {
         "abbr": "MIL",
         "name": "Милуоки Эдмиралс",
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/mil.png",
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/miluoki-edmirals.png?v=3",
         "points": 42,
         "streak": "Серия: 1 победа",
         "gf_pg": 3.5,
@@ -3281,7 +3281,7 @@
       "away": {
         "abbr": "CHI",
         "name": "Чикаго Вулвз",
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/chi.png",
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/chikago-vulvz.png?v=3",
         "points": 28,
         "streak": "Серия: 1 поражение",
         "gf_pg": 2.79,
@@ -3461,7 +3461,7 @@
       "home": {
         "abbr": "SD",
         "name": "Сан-Диего Галлз",
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/sd.png",
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/san-diego-gallz.png?v=3",
         "points": 30,
         "streak": "Серия: 2 поражения",
         "gf_pg": 3.26,
@@ -3474,7 +3474,7 @@
       "away": {
         "abbr": "SJ",
         "name": "Сан-Хосе Барракуда",
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/sj.png",
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/san-khose-barrakuda.png?v=3",
         "points": 32,
         "streak": "Серия: 2 победы",
         "gf_pg": 3.69,
