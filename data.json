@@ -1,5 +1,5 @@
 {
-  "updated_msk": "30.12.2026 22:01",
+  "updated_msk": "30.12.2026 22:16",
   "weights": {
     "fav_threshold": 18,
     "home_base": 22,
@@ -10,11 +10,11 @@
     "tot_mult": 0.91,
     "tot_over_thr": 5.85,
     "tot_under_thr": 5.35,
-    "trained_on": 36,
-    "win_rate": 72.2,
-    "tot_trained_on": 27,
-    "tot_win_rate": 48.1,
-    "last_note": "v4.0 Pro • Исходы: 72.2% (36 игр) | Тоталы: 48.1% (27 игр) • веса сбалансированы"
+    "trained_on": 38,
+    "win_rate": 73.7,
+    "tot_trained_on": 29,
+    "tot_win_rate": 51.7,
+    "last_note": "v4.0 Pro • Исходы: 73.7% (38 игр) | Тоталы: 51.7% (29 игр) • веса сбалансированы"
   },
   "matches": [
     {
@@ -1940,6 +1940,285 @@
       "frozen_at_msk": "30.12.2026 18:48",
       "real_score": "1 : 3",
       "status": "win",
+      "tot_status": "win"
+    },
+    {
+      "id": "liiga_2701579",
+      "league": "LIIGA",
+      "league_label": "LIIGA (Финляндия)",
+      "start_ts": 1798648200,
+      "date_msk": "30.12",
+      "time_msk": "30.12 19:30 МСК",
+      "venue": "ЛяхиТапиола Арена (Ювяскюля)",
+      "preliminary": false,
+      "confirmed": true,
+      "lineups_confirmed": true,
+      "is_fav": true,
+      "verdict": "✅ Составы подтверждены • 🔥 Явный фаворит (LIIGA (Финляндия)) [HIGH CONFIDENCE]: ЮП (перевес +24 б.) • ⚡ ЮП: Плотный график: 3-я игра за 4 ночи, Стена в обороне (L5: 1.4 ш/и) | Ваасан Спорт: Стена в обороне (L5: 2.0 ш/и)",
+      "tot_text": "Расчет xG-тотала: 5.07 → ❄️ Закрытый хоккей",
+      "exp_score": "2.7 : 2.4",
+      "exp_tot": 5.07,
+      "poisson": {
+        "p1_reg": 51.2,
+        "px_reg": 18.2,
+        "p2_reg": 30.6,
+        "p1_ot": 60.5,
+        "p2_ot": 39.5,
+        "over_45": 57.2,
+        "over_50": 48.0,
+        "over_55": 39.6,
+        "over_60": 29.1,
+        "exp_total": 5.07
+      },
+      "log_text": "(19/25) | (21/25)",
+      "home": {
+        "abbr": "JYP",
+        "name": "ЮП",
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/liiga/yup.png?v=3",
+        "points": 44,
+        "streak": "Серия: 3 победы",
+        "gf_pg": 2.74,
+        "ga_pg": 2.26,
+        "xg": 59.6,
+        "corsi": 58.4,
+        "pp": 21.9,
+        "l10_w": 5
+      },
+      "away": {
+        "abbr": "SPO",
+        "name": "Ваасан Спорт",
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/liiga/vaasan-sport.png?v=3",
+        "points": 30,
+        "streak": "Серия: 2 победы",
+        "gf_pg": 2.21,
+        "ga_pg": 2.75,
+        "xg": 40.4,
+        "corsi": 41.6,
+        "pp": 21.2,
+        "l10_w": 4
+      },
+      "vip_report": {
+        "fav_team": "ЮП",
+        "edge_pts": 24,
+        "conf_tier": "HIGH",
+        "exact_xg": "2.75 : 2.23",
+        "pace_desc": "Ожидается вязкий, закрытый хоккей с акцентом на оборону и минимум свободного льда (расчётный тотал 5.07 шайбы).",
+        "h_story": "ЮП: плотный график (накопленная усталость защиты).",
+        "a_story": "Ваасан Спорт: штатный игровой график без перегрузок.",
+        "h_split": "Дома: 3.38 забивает / 2.75 пропускает",
+        "a_split": "В гостях: 1.92 забивает / 3.38 пропускает",
+        "h_freshness": "19/25",
+        "a_freshness": "21/25",
+        "goalies": {
+          "home_name": "Вейни Вехвиляйнен",
+          "home_sv": "91.8%",
+          "home_b2b": false,
+          "away_name": "Основной вратарь (подтверждён)",
+          "away_sv": "91.2%",
+          "away_b2b": false
+        },
+        "special_teams": {
+          "home_pp": "21.9%",
+          "away_pp": "21.2%",
+          "home_pk": "85.3%",
+          "away_pk": "83.7%"
+        }
+      },
+      "h_inj": [],
+      "a_inj": [],
+      "h_tot": 74,
+      "a_tot": 26,
+      "diff": 24,
+      "raw_diff": 24,
+      "frozen_at_msk": "30.12.2026 18:48",
+      "real_score": "5 : 2",
+      "status": "win",
+      "tot_status": "loss"
+    },
+    {
+      "id": "cz_fs_cz_3012_Литвинов_БилиТигржиЛиберец",
+      "league": "CZ",
+      "league_label": "Чехия • Extraliga",
+      "start_ts": 1798648200,
+      "date_msk": "30.12",
+      "time_msk": "30.12 19:30 МСК",
+      "venue": "Домашняя арена (Литвинов)",
+      "preliminary": false,
+      "confirmed": true,
+      "lineups_confirmed": true,
+      "is_fav": true,
+      "verdict": "✅ Составы подтверждены • 🔥 Явный фаворит (Чехия • Extraliga) [HIGH CONFIDENCE]: Били Тигржи Либерец (перевес +63 б.) • ⚡ Литвинов: Плотный график: 3-я игра за 4 ночи, Нагрузка ОТ/Б (2 из 4 игр), Спад вратаря/обороны (L5: 4.0 ш/и), Слабый домашний лёд, Высокая доля ОТ/буллитов, Широкая площадка (30 м), Уязвимая вратарская линия | Били Тигржи Либерец: Плотный график: 3-я игра за 4 ночи, Стена в обороне (L5: 1.8 ш/и), Давление в атаке (70% игр 3+ гола), Высокая доля ОТ/буллитов, Пик формы (SoS)",
+      "tot_text": "Расчет xG-тотала: 5.31 → ⚖️ Пограничный баланс",
+      "exp_score": "2.4 : 2.9",
+      "exp_tot": 5.31,
+      "poisson": {
+        "p1_reg": 17.6,
+        "px_reg": 14.8,
+        "p2_reg": 67.6,
+        "p1_ot": 25.3,
+        "p2_ot": 74.7,
+        "over_45": 61.2,
+        "over_50": 53.0,
+        "over_55": 43.8,
+        "over_60": 33.6,
+        "exp_total": 5.31
+      },
+      "log_text": "(20/25) | (24/25)",
+      "home": {
+        "abbr": "ЛИТ",
+        "name": "Литвинов",
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/cz/litvinov.png?v=3",
+        "points": 35,
+        "streak": "Серия: 3 поражения",
+        "gf_pg": 1.8,
+        "ga_pg": 3.52,
+        "xg": 24.8,
+        "corsi": 28.0,
+        "pp": 20.4,
+        "l10_w": 3
+      },
+      "away": {
+        "abbr": "БИЛ",
+        "name": "Били Тигржи Либерец",
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/cz/bili-tigrzhi-liberets.png?v=3",
+        "points": 55,
+        "streak": "Серия: 4 победы",
+        "gf_pg": 3.38,
+        "ga_pg": 2.25,
+        "xg": 75.2,
+        "corsi": 72.0,
+        "pp": 23.4,
+        "l10_w": 7
+      },
+      "vip_report": {
+        "fav_team": "Били Тигржи Либерец",
+        "edge_pts": 63,
+        "conf_tier": "HIGH",
+        "exact_xg": "2.02 : 3.45",
+        "pace_desc": "Сбалансированный темп игры: команды будут действовать осторожно с оглядкой на свои ворота (расчётный тотал 5.31 шайбы).",
+        "h_story": "Литвинов: плотный график (накопленная усталость защиты); часто доводит матчи до овертайма и буллитов; широкая европейская площадка (30 м — ниже темп и меньше бросков с пятака); уязвимая вратарская линия.",
+        "a_story": "Били Тигржи Либерец: плотный график (накопленная усталость защиты); часто доводит матчи до овертайма и буллитов; находится на пике формы с учётом силы последних соперников.",
+        "h_split": "Дома: 2.14 забивает / 4.0 пропускает",
+        "a_split": "В гостях: 3.25 забивает / 3.0 пропускает",
+        "h_freshness": "20/25",
+        "a_freshness": "24/25",
+        "goalies": {
+          "home_name": "Основной вратарь (подтверждён)",
+          "home_sv": "90.2%",
+          "home_b2b": false,
+          "away_name": "Основной вратарь (подтверждён)",
+          "away_sv": "91.9%",
+          "away_b2b": false
+        },
+        "special_teams": {
+          "home_pp": "20.4%",
+          "away_pp": "23.4%",
+          "home_pk": "81.2%",
+          "away_pk": "85.3%"
+        }
+      },
+      "h_inj": [],
+      "a_inj": [],
+      "h_tot": 25,
+      "a_tot": 75,
+      "diff": -63,
+      "raw_diff": -63,
+      "frozen_at_msk": "30.12.2026 18:48",
+      "real_score": "1 : 2",
+      "status": "win",
+      "tot_status": "neutral"
+    },
+    {
+      "id": "cz_fs_cz_3012_МладаБолеслав_Пльзень",
+      "league": "CZ",
+      "league_label": "Чехия • Extraliga",
+      "start_ts": 1798648200,
+      "date_msk": "30.12",
+      "time_msk": "30.12 19:30 МСК",
+      "venue": "Шко-Энерго Арена (Млада-Болеслав)",
+      "preliminary": false,
+      "confirmed": true,
+      "lineups_confirmed": true,
+      "is_fav": true,
+      "verdict": "✅ Составы подтверждены • 🔥 Явный фаворит (Чехия • Extraliga) [HIGH CONFIDENCE]: Пльзень (перевес +31 б.) • ⚡ Млада Болеслав: Плотный график: 3-я игра за 4 ночи, Высокая доля ОТ/буллитов, Финская площадка (28 м) | Пльзень: Плотный график: 3-я игра за 4 ночи, Высокая доля ОТ/буллитов, Пик формы (SoS), Джетлаг (+3 ч. пояса на Восток), Надёжная вратарская линия",
+      "tot_text": "Расчет xG-тотала: 4.73 → ❄️ Закрытый хоккей",
+      "exp_score": "2.2 : 2.5",
+      "exp_tot": 4.73,
+      "poisson": {
+        "p1_reg": 34.4,
+        "px_reg": 19.4,
+        "p2_reg": 46.2,
+        "p1_ot": 44.4,
+        "p2_ot": 55.6,
+        "over_45": 51.1,
+        "over_50": 40.8,
+        "over_55": 33.7,
+        "over_60": 23.2,
+        "exp_total": 4.73
+      },
+      "log_text": "(20/25) | (24/25)",
+      "home": {
+        "abbr": "МЛА",
+        "name": "Млада Болеслав",
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/cz/mlada-boleslav.png?v=3",
+        "points": 34,
+        "streak": "Серия: 1 победа",
+        "gf_pg": 2.33,
+        "ga_pg": 2.6,
+        "xg": 37.6,
+        "corsi": 39.1,
+        "pp": 20.4,
+        "l10_w": 3
+      },
+      "away": {
+        "abbr": "ПЛЬ",
+        "name": "Пльзень",
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/cz/plzen.png?v=3",
+        "points": 51,
+        "streak": "Серия: 2 победы",
+        "gf_pg": 2.65,
+        "ga_pg": 2.12,
+        "xg": 62.4,
+        "corsi": 60.9,
+        "pp": 23.4,
+        "l10_w": 7
+      },
+      "vip_report": {
+        "fav_team": "Пльзень",
+        "edge_pts": 31,
+        "conf_tier": "HIGH",
+        "exact_xg": "2.23 : 2.62",
+        "pace_desc": "Ожидается вязкий, закрытый хоккей с акцентом на оборону и минимум свободного льда (расчётный тотал 4.73 шайбы).",
+        "h_story": "Млада Болеслав: плотный график (накопленная усталость защиты); часто доводит матчи до овертайма и буллитов; финская площадка (28 м — повышенный темп игры).",
+        "a_story": "Пльзень: плотный график (накопленная усталость защиты); часто доводит матчи до овертайма и буллитов; находится на пике формы с учётом силы последних соперников; циркадный джетлаг после дальнего перелёта со сменой часовых поясов; надёжная вратарско-оборонительная линия.",
+        "h_split": "Дома: 2.11 забивает / 2.89 пропускает",
+        "a_split": "В гостях: 2.62 забивает / 2.25 пропускает",
+        "h_freshness": "20/25",
+        "a_freshness": "24/25",
+        "goalies": {
+          "home_name": "Основной вратарь (подтверждён)",
+          "home_sv": "91.4%",
+          "home_b2b": false,
+          "away_name": "Ник Малик",
+          "away_sv": "92.0%",
+          "away_b2b": false
+        },
+        "special_teams": {
+          "home_pp": "20.4%",
+          "away_pp": "23.4%",
+          "home_pk": "84.2%",
+          "away_pk": "85.7%"
+        }
+      },
+      "h_inj": [],
+      "a_inj": [],
+      "h_tot": 25,
+      "a_tot": 75,
+      "diff": -31,
+      "raw_diff": -31,
+      "frozen_at_msk": "30.12.2026 18:48",
+      "real_score": "1 : 0",
+      "status": "loss",
       "tot_status": "win"
     },
     {
@@ -7155,9 +7434,9 @@
         "gp": 37,
         "w": 21,
         "l": 16,
-        "gf": 115,
+        "gf": 116,
         "ga": 85,
-        "pts": 73,
+        "pts": 74,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/liiga/lukko.png?v=3"
       },
       {
@@ -7186,7 +7465,7 @@
         "w": 17,
         "l": 17,
         "gf": 113,
-        "ga": 79,
+        "ga": 80,
         "pts": 64,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/liiga/saypa.png?v=3"
       },
@@ -7205,9 +7484,9 @@
         "gp": 36,
         "w": 14,
         "l": 22,
-        "gf": 96,
+        "gf": 97,
         "ga": 91,
-        "pts": 56,
+        "pts": 57,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/liiga/tappara.png?v=3"
       },
       {
@@ -7216,7 +7495,7 @@
         "w": 12,
         "l": 26,
         "gf": 101,
-        "ga": 114,
+        "ga": 115,
         "pts": 56,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/liiga/kyarpyat.png?v=3"
       },
@@ -7520,7 +7799,7 @@
         "w": 21,
         "l": 11,
         "gf": 118,
-        "ga": 76,
+        "ga": 77,
         "pts": 71,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/cz/pardubitse.png?v=3"
       },
@@ -7539,9 +7818,9 @@
         "gp": 32,
         "w": 16,
         "l": 16,
-        "gf": 100,
+        "gf": 101,
         "ga": 77,
-        "pts": 56,
+        "pts": 57,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/cz/bili-tigrzhi-liberets.png?v=3"
       },
       {
@@ -7549,8 +7828,8 @@
         "gp": 32,
         "w": 14,
         "l": 18,
-        "gf": 92,
-        "ga": 76,
+        "gf": 93,
+        "ga": 77,
         "pts": 52,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/cz/sparta-praga.png?v=3"
       },
@@ -7559,7 +7838,7 @@
         "gp": 32,
         "w": 16,
         "l": 16,
-        "gf": 88,
+        "gf": 89,
         "ga": 91,
         "pts": 52,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/cz/cheske-budeevitse.png?v=3"
@@ -7599,8 +7878,8 @@
         "gp": 32,
         "w": 12,
         "l": 20,
-        "gf": 80,
-        "ga": 78,
+        "gf": 81,
+        "ga": 79,
         "pts": 45,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/cz/mauntfild-gradets-kralove.png?v=3"
       },
@@ -7630,29 +7909,29 @@
         "w": 8,
         "l": 24,
         "gf": 64,
-        "ga": 93,
+        "ga": 94,
         "pts": 36,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/cz/litvinov.png?v=3"
-      },
-      {
-        "team": "Витковице",
-        "gp": 33,
-        "w": 8,
-        "l": 25,
-        "gf": 74,
-        "ga": 98,
-        "pts": 35,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/cz/vitkovitse.png?v=3"
       },
       {
         "team": "Оломоуц",
         "gp": 32,
         "w": 7,
         "l": 25,
-        "gf": 71,
+        "gf": 72,
         "ga": 98,
-        "pts": 33,
+        "pts": 34,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/cz/olomouts.png?v=3"
+      },
+      {
+        "team": "Витковице",
+        "gp": 33,
+        "w": 7,
+        "l": 26,
+        "gf": 74,
+        "ga": 99,
+        "pts": 33,
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/cz/vitkovitse.png?v=3"
       }
     ],
     "SHL": [
@@ -7669,11 +7948,11 @@
       {
         "team": "Шеллефтео",
         "gp": 27,
-        "w": 15,
-        "l": 12,
-        "gf": 93,
+        "w": 16,
+        "l": 11,
+        "gf": 94,
         "ga": 70,
-        "pts": 52,
+        "pts": 54,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/shl/shellefteo.png?v=3"
       },
       {
@@ -7687,33 +7966,33 @@
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/shl/frelunda.png?v=3"
       },
       {
-        "team": "Брюнес",
-        "gp": 27,
-        "w": 14,
-        "l": 13,
-        "gf": 85,
-        "ga": 60,
-        "pts": 47,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/shl/bryunes.png?v=3"
-      },
-      {
         "team": "Эребру",
         "gp": 27,
         "w": 13,
         "l": 14,
         "gf": 66,
-        "ga": 72,
+        "ga": 74,
         "pts": 46,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/shl/erebru.png?v=3"
       },
       {
+        "team": "Брюнес",
+        "gp": 27,
+        "w": 13,
+        "l": 14,
+        "gf": 85,
+        "ga": 61,
+        "pts": 45,
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/shl/bryunes.png?v=3"
+      },
+      {
         "team": "Мальмё",
         "gp": 27,
-        "w": 9,
-        "l": 18,
-        "gf": 71,
+        "w": 10,
+        "l": 17,
+        "gf": 72,
         "ga": 60,
-        "pts": 42,
+        "pts": 44,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/shl/malme.png?v=3"
       },
       {
@@ -7741,9 +8020,9 @@
         "gp": 27,
         "w": 9,
         "l": 18,
-        "gf": 57,
+        "gf": 58,
         "ga": 72,
-        "pts": 36,
+        "pts": 37,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/shl/yurgorden.png?v=3"
       },
       {
@@ -7752,8 +8031,8 @@
         "w": 9,
         "l": 18,
         "gf": 65,
-        "ga": 74,
-        "pts": 35,
+        "ga": 75,
+        "pts": 34,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/shl/vekshe.png?v=3"
       },
       {
@@ -7772,8 +8051,8 @@
         "w": 7,
         "l": 20,
         "gf": 57,
-        "ga": 82,
-        "pts": 31,
+        "ga": 83,
+        "pts": 30,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/shl/berkleven.png?v=3"
       },
       {
@@ -7781,7 +8060,7 @@
         "gp": 27,
         "w": 5,
         "l": 22,
-        "gf": 58,
+        "gf": 60,
         "ga": 86,
         "pts": 26,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/shl/khv-71.png?v=3"
@@ -8087,7 +8366,7 @@
         "gp": 35,
         "w": 22,
         "l": 13,
-        "gf": 136,
+        "gf": 137,
         "ga": 95,
         "pts": 76,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/icehl/boltsano.png?v=3"
@@ -8123,24 +8402,24 @@
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/icehl/blek-uingz-lints.png?v=3"
       },
       {
-        "team": "Клагенфурт",
-        "gp": 35,
-        "w": 19,
-        "l": 16,
-        "gf": 119,
-        "ga": 89,
-        "pts": 65,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/icehl/klagenfurt.png?v=3"
-      },
-      {
         "team": "Грац 99ерс",
         "gp": 35,
         "w": 16,
         "l": 19,
-        "gf": 109,
+        "gf": 110,
+        "ga": 90,
+        "pts": 66,
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/icehl/grats-99ers.png?v=3"
+      },
+      {
+        "team": "Клагенфурт",
+        "gp": 35,
+        "w": 19,
+        "l": 16,
+        "gf": 120,
         "ga": 90,
         "pts": 65,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/icehl/grats-99ers.png?v=3"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/icehl/klagenfurt.png?v=3"
       },
       {
         "team": "Ред Булл Зальцбург",
@@ -8155,11 +8434,11 @@
       {
         "team": "Ференцварош",
         "gp": 34,
-        "w": 14,
-        "l": 20,
+        "w": 13,
+        "l": 21,
         "gf": 127,
-        "ga": 124,
-        "pts": 51,
+        "ga": 125,
+        "pts": 49,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/icehl/ferentsvarosh.png?v=3"
       },
       {
@@ -8167,8 +8446,8 @@
         "gp": 34,
         "w": 12,
         "l": 22,
-        "gf": 97,
-        "ga": 99,
+        "gf": 98,
+        "ga": 100,
         "pts": 45,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/icehl/vena-kepitalz.png?v=3"
       },
@@ -8188,7 +8467,7 @@
         "w": 9,
         "l": 26,
         "gf": 98,
-        "ga": 122,
+        "ga": 123,
         "pts": 39,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/icehl/milan.png?v=3"
       },
