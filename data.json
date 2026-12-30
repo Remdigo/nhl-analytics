@@ -8546,7 +8546,7 @@
         "gf": 121,
         "ga": 85,
         "pts": 46,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/gr.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/grand-rapids-griffins.png"
       },
       {
         "team": "Рочестер Американс",
@@ -8646,7 +8646,7 @@
         "gf": 104,
         "ga": 99,
         "pts": 34,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/wbs.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/uilks-barre-skrenton-pingvinz.png"
       },
       {
         "team": "Ютика Кометс",
@@ -8656,7 +8656,7 @@
         "gf": 79,
         "ga": 74,
         "pts": 34,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/utc.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/yutika-komets.png"
       },
       {
         "team": "Онтарио Рейн",
@@ -8676,7 +8676,7 @@
         "gf": 110,
         "ga": 95,
         "pts": 32,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/tor.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/toronto-marlis.png"
       },
       {
         "team": "Провиденс Брюинз",
@@ -8776,7 +8776,7 @@
         "gf": 81,
         "ga": 87,
         "pts": 26,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/spr.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/springfild-tanderberds.png"
       },
       {
         "team": "Рокфорд Айсхогс",
@@ -8786,7 +8786,7 @@
         "gf": 84,
         "ga": 110,
         "pts": 26,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/rfd.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/rokford-ayskhogs.png"
       },
       {
         "team": "Колорадо Иглз",
@@ -8826,7 +8826,7 @@
         "gf": 89,
         "ga": 114,
         "pts": 24,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/cle.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/klivlend-monsterz.png"
       },
       {
         "team": "Лихай Вэлли Фантомс",
@@ -8856,7 +8856,7 @@
         "gf": 71,
         "ga": 110,
         "pts": 12,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/bak.png"
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/beykersfild-kondors.png"
       }
     ],
     "LIIGA": [
