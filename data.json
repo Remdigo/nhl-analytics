@@ -1,5 +1,5 @@
 {
-  "updated_msk": "30.12.2026 16:53",
+  "updated_msk": "30.12.2026 17:01",
   "weights": {
     "fav_threshold": 18,
     "home_base": 22,
@@ -9156,16 +9156,6 @@
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/khl/avangard.png?v=3"
       },
       {
-        "team": "Металлург Мг",
-        "gp": 40,
-        "w": 19,
-        "l": 21,
-        "gf": 136,
-        "ga": 112,
-        "pts": 52,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/khl/metallurg-mg.png?v=3"
-      },
-      {
         "team": "Трактор",
         "gp": 40,
         "w": 17,
@@ -9234,16 +9224,6 @@
         "ga": 122,
         "pts": 47,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/khl/neftekhimik.png?v=3"
-      },
-      {
-        "team": "Автомобилист",
-        "gp": 38,
-        "w": 17,
-        "l": 21,
-        "gf": 105,
-        "ga": 88,
-        "pts": 45,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/khl/avtomobilist.png?v=3"
       },
       {
         "team": "Амур",
