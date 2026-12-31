@@ -1,5 +1,5 @@
 {
-  "updated_msk": "31.12.2026 06:46",
+  "updated_msk": "31.12.2026 07:01",
   "weights": {
     "fav_threshold": 18,
     "home_base": 22,
@@ -7300,9 +7300,9 @@
       "pim_pg": 8.5,
       "xg": 50.0,
       "corsi": 50.0,
-      "sv_pct": 90.7,
+      "sv_pct": 90.9,
       "bk_sv_pct": 90.9,
-      "pdo": 102.7,
+      "pdo": 102.9,
       "streak": "W1",
       "gk1_name": "Devon Levi",
       "gk2_name": "Tristan Jarry"
@@ -7871,7 +7871,7 @@
       "xg": 50.0,
       "corsi": 50.0,
       "sv_pct": 88.3,
-      "bk_sv_pct": 92.5,
+      "bk_sv_pct": 92.3,
       "pdo": 99.4,
       "streak": "L1",
       "gk1_name": "Jeremy Swayman",
