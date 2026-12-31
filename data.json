@@ -1,5 +1,5 @@
 {
-  "updated_msk": "31.12.2026 03:43",
+  "updated_msk": "31.12.2026 03:46",
   "weights": {
     "fav_threshold": 18,
     "home_base": 22,
@@ -840,8 +840,8 @@
       "time_msk": "31.12 03:30 МСК",
       "venue": "TD Garden",
       "preliminary": false,
-      "confirmed": true,
-      "lineups_confirmed": true,
+      "confirmed": false,
+      "lineups_confirmed": false,
       "is_fav": false,
       "verdict": "📊 Небольшое преимущество: Edmonton Oilers (+12 б.)",
       "tot_text": "Расчет xG-тотала: 5.57 → ⚖️ Пограничный баланс голов",
