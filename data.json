@@ -1,5 +1,5 @@
 {
-  "updated_msk": "31.12.2026 12:31",
+  "updated_msk": "31.12.2026 12:36",
   "weights": {
     "fav_threshold": 18,
     "home_base": 22,
@@ -8890,24 +8890,24 @@
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/khl/admiral.png?v=3"
       },
       {
-        "team": "Лада",
-        "gp": 41,
-        "w": 5,
-        "l": 36,
-        "gf": 65,
-        "ga": 133,
-        "pts": 28,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/khl/lada.png?v=3"
-      },
-      {
         "team": "ХК Сочи",
         "gp": 41,
         "w": 8,
         "l": 33,
         "gf": 71,
         "ga": 140,
-        "pts": 28,
+        "pts": 24,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/khl/khk-sochi.png?v=3"
+      },
+      {
+        "team": "Лада",
+        "gp": 41,
+        "w": 5,
+        "l": 36,
+        "gf": 65,
+        "ga": 133,
+        "pts": 21,
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/khl/lada.png?v=3"
       }
     ],
     "CZ": [
@@ -9616,7 +9616,7 @@
         "l": 31,
         "gf": 91,
         "ga": 152,
-        "pts": 27,
+        "pts": 21,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/icehl/forarlberg.png?v=3"
       }
     ]
