@@ -1,5 +1,5 @@
 {
-  "updated_msk": "31.12.2026 17:07",
+  "updated_msk": "31.12.2026 17:16",
   "weights": {
     "fav_threshold": 18,
     "home_base": 22,
@@ -9271,6 +9271,16 @@
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/del/augsburger-panter.png?v=3"
       },
       {
+        "team": "Фиштаун Пингвинз",
+        "gp": 32,
+        "w": 12,
+        "l": 20,
+        "gf": 84,
+        "ga": 86,
+        "pts": 48,
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/del/fishtaun-pingvinz.png?v=3"
+      },
+      {
         "team": "Ингольштадт",
         "gp": 32,
         "w": 12,
@@ -9281,23 +9291,13 @@
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/del/ingolshtadt.png?v=3"
       },
       {
-        "team": "Фиштаун Пингвинз",
-        "gp": 32,
-        "w": 11,
-        "l": 21,
-        "gf": 83,
-        "ga": 86,
-        "pts": 46,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/del/fishtaun-pingvinz.png?v=3"
-      },
-      {
         "team": "Кёльнер Хайе",
         "gp": 33,
         "w": 9,
         "l": 24,
         "gf": 99,
-        "ga": 109,
-        "pts": 42,
+        "ga": 110,
+        "pts": 41,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/del/kolner-haie.png?v=3"
       },
       {
