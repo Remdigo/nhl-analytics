@@ -1,5 +1,5 @@
 {
-  "updated_msk": "31.12.2026 05:01",
+  "updated_msk": "31.12.2026 05:16",
   "weights": {
     "fav_threshold": 18,
     "home_base": 22,
@@ -753,8 +753,8 @@
       "time_msk": "31.12 06:00 МСК",
       "venue": "Домашняя арена (Сан-Диего Галлз)",
       "preliminary": false,
-      "confirmed": false,
-      "lineups_confirmed": false,
+      "confirmed": true,
+      "lineups_confirmed": true,
       "is_fav": false,
       "verdict": "⚖️ Равные шансы команд (AHL (США/Канада)) • ⚡ Сан-Диего Галлз: Спад вратаря/обороны (L5: 4.2 ш/и), Уязвимая вратарская линия | Сан-Хосе Барракуда: Затяжной выезд (8-я игра в гостях), Спад вратаря/обороны (L5: 3.4 ш/и), Давление в атаке (90% игр 3+ гола), Пик формы (SoS)",
       "tot_text": "Расчет xG-тотала: 7.06 → 🔥 Высокая результативность",
@@ -1048,8 +1048,8 @@
       "time_msk": "31.12 06:00 МСК",
       "venue": "Crypto.com Arena",
       "preliminary": false,
-      "confirmed": false,
-      "lineups_confirmed": false,
+      "confirmed": true,
+      "lineups_confirmed": true,
       "is_fav": false,
       "verdict": "📊 Небольшое преимущество: Los Angeles Kings (+7 б.) • ⚡ HDCF%: 55.7% vs 35.7%",
       "tot_text": "Расчет xG-тотала: 5.81 → ⚖️ Пограничный баланс голов",
