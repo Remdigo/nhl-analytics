@@ -1,5 +1,5 @@
 {
-  "updated_msk": "01.01.2027 02:16",
+  "updated_msk": "01.01.2027 02:31",
   "weights": {
     "fav_threshold": 18,
     "home_base": 22,
@@ -7865,9 +7865,9 @@
       "pim_pg": 8.5,
       "xg": 50.0,
       "corsi": 50.0,
-      "sv_pct": 88.5,
+      "sv_pct": 88.4,
       "bk_sv_pct": 90.4,
-      "pdo": 99.8,
+      "pdo": 99.7,
       "streak": "L1",
       "gk1_name": "Carter Hart",
       "gk2_name": "Adin Hill"
@@ -7990,7 +7990,7 @@
       "xg": 50.0,
       "corsi": 50.0,
       "sv_pct": 91.6,
-      "bk_sv_pct": 85.0,
+      "bk_sv_pct": 85.4,
       "pdo": 102.8,
       "streak": "W1",
       "gk1_name": "Joel Hofer",
