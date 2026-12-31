@@ -1,5 +1,5 @@
 {
-  "updated_msk": "31.12.2026 04:31",
+  "updated_msk": "31.12.2026 04:46",
   "weights": {
     "fav_threshold": 18,
     "home_base": 22,
@@ -944,8 +944,8 @@
       "time_msk": "31.12 05:30 МСК",
       "venue": "Rogers Arena",
       "preliminary": false,
-      "confirmed": false,
-      "lineups_confirmed": false,
+      "confirmed": true,
+      "lineups_confirmed": true,
       "is_fav": false,
       "verdict": "📊 Небольшое преимущество: Seattle Kraken (+12 б.) • ⚡ HDCF%: 41.2% vs 47.7%",
       "tot_text": "Расчет xG-тотала: 6.49 → 🔥 Высокая результативность (ТБ 5.5)",
