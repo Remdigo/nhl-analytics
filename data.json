@@ -1,5 +1,5 @@
 {
-  "updated_msk": "31.12.2026 17:16",
+  "updated_msk": "31.12.2026 17:31",
   "weights": {
     "fav_threshold": 18,
     "home_base": 22,
@@ -9273,11 +9273,11 @@
       {
         "team": "Фиштаун Пингвинз",
         "gp": 32,
-        "w": 12,
-        "l": 20,
+        "w": 11,
+        "l": 21,
         "gf": 84,
         "ga": 86,
-        "pts": 48,
+        "pts": 47,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/del/fishtaun-pingvinz.png?v=3"
       },
       {
@@ -9297,7 +9297,7 @@
         "l": 24,
         "gf": 99,
         "ga": 110,
-        "pts": 41,
+        "pts": 42,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/del/kolner-haie.png?v=3"
       },
       {
