@@ -1,5 +1,5 @@
 {
-  "updated_msk": "01.01.2027 02:45",
+  "updated_msk": "01.01.2027 02:57",
   "weights": {
     "fav_threshold": 18,
     "home_base": 22,
@@ -1929,6 +1929,95 @@
       },
       "league": "NHL",
       "league_label": "NHL"
+    },
+    {
+      "id": "ahl_1029590",
+      "league": "AHL",
+      "league_label": "AHL (США/Канада)",
+      "start_ts": 1798848000,
+      "date_msk": "02.01",
+      "time_msk": "02.01 03:00 МСК",
+      "venue": "Домашняя арена (Манитоба Мус)",
+      "preliminary": false,
+      "confirmed": false,
+      "lineups_confirmed": false,
+      "is_fav": false,
+      "verdict": "📊 Небольшое преимущество (AHL (США/Канада)): Калгари Рэнглерс (+9 б.) • 🏠 Манитоба Мус: B2B (игра второй день подряд) • ✈️ Калгари Рэнглерс: Плотный график: 3-я игра за 4 ночи, Фактор реванша (после 2:5), Мощная атака (забивают 3+ гола в 80% матчей), Пик формы против сильных соперников",
+      "tot_text": "Расчет xG-тотала: 6.21 → 🔥 Высокая результативность",
+      "exp_score": "2.9 : 3.3",
+      "exp_tot": 6.21,
+      "poisson": {
+        "p1_reg": 29.9,
+        "px_reg": 15.9,
+        "p2_reg": 54.1,
+        "p1_ot": 38.1,
+        "p2_ot": 61.9,
+        "over_45": 74.1,
+        "over_50": 69.4,
+        "over_55": 58.6,
+        "over_60": 50.7,
+        "exp_total": 6.21
+      },
+      "log_text": "(18/25) B2B | (22/25)",
+      "home": {
+        "abbr": "MB",
+        "name": "Манитоба Мус",
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/manitoba-mus.png?v=3",
+        "points": 44,
+        "streak": "Серия: 1 поражение",
+        "gf_pg": 2.83,
+        "ga_pg": 3.03,
+        "xg": 46.4,
+        "corsi": 46.9,
+        "pp": 21.2,
+        "l10_w": 4
+      },
+      "away": {
+        "abbr": "CGY",
+        "name": "Калгари Рэнглерс",
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/kalgari-renglers.png?v=3",
+        "points": 44,
+        "streak": "Серия: 1 поражение",
+        "gf_pg": 3.55,
+        "ga_pg": 2.73,
+        "xg": 53.6,
+        "corsi": 53.1,
+        "pp": 24.2,
+        "l10_w": 8
+      },
+      "vip_report": {
+        "fav_team": "Калгари Рэнглерс",
+        "edge_pts": 9,
+        "conf_tier": "LOW",
+        "exact_xg": "2.78 : 3.29",
+        "pace_desc": "Ожидается открытый атакующий хоккей с обилием бросков (расчётный тотал 6.21 шайбы).",
+        "h_story": "Манитоба Мус: проводит второй матч за 24 часа (риск выхода второго вратаря).",
+        "a_story": "Калгари Рэнглерс: плотный график (накопленная усталость защиты); фактор реванша (после 2:5); находится на пике формы с учётом силы последних соперников.",
+        "h_split": "Дома: 3.0 забивает / 2.5 пропускает",
+        "a_split": "В гостях: 3.22 забивает / 2.83 пропускает",
+        "h_freshness": "18/25",
+        "a_freshness": "22/25",
+        "goalies": {
+          "home_name": "Резервный голкипер (игра 2-й день подряд)",
+          "home_sv": "90.2%",
+          "home_b2b": true,
+          "away_name": "Основной вратарь (подтверждён)",
+          "away_sv": "91.2%",
+          "away_b2b": false
+        },
+        "special_teams": {
+          "home_pp": "21.2%",
+          "away_pp": "24.2%",
+          "home_pk": "82.8%",
+          "away_pk": "83.8%"
+        }
+      },
+      "h_inj": [],
+      "a_inj": [],
+      "h_tot": 41,
+      "a_tot": 59,
+      "diff": -9,
+      "raw_diff": -9
     },
     {
       "id": "2026020654",
