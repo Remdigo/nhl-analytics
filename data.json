@@ -1,5 +1,5 @@
 {
-  "updated_msk": "01.01.2027 20:31",
+  "updated_msk": "01.01.2027 20:45",
   "weights": {
     "fav_threshold": 18,
     "home_base": 22,
@@ -10652,7 +10652,7 @@
         "gp": 36,
         "w": 22,
         "l": 14,
-        "gf": 138,
+        "gf": 139,
         "ga": 99,
         "pts": 76,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/icehl/boltsano.png?v=3"
@@ -10663,7 +10663,7 @@
         "w": 21,
         "l": 15,
         "gf": 116,
-        "ga": 85,
+        "ga": 86,
         "pts": 73,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/icehl/pustertal.png?v=3"
       },
@@ -10672,20 +10672,10 @@
         "gp": 36,
         "w": 18,
         "l": 18,
-        "gf": 134,
+        "gf": 135,
         "ga": 102,
         "pts": 72,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/icehl/blek-uingz-lints.png?v=3"
-      },
-      {
-        "team": "Грац 99ерс",
-        "gp": 36,
-        "w": 17,
-        "l": 19,
-        "gf": 113,
-        "ga": 92,
-        "pts": 69,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/icehl/grats-99ers.png?v=3"
       },
       {
         "team": "Олимпия Любляна",
@@ -10696,6 +10686,16 @@
         "ga": 105,
         "pts": 68,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/icehl/olimpiya-lyublyana.png?v=3"
+      },
+      {
+        "team": "Грац 99ерс",
+        "gp": 36,
+        "w": 17,
+        "l": 19,
+        "gf": 113,
+        "ga": 93,
+        "pts": 68,
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/icehl/grats-99ers.png?v=3"
       },
       {
         "team": "Клагенфурт",
@@ -10710,11 +10710,11 @@
       {
         "team": "Ред Булл Зальцбург",
         "gp": 36,
-        "w": 15,
-        "l": 21,
-        "gf": 113,
+        "w": 16,
+        "l": 20,
+        "gf": 114,
         "ga": 108,
-        "pts": 54,
+        "pts": 56,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/icehl/red-bull-zaltsburg.png?v=3"
       },
       {
@@ -10733,8 +10733,8 @@
         "w": 12,
         "l": 23,
         "gf": 98,
-        "ga": 101,
-        "pts": 46,
+        "ga": 102,
+        "pts": 45,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/icehl/vena-kepitalz.png?v=3"
       },
       {
@@ -10750,11 +10750,11 @@
       {
         "team": "Фехервар АВ19",
         "gp": 36,
-        "w": 9,
-        "l": 27,
-        "gf": 98,
+        "w": 10,
+        "l": 26,
+        "gf": 99,
         "ga": 132,
-        "pts": 40,
+        "pts": 42,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/icehl/fekhervar-av19.png?v=3"
       },
       {
@@ -10773,7 +10773,7 @@
         "w": 7,
         "l": 29,
         "gf": 76,
-        "ga": 127,
+        "ga": 128,
         "pts": 31,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/icehl/insbruk.png?v=3"
       },
