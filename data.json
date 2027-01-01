@@ -1,5 +1,5 @@
 {
-  "updated_msk": "01.01.2027 07:01",
+  "updated_msk": "01.01.2027 07:16",
   "weights": {
     "fav_threshold": 18,
     "home_base": 22,
@@ -8565,13 +8565,23 @@
       },
       {
         "team": "Онтарио Рейн",
-        "gp": 32,
+        "gp": 33,
         "w": 17,
-        "l": 15,
-        "gf": 93,
-        "ga": 97,
+        "l": 16,
+        "gf": 96,
+        "ga": 103,
         "pts": 36,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/ontario-reyn.png?v=3"
+      },
+      {
+        "team": "Сан-Хосе Барракуда",
+        "gp": 34,
+        "w": 17,
+        "l": 17,
+        "gf": 110,
+        "ga": 121,
+        "pts": 36,
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/san-khose-barrakuda.png?v=3"
       },
       {
         "team": "Ютика Кометс",
@@ -8612,16 +8622,6 @@
         "ga": 89,
         "pts": 34,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/springfild-tanderberds.png?v=3"
-      },
-      {
-        "team": "Сан-Хосе Барракуда",
-        "gp": 33,
-        "w": 16,
-        "l": 17,
-        "gf": 104,
-        "ga": 118,
-        "pts": 34,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/san-khose-barrakuda.png?v=3"
       },
       {
         "team": "Чикаго Вулвз",
