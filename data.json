@@ -1,5 +1,5 @@
 {
-  "updated_msk": "01.01.2027 20:16",
+  "updated_msk": "01.01.2027 20:31",
   "weights": {
     "fav_threshold": 18,
     "home_base": 22,
@@ -26,12 +26,12 @@
       "time_msk": "01.01 21:15 МСК",
       "venue": "Домашняя арена (Клагенфурт)",
       "preliminary": false,
-      "confirmed": false,
-      "lineups_confirmed": false,
+      "confirmed": true,
+      "lineups_confirmed": true,
       "is_fav": true,
-      "verdict": "⏳ Ожидается подтверждение составов • 🔥 Явный фаворит — итоговая победа (ICEHL (Австрия)) [HIGH CONFIDENCE]: Клагенфурт (перевес +21 б.) • 🏠 Клагенфурт: Высокая доля ОТ/буллитов, Пик формы против сильных соперников, Широкая площадка (30 м) • ✈️ Олимпия Любляна: Плотный график: 3-я игра за 4 ночи, Фактор реванша (после 2:5), Спад обороны (в среднем 3.4 пропущ. шайбы за 5 игр), Опасны на выезде (66%), Высокая доля ОТ/буллитов",
-      "tot_text": "Расчет xG-тотала: 5.85 → 🔥 Высокая результативность",
-      "exp_score": "3.2 : 2.6",
+      "verdict": "🔒 Закрытый аналитический разбор ICEHL (Австрия) (доступно после оплаты)",
+      "tot_text": "🔒 Расчет тотала скрыт",
+      "exp_score": "🔒 : 🔒",
       "exp_tot": 5.85,
       "poisson": {
         "p1_reg": 48.0,
@@ -101,8 +101,8 @@
       },
       "h_inj": [],
       "a_inj": [],
-      "h_tot": 71,
-      "a_tot": 29,
+      "h_tot": 0,
+      "a_tot": 0,
       "diff": 21,
       "raw_diff": 21
     },
@@ -10653,38 +10653,38 @@
         "w": 22,
         "l": 14,
         "gf": 138,
-        "ga": 97,
-        "pts": 77,
+        "ga": 99,
+        "pts": 76,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/icehl/boltsano.png?v=3"
+      },
+      {
+        "team": "Пустерталь",
+        "gp": 36,
+        "w": 21,
+        "l": 15,
+        "gf": 116,
+        "ga": 85,
+        "pts": 73,
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/icehl/pustertal.png?v=3"
       },
       {
         "team": "Блэк Уингз Линц",
         "gp": 36,
         "w": 18,
         "l": 18,
-        "gf": 132,
-        "ga": 101,
+        "gf": 134,
+        "ga": 102,
         "pts": 72,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/icehl/blek-uingz-lints.png?v=3"
       },
       {
-        "team": "Пустерталь",
-        "gp": 36,
-        "w": 20,
-        "l": 16,
-        "gf": 114,
-        "ga": 85,
-        "pts": 71,
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/icehl/pustertal.png?v=3"
-      },
-      {
         "team": "Грац 99ерс",
         "gp": 36,
-        "w": 18,
-        "l": 18,
+        "w": 17,
+        "l": 19,
         "gf": 113,
-        "ga": 91,
-        "pts": 71,
+        "ga": 92,
+        "pts": 69,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/icehl/grats-99ers.png?v=3"
       },
       {
@@ -10712,9 +10712,9 @@
         "gp": 36,
         "w": 15,
         "l": 21,
-        "gf": 112,
+        "gf": 113,
         "ga": 108,
-        "pts": 53,
+        "pts": 54,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/icehl/red-bull-zaltsburg.png?v=3"
       },
       {
@@ -10772,8 +10772,8 @@
         "gp": 36,
         "w": 7,
         "l": 29,
-        "gf": 75,
-        "ga": 125,
+        "gf": 76,
+        "ga": 127,
         "pts": 31,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/icehl/insbruk.png?v=3"
       },
