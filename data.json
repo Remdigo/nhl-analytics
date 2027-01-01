@@ -1,5 +1,5 @@
 {
-  "updated_msk": "01.01.2027 07:50",
+  "updated_msk": "01.01.2027 08:01",
   "weights": {
     "fav_threshold": 18,
     "home_base": 22,
@@ -7375,7 +7375,7 @@
       "xg": 50.0,
       "corsi": 50.0,
       "sv_pct": 90.4,
-      "bk_sv_pct": 87.3,
+      "bk_sv_pct": 86.4,
       "pdo": 100.7,
       "streak": "L2",
       "gk1_name": "Jake Oettinger",
@@ -7406,7 +7406,7 @@
       "xg": 50.0,
       "corsi": 50.0,
       "sv_pct": 89.8,
-      "bk_sv_pct": 89.3,
+      "bk_sv_pct": 89.2,
       "pdo": 99.6,
       "streak": "W4",
       "gk1_name": "Dylan Garand",
