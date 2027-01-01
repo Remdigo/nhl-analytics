@@ -1,5 +1,5 @@
 {
-  "updated_msk": "01.01.2027 04:46",
+  "updated_msk": "01.01.2027 04:56",
   "weights": {
     "fav_threshold": 18,
     "home_base": 22,
@@ -10,102 +10,13 @@
     "tot_mult": 0.91,
     "tot_over_thr": 5.85,
     "tot_under_thr": 5.35,
-    "trained_on": 58,
+    "trained_on": 59,
     "win_rate": 70.0,
     "tot_trained_on": 43,
     "tot_win_rate": 58.1,
-    "last_note": "v4.0 Pro • Исходы: 70.0% (58 игр) | Тоталы: 58.1% (43 игр) • веса сбалансированы"
+    "last_note": "v4.0 Pro • Исходы: 70.0% (59 игр) | Тоталы: 58.1% (43 игр) • веса сбалансированы"
   },
   "matches": [
-    {
-      "id": "ahl_1029584",
-      "league": "AHL",
-      "league_label": "AHL (США/Канада)",
-      "start_ts": 1798758000,
-      "date_msk": "01.01",
-      "time_msk": "01.01 02:00 МСК",
-      "venue": "Домашняя арена (Гранд-Рапидс Гриффинс)",
-      "preliminary": false,
-      "confirmed": true,
-      "lineups_confirmed": true,
-      "is_fav": false,
-      "verdict": "📊 Небольшое преимущество (AHL (США/Канада)): Гранд-Рапидс Гриффинс (+9 б.) • 🏠 Гранд-Рапидс Гриффинс: Домашняя крепость (73%) • ✈️ Милуоки Эдмиралс: B2B (игра второй день подряд), Мощная атака (забивают 3+ гола в 80% матчей), Пик формы против сильных соперников",
-      "tot_text": "Расчет xG-тотала: 6.1 → 🔥 Высокая результативность",
-      "exp_score": "3.3 : 2.8",
-      "exp_tot": 6.1,
-      "poisson": {
-        "p1_reg": 42.2,
-        "px_reg": 16.8,
-        "p2_reg": 41.0,
-        "p1_ot": 50.8,
-        "p2_ot": 49.2,
-        "over_45": 72.8,
-        "over_50": 67.7,
-        "over_55": 57.0,
-        "over_60": 48.8,
-        "exp_total": 6.1
-      },
-      "log_text": "(23/25) | (22/25) B2B",
-      "home": {
-        "abbr": "GR",
-        "name": "Гранд-Рапидс Гриффинс",
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/grand-rapids-griffins.png?v=3",
-        "points": 49,
-        "streak": "Серия: 1 победа",
-        "gf_pg": 3.25,
-        "ga_pg": 2.67,
-        "xg": 53.6,
-        "corsi": 53.1,
-        "pp": 22.7,
-        "l10_w": 6
-      },
-      "away": {
-        "abbr": "MIL",
-        "name": "Милуоки Эдмиралс",
-        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/miluoki-edmirals.png?v=3",
-        "points": 46,
-        "streak": "Серия: 2 победы",
-        "gf_pg": 3.57,
-        "ga_pg": 2.66,
-        "xg": 46.4,
-        "corsi": 46.9,
-        "pp": 24.2,
-        "l10_w": 8
-      },
-      "vip_report": {
-        "fav_team": "Гранд-Рапидс Гриффинс",
-        "edge_pts": 9,
-        "conf_tier": "LOW",
-        "exact_xg": "2.96 : 3.12",
-        "pace_desc": "Ожидается открытый атакующий хоккей с обилием бросков (расчётный тотал 6.1 шайбы).",
-        "h_story": "Гранд-Рапидс Гриффинс: уверенно выступает на своём льду (73% побед).",
-        "a_story": "Милуоки Эдмиралс: проводит второй матч за 24 часа (риск выхода второго вратаря); находится на пике формы с учётом силы последних соперников.",
-        "h_split": "Дома: 4.07 забивает / 2.53 пропускает",
-        "a_split": "В гостях: 2.72 забивает / 2.56 пропускает",
-        "h_freshness": "23/25",
-        "a_freshness": "22/25",
-        "goalies": {
-          "home_name": "Основной вратарь (подтверждён)",
-          "home_sv": "91.3%",
-          "home_b2b": false,
-          "away_name": "Резервный голкипер (игра 2-й день подряд)",
-          "away_sv": "90.7%",
-          "away_b2b": true
-        },
-        "special_teams": {
-          "home_pp": "22.7%",
-          "away_pp": "24.2%",
-          "home_pk": "84.0%",
-          "away_pk": "84.0%"
-        }
-      },
-      "h_inj": [],
-      "a_inj": [],
-      "h_tot": 59,
-      "a_tot": 41,
-      "diff": 9,
-      "raw_diff": 9
-    },
     {
       "id": "ahl_1029585",
       "league": "AHL",
@@ -8977,11 +8888,11 @@
     "AHL": [
       {
         "team": "Гранд-Рапидс Гриффинс",
-        "gp": 33,
+        "gp": 34,
         "w": 23,
-        "l": 10,
-        "gf": 121,
-        "ga": 85,
+        "l": 11,
+        "gf": 123,
+        "ga": 88,
         "pts": 49,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/grand-rapids-griffins.png?v=3"
       },
@@ -8997,12 +8908,12 @@
       },
       {
         "team": "Милуоки Эдмиралс",
-        "gp": 32,
-        "w": 22,
+        "gp": 33,
+        "w": 23,
         "l": 10,
-        "gf": 97,
-        "ga": 75,
-        "pts": 46,
+        "gf": 100,
+        "ga": 77,
+        "pts": 48,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/miluoki-edmirals.png?v=3"
       },
       {
