@@ -1,17 +1,4 @@
 {
-  "updated_msk": "02.01.2027 01:46",
-  "matches": [
-    {
-      "id": "2026020654",
-      "league": "NHL",
-      "league_label": "NHL",
-      "time_msk": "02.01 02:00 МСК",
-      "home": {
-        "name": "Питтсбург Пингвинз"
-      },
-      "away": {
-        "name": "Миннесота Уайлд"
-      }
-    }
-  ]
+  "updated_msk": "02.01.2027 02:09",
+  "matches": []
 }
