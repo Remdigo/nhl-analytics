@@ -1,5 +1,5 @@
 {
-  "updated_msk": "01.01.2027 22:46",
+  "updated_msk": "01.01.2027 23:01",
   "weights": {
     "fav_threshold": 18,
     "home_base": 22,
@@ -3048,6 +3048,95 @@
       "a_tot": 25,
       "diff": 42,
       "raw_diff": 42
+    },
+    {
+      "id": "ahl_1029598",
+      "league": "AHL",
+      "league_label": "AHL (США/Канада)",
+      "start_ts": 1798920000,
+      "date_msk": "02.01",
+      "time_msk": "02.01 23:00 МСК",
+      "venue": "Домашняя арена (Лаваль Рокет)",
+      "preliminary": false,
+      "confirmed": false,
+      "lineups_confirmed": false,
+      "is_fav": false,
+      "verdict": "⚖️ Равные шансы команд • 🏠 Лаваль Рокет: Спад обороны (в среднем 3.2 пропущ. шайбы за 5 игр)",
+      "tot_text": "Расчет xG-тотала: 5.93 → 🔥 Высокая результативность",
+      "exp_score": "3.2 : 2.7",
+      "exp_tot": 5.93,
+      "poisson": {
+        "p1_reg": 41.4,
+        "px_reg": 17.1,
+        "p2_reg": 41.5,
+        "p1_ot": 50.2,
+        "p2_ot": 49.8,
+        "over_45": 70.6,
+        "over_50": 64.9,
+        "over_55": 54.3,
+        "over_60": 45.6,
+        "exp_total": 5.93
+      },
+      "log_text": "(21/25) | (21/25)",
+      "home": {
+        "abbr": "LAV",
+        "name": "Лаваль Рокет",
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/laval-roket.png?v=3",
+        "points": 40,
+        "streak": "Серия: 1 поражение",
+        "gf_pg": 3.08,
+        "ga_pg": 3.08,
+        "xg": 51.2,
+        "corsi": 51.0,
+        "pp": 21.2,
+        "l10_w": 4
+      },
+      "away": {
+        "abbr": "HFD",
+        "name": "Хартфорд Вулф Пэк",
+        "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/ahl/khartford-vulf-pek.png?v=3",
+        "points": 36,
+        "streak": "Серия: 2 поражения",
+        "gf_pg": 2.73,
+        "ga_pg": 2.83,
+        "xg": 48.8,
+        "corsi": 49.0,
+        "pp": 21.2,
+        "l10_w": 4
+      },
+      "vip_report": {
+        "fav_team": "Лаваль Рокет",
+        "edge_pts": 3,
+        "conf_tier": "LOW",
+        "exact_xg": "2.96 : 2.91",
+        "pace_desc": "Ожидается открытый атакующий хоккей с обилием бросков (расчётный тотал 5.93 шайбы).",
+        "h_story": "Лаваль Рокет: штатный игровой график без перегрузок.",
+        "a_story": "Хартфорд Вулф Пэк: штатный игровой график без перегрузок.",
+        "h_split": "Дома: 3.14 забивает / 3.21 пропускает",
+        "a_split": "В гостях: 2.63 забивает / 2.37 пропускает",
+        "h_freshness": "21/25",
+        "a_freshness": "21/25",
+        "goalies": {
+          "home_name": "Основной вратарь (подтверждён)",
+          "home_sv": "90.8%",
+          "home_b2b": false,
+          "away_name": "Основной вратарь (подтверждён)",
+          "away_sv": "91.1%",
+          "away_b2b": false
+        },
+        "special_teams": {
+          "home_pp": "21.2%",
+          "away_pp": "21.2%",
+          "home_pk": "82.6%",
+          "away_pk": "83.4%"
+        }
+      },
+      "h_inj": [],
+      "a_inj": [],
+      "h_tot": 53,
+      "a_tot": 47,
+      "diff": 3,
+      "raw_diff": 3
     },
     {
       "id": "2026020656",
@@ -11692,7 +11781,7 @@
         "gp": 36,
         "w": 20,
         "l": 16,
-        "gf": 122,
+        "gf": 123,
         "ga": 90,
         "pts": 69,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/icehl/klagenfurt.png?v=3"
@@ -11703,7 +11792,7 @@
         "w": 20,
         "l": 18,
         "gf": 141,
-        "ga": 106,
+        "ga": 107,
         "pts": 68,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/icehl/olimpiya-lyublyana.png?v=3"
       },
