@@ -1,5 +1,5 @@
 {
-  "updated_msk": "01.01.2027 20:02",
+  "updated_msk": "01.01.2027 20:09",
   "weights": {
     "fav_threshold": 18,
     "home_base": 22,
@@ -10720,11 +10720,11 @@
       {
         "team": "Ференцварош",
         "gp": 35,
-        "w": 13,
-        "l": 22,
-        "gf": 127,
+        "w": 14,
+        "l": 21,
+        "gf": 128,
         "ga": 126,
-        "pts": 49,
+        "pts": 51,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/icehl/ferentsvarosh.png?v=3"
       },
       {
@@ -10743,8 +10743,8 @@
         "w": 10,
         "l": 25,
         "gf": 101,
-        "ga": 124,
-        "pts": 43,
+        "ga": 125,
+        "pts": 42,
         "logo": "https://raw.githubusercontent.com/Remdigo/nhl-analytics/main/logos/icehl/fillakh.png?v=3"
       },
       {
