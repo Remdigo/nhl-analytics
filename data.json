@@ -1,5 +1,5 @@
 {
-  "updated_msk": "02.01.2027 05:16",
+  "updated_msk": "02.01.2027 05:31",
   "weights": {
     "fav_threshold": 18,
     "home_base": 22,
@@ -4175,9 +4175,9 @@
         "pim_pg": 8.5,
         "xg": 50.0,
         "corsi": 50.0,
-        "sv_pct": 90.4,
+        "sv_pct": 90.5,
         "bk_sv_pct": 84.0,
-        "pdo": 102.0,
+        "pdo": 102.1,
         "streak": "W2",
         "gk1_name": "Jesper Wallstedt",
         "gk2_name": "Filip Gustavsson"
@@ -10615,9 +10615,9 @@
       "pim_pg": 8.5,
       "xg": 50.0,
       "corsi": 50.0,
-      "sv_pct": 90.4,
+      "sv_pct": 90.5,
       "bk_sv_pct": 84.0,
-      "pdo": 102.0,
+      "pdo": 102.1,
       "streak": "W2",
       "gk1_name": "Jesper Wallstedt",
       "gk2_name": "Filip Gustavsson"
@@ -11422,7 +11422,7 @@
       "xg": 50.0,
       "corsi": 50.0,
       "sv_pct": 86.9,
-      "bk_sv_pct": 88.8,
+      "bk_sv_pct": 88.7,
       "pdo": 97.1,
       "streak": "L5",
       "gk1_name": "Arturs Silovs",
